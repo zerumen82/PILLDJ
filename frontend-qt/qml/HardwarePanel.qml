@@ -8,14 +8,14 @@ Rectangle {
     required property var hardware
     color: theme.panel
     radius: hardware.panel_radius
-    border.color: Qt.rgba(theme.accent_a.r, theme.accent_a.g, theme.accent_a.b, 0.35)
-    border.width: 1
+    border.color: Qt.rgba(theme.accent_a.r, theme.accent_a.g, theme.accent_a.b, 0.75)
+    border.width: 2
     Rectangle {
         anchors.fill: parent
-        anchors.margins: 1
-        radius: panel.radius - 1
+        anchors.margins: 2
+        radius: panel.radius - 2
         color: "transparent"
-        border.color: Qt.rgba(theme.accent_b.r, theme.accent_b.g, theme.accent_b.b, 0.12)
+        border.color: Qt.rgba(theme.accent_b.r, theme.accent_b.g, theme.accent_b.b, 0.25)
     }
     Image {
         anchors.fill: parent

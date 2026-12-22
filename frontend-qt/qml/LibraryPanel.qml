@@ -283,13 +283,15 @@ HardwarePanel {
                 required property int row
                 implicitWidth: 80
                 implicitHeight: library.metrics.toolbar_control_height
-                color: entryId === library.selectedId ? library.theme.raised : library.theme.screen
+                color: entryId === library.selectedId ? Qt.rgba(library.theme.accent_a.r, library.theme.accent_a.g, library.theme.accent_a.b, 0.22) : library.theme.screen
                 border.color: entryId === library.selectedId ? library.theme.accent_a : library.theme.panel
+                border.width: entryId === library.selectedId ? 2 : 1
                 Text {
                     anchors.fill: parent
                     anchors.margins: 4
                     text: rowDelegate.display
-                    color: rowDelegate.entryId === library.selectedId ? library.theme.accent_a : library.theme.text
+                    color: rowDelegate.entryId === library.selectedId ? "#FFFFFF" : library.theme.text
+                    font.bold: rowDelegate.entryId === library.selectedId
                     font.family: library.hardware.display_font_family
                     font.pixelSize: library.metrics.font_size
                     elide: Text.ElideRight
