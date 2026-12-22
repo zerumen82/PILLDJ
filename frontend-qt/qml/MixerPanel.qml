@@ -60,6 +60,20 @@ HardwarePanel {
                         displayText: (Backend.settings.effects.eq_modes[currentText] || currentText)
                         enabled: Backend.connected
                         onActivated: Backend.command({action: "mixer", control: "eq_mode", deck: channel.modelData, value: currentText})
+                        contentItem: Text {
+                            leftPadding: 8
+                            rightPadding: 20
+                            text: eqModePicker.displayText
+                            font: eqModePicker.font
+                            color: mixer.theme.text
+                            verticalAlignment: Text.AlignVCenter
+                            elide: Text.ElideRight
+                        }
+                        background: Rectangle {
+                            color: mixer.theme.screen
+                            border.color: mixer.theme.accent_a
+                            radius: 4
+                        }
                         delegate: ItemDelegate {
                             width: eqModePicker.width
                             contentItem: Text {
@@ -159,6 +173,11 @@ HardwarePanel {
                             text: "⌄"
                             color: mixer.theme.text
                             font.pixelSize: mixer.metrics.fx_selector_font_px
+                        }
+                        background: Rectangle {
+                            color: mixer.theme.screen
+                            border.color: mixer.theme.accent_a
+                            radius: 4
                         }
                         enabled: Backend.connected
                         onActivated: Backend.command({
