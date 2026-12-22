@@ -17,6 +17,7 @@ QFrame#DeckB QLabel#Bpm {color:@accent_b@;}
 QLabel#DeckMarkA {color:@accent_a@;font-size:17px;font-weight:bold;}
 QLabel#DeckMarkB {color:@accent_b@;font-size:17px;font-weight:bold;}
 QPushButton, QToolButton {background:transparent;border:none;padding:0px;min-height:28px;color:@text@;}
+QPushButton:hover {color:@accent_a@;}
 QPushButton:disabled {color:@muted@;}
 QComboBox,QLineEdit {
  color:@text@;font-family:@display_font_family@;background:qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 @shadow@,stop:1 @panel@);
@@ -24,7 +25,7 @@ QComboBox,QLineEdit {
 }
 QComboBox::drop-down {width:14px;border:none;border-left:1px solid @metal_dark@;}
 QComboBox QAbstractItemView {background:@screen@;color:@text@;selection-background-color:@line@;}
-QLineEdit:focus,QComboBox:focus {border-color:@accent_a@;}
+QLineEdit:focus,QComboBox:focus {border:1px solid @accent_a@;}
 QSlider {background:transparent;min-width:28px;}
 QSlider::groove:horizontal {height:7px;background:@shadow@;border:1px solid @metal_mid@;border-radius:3px;}
 QSlider::handle:horizontal {width:24px;margin:-8px 0px;border-radius:2px;}
@@ -33,7 +34,7 @@ QSlider::handle:vertical {height:18px;margin:0px -9px;border-radius:2px;}
 QTableView {background:@screen@;alternate-background-color:@panel@;color:@text@;border:1px solid @metal_dark@;selection-background-color:@line@;gridline-color:@panel@;font-family:@display_font_family@;}
 QTableView::item {border-bottom:1px solid @panel@;border-left:2px solid transparent;padding:3px;}
 QTableView::item:selected {color:@accent_a@;background:@raised@;border-left:2px solid @accent_a@;}
-QHeaderView::section {background:@screen@;color:@muted@;border:none;border-bottom:1px solid @metal_mid@;padding:4px;font-size:10px;letter-spacing:1px;}
+QHeaderView::section {background:@screen@;color:@accent_a@;border:none;border-bottom:1px solid @accent_a@;padding:4px;font-size:10px;letter-spacing:1px;}
 QSplitter::handle {background:@shadow@;height:4px;}
 QScrollArea {border:none;background:transparent;}
 QTabWidget::pane {border:1px solid @metal_mid@;background:@panel@;}
@@ -41,7 +42,7 @@ QTabBar::tab {background:@screen@;color:@muted@;padding:7px 12px;border:1px soli
 QTabBar::tab:selected {background:@raised@;color:@accent_a@;border-bottom:2px solid @accent_a@;}
 QMenuBar,QMenu,QStatusBar,QDialog {background:@background@;color:@muted@;}
 QMenu::item {padding:6px 15px;}
-QMenu::item:selected {background:@raised@;color:@accent_a@;}
+QMenu::item:selected {background:@raised@;color:@accent_a@;border-left:2px solid @accent_a@;}
 QCheckBox {background:transparent;color:@text@;spacing:7px;}
 QCheckBox::indicator {width:22px;height:12px;border:1px solid @metal_mid@;border-radius:4px;background:@screen@;}
 QCheckBox::indicator:checked {background:@accent_a@;border-color:@text@;}
