@@ -1,0 +1,99 @@
+"""Propietario común de servicios compartidos por las vistas de la consola."""
+
+import threading
+from queue import Empty, SimpleQueue
+
+from audio.engine import AudioEngine
+from utils.config import get_config
+from utils.hotcues import HotCueStore
+
+from .controller import ControllerRouter
+from .coordinator import Coordinator, coordinated
+from .deck_service import DeckService
+from .fx_service import FxService
+
+
+class BackendService:
+    def __init__(self, engine: AudioEngine, cue_store: HotCueStore | None = None):
+        self.engine = engine
+        self.settings = get_config()["backend"]
+        self.cue_store = cue_store if cue_store is not None else HotCueStore()
+        peers = (engine.deck_a, engine.deck_b)
+        self.decks = {
+            name: DeckService(deck, name, self.cue_store, peers)
+            for name, deck in zip(("A", "B"), peers, strict=True)
+        }
+        self.closed = False
+        self._owner_releases = SimpleQueue()
+        self.fx = FxService(engine)
+        self.controller_router = ControllerRouter(self)
+        self.coordinator = Coordinator(self._tick)
+        self.controller_router.coordinator = self.coordinator
+        self.fx.coordinator = self.coordinator
+        for service in self.decks.values():
+            service.coordinator = self.coordinator
+            service.fx = self.fx
+            service.performance.coordinator = self.coordinator
+
+    def _tick(self) -> None:
+        if self.closed:
+            return
+        while True:
+            try:
+                owner, completed = self._owner_releases.get_nowait()
+            except Empty:
+                break
+            self.release_owner(owner)
+            completed.set()
+        for service in self.decks.values():
+            if not service.closed:
+                service._consume_results()
+                service.performance.tick()
+        self.collect_hotcues()
+
+    def request_owner_release(self, owner):
+        # Canal de lifecycle: no se pierde ante saturación de órdenes ordinarias.
+        completed = threading.Event()
+        self._owner_releases.put((owner, completed))
+        return completed
+
+    @coordinated
+    def release_owner(self, owner):
+        self.fx.release_owner(owner)
+        for service in self.decks.values():
+            service.performance.release_owner(owner)
+
+    @coordinated(allow_closed=True)
+    def snapshot(self) -> dict:
+        return {
+            "closed": self.closed,
+            "fx": self.fx.snapshot(),
+            "audio": {
+                "running": bool(self.engine._running),
+                "sample_rate": self.engine.sample_rate,
+                "block_size": self.engine.block_size,
+                "last_error": self.engine.last_error,
+            },
+            "decks": {name: service.snapshot() for name, service in self.decks.items()},
+        }
+
+    @coordinated(allow_closed=True)
+    def collect_hotcues(self) -> None:
+        if self.closed:
+            return
+        for deck in (self.engine.deck_a, self.engine.deck_b):
+            self.cue_store.collect(deck)
+
+    def close(self) -> None:
+        self.coordinator.close(self._close_owned)
+
+    def _close_owned(self) -> None:
+        if self.closed:
+            return
+        self.fx.close()
+        self.engine.stop()
+        for service in self.decks.values():
+            service.close()
+        self.collect_hotcues()
+        self.cue_store.close()
+        self.closed = True

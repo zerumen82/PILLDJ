@@ -1,0 +1,43 @@
+{
+  "recorded_at": "2026-12-20T18:53:07.301742+01:00",
+  "status": "SOURCE_VISUALLY_VERIFIED",
+  "build": "SUSPENDED_BY_USER",
+  "independent_review": "PENDING_APPROVE",
+  "new_fx_plan": "PENDING_USER_APPROVAL",
+  "tests": {
+    "full": 165,
+    "seconds": 82.294,
+    "targeted": 29,
+    "log": "verification/fx-idle-version-full-tests.log"
+  },
+  "lint": "verification/fx-idle-version-lint.log",
+  "version": "0.0.0.0",
+  "native_report": "verification\\fx-idle-version-native.json",
+  "underflows": 0,
+  "callbacks": 196,
+  "offline_dry_median_reduction_percent": 93.87593929307263,
+  "benchmark_note": "two DSP chains, not whole engine CPU or real-time scheduling",
+  "live": {
+    "checked_at": "2026-12-20T18:53:07.290872+01:00",
+    "windows": [
+      {
+        "title": "PILLDJ · Neon Console",
+        "pid": 21372,
+        "visible": true,
+        "maximized": true
+      }
+    ]
+  },
+  "source_older_than_native_report": true,
+  "sha256": {
+    "audio/effects.py": "075d782fd6cfdb5671767d53b963c2545c2fed613f1fecbe4695ab80750e5f11",
+    "main.py": "3653a0c5af9872695cb82a9a55c1daaff8237edc50dd3bf46585d35cc5312e78",
+    "ui/mixer_widget.py": "93cb231c4923ca79ab1319de321d5b2b1f6c7ba78ca65a30d9765541c66c3bac",
+    "utils/identity.py": "3cc34160c987ed3da4ebf69b3f4398534405afefbaa035af113ec0dbffc4bb43",
+    "utils/verification_banks.py": "fe8020197747a13a6ef10d795b739b78c72859c2c2f102c69c3a4e73161e8b47",
+    "tests/test_fx_idle.py": "c0829505d5f360570019b3eb3c14e23f9e1169aa8fb468e8044c3fd96766a987",
+    "tests/test_identity.py": "8a3743a26121cb73dbe439fbd01449601aa5ff78b62f43eba12ce89b84d4c5f1",
+    "themes/default.qss": "93744e087de6a616990621d94a5474d3f18f75fa5411f4e7effc57816f1a49b9",
+    "branding.json": "6dddb74486b95229a2ce0560349d4afb3f675e351c2e138770a216860f161501"
+  }
+}

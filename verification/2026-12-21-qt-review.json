@@ -1,0 +1,70 @@
+{
+  "decision": "APPROVE",
+  "scope": "Qt Quick development prototype sources, transport and controller; no production/distribution or full PyQt parity approval",
+  "reviewer": "/root/qt_reviewer",
+  "resolved_findings": [
+    "Strict wire integer version and exact ASCII identifiers",
+    "Malformed payload tests use valid envelopes",
+    "One latest-state mailbox and pending Qt notification",
+    "Discard/requery stale library revision and changed searches",
+    "Single shared library panel reparented to overlay",
+    "Gesture IDs unique per press and separate active control map",
+    "Endpoint matches Python simple-name contract",
+    "Copied QJsonValue avoids lifetime of temporary QJsonValueRef",
+    "Real peak auto-range and resize update for waveform",
+    "Configured approved bank order; invalid pressed pads do not light"
+  ],
+  "independent_checks": {
+    "ctest": "2/2 passed; 0.10 seconds on final authored sources at check time",
+    "python_ruff": "launch.py and native_check.py check+format green",
+    "qml_lint": "Executed target pilldj_quick_qmllint; exit 0, no warnings; dependency quick build green",
+    "raw_real_pipe": "Valid hello accepted; malformed float/exponent version, identifier LF, surrogate and escaped duplicate rejected"
+  },
+  "evidence_reviewed": {
+    "native_report": "verification/2026-12-21-qt-native-check.json",
+    "report_phase": "first successful GUI+physical-audio run; expanded final QA pending at review issuance",
+    "callbacks": 3277,
+    "underflows": 0,
+    "both_decks_rendered_playing": true,
+    "same_host_reconnection": true,
+    "output_peak": 0.012100892685229162,
+    "screenshot": "verification/2026-12-21-qt-quick-native.png"
+  },
+  "limits": [
+    "Review did not open physical audio or MIDI; audio evidence executed by parent and read independently.",
+    "Expanded pause350ms, overlay geometry restoration and 1280x720 QA must finish before calling that verification complete.",
+    "No Rust/PyQt comparative benchmark, latency/performance superiority, long session, physical MIDI/ASIO or distribution certification.",
+    "README clearly documents unavailable crossfade/SYNC, MIDI view publication, advanced setup/stems/sampler dialogs, disks tree and drag/drop.",
+    "/wd4702 applies only Qt-generated registration/AOT units, authored C++ remains /W4 /WX.",
+    "Initial mojibake observation withdrawn: reviewer harness read UTF8 JSON as Windows default encoding; explicit UTF8 final probe text correct."
+  ],
+  "source_hashes": {
+    "frontend-qt/.clang-format": "985b3098d31177e268172cdbc1fa18112ebb1a3ef511e5e0b8c8d3c2ffa202b7",
+    "frontend-qt/CMakeLists.txt": "2719a69131582507005c109d2b7db89b5d6c6280a852fc5513ccbacefaad2447",
+    "frontend-qt/launch.py": "e894e1be8ee265946b2dab414a51e727280f3ec2318a1aa3d7fd07a8dd2d8ede",
+    "frontend-qt/README.md": "3a7cba0e2d702ac0bdfb06c64ba796ae2e55eef83b9021f3917ca3a314e0e663",
+    "frontend-qt/settings.json": "8cc5768a3801aecb6787e57d0ce1642be77a0852d1232349201e502c3d5129ca",
+    "frontend-qt/qml/DeckPanel.qml": "df582106e738b066edc9a79d6d99cf0b8538d03922cfd4fb1b8af70ba8a1f9d8",
+    "frontend-qt/qml/HardwareDial.qml": "a22d9c2c9370cd349d98cf930473a94bcded169626bb84957b540ea641933d20",
+    "frontend-qt/qml/HardwarePanel.qml": "fcda11c18d8195c46e73145ab2a7ada2262e7c6dbdd1d1861dc2c874a33fffd4",
+    "frontend-qt/qml/Jog.qml": "8c0bbc36c7e13a8650dd45b060644bc1f9801895332947945bec74240213c9e6",
+    "frontend-qt/qml/LibraryPanel.qml": "2b049dd883d610dd2bd02c77c78ef9a91a913e49f10257295bf0e2122a3eb101",
+    "frontend-qt/qml/Main.qml": "933b3f13f9e3275e453e878301804caa90ac675144d188ccd4d5eee6db550015",
+    "frontend-qt/qml/MixerPanel.qml": "c48c3f461a53d1bdf598eb22b7162c5575fd691eaf28b71467461986e6428054",
+    "frontend-qt/qml/NeonButton.qml": "1c7497c2116562050dc97adb5c41c8b9ff5297f1d4510394f58755fed676ea48",
+    "frontend-qt/qml/WaveView.qml": "3eb3ba825468fcfdb3a9fb2fb7881cbd76efa57f560e3b3ae778daf86ae2c909",
+    "frontend-qt/src/console_controller.cpp": "9335545665f97467f63ee6014c3f755b32230226f7b733910c1dea1837dc6375",
+    "frontend-qt/src/console_controller.h": "6575fd11daa190f9ef6e140349ba9354651603d35d433fc95e2689501f0edd40",
+    "frontend-qt/src/frame_codec.cpp": "373013c15608f09fb41bb1d25a1c3867763d8fae79aa22c4cdbb93f621c3add2",
+    "frontend-qt/src/frame_codec.h": "5ecca50810bdf01da411868af8b2dbd53ce003490b75f11dda4cb7f8fa31e1b8",
+    "frontend-qt/src/main.cpp": "d3753917d639ac6d4f737cd8a6b9c9eb151829f8e215830671454bc9466c8f6e",
+    "frontend-qt/src/pipe_client.cpp": "5c788f78ee55dec200c6ef2931b250bdb255044e8262408bb62d72676c4f4ed2",
+    "frontend-qt/src/pipe_client.h": "1d07c478d6ff128738d3a79d9fc8c14f0f2e66e61b2462fe05e8897fd2df0dab",
+    "frontend-qt/src/wave_item.cpp": "accee8cc3a059097c1ae2949720db30f0ddcb03d97e57d84ba44dc86d283699f",
+    "frontend-qt/src/wave_item.h": "df24557d775be37b7ddc7657c8c1eb1d7a015787071cd6cbe40e629111701c90",
+    "frontend-qt/tests/codec_tests.cpp": "ec913bf1675a878f8ce09da344d175478da93f2b4d278540d7b83f7ba763c365",
+    "frontend-qt/tests/controller_tests.cpp": "98e56a328eada3e70267f6548dbbb6e14cc85bb89019071bf5b1ca350db3fdf2",
+    "frontend-qt/tests/native_check.py": "b6b2645335d10acbfec9ee4082d23dc07ccb3a69530be8e93cdfde01e664eb3e",
+    "frontend-qt/tests/pipe_probe.cpp": "138ae95f5c34d64d6e2afb31bf55c4818e2ca542163c0a12f7988540203cdda7"
+  }
+}

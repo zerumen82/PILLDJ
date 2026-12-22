@@ -1,0 +1,17 @@
+{
+  "audio": {
+    "output_device": null
+  },
+  "appearance": {
+    "metrics": {
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "analysis": {
+    "max_seconds": 20.0
+  },
+  "performance": {
+    "cue_directory": "inpulse-verification-cues"
+  }
+}

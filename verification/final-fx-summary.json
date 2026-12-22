@@ -1,0 +1,17 @@
+{
+  "exe_sha256": "b98f0c8c51eef7bbe108f76a05f36df86c819147c63658075f66526f7fdc1d36",
+  "exe_bytes": 142144338,
+  "fx_report": "fx-exe.json",
+  "stems_report": "stems-after-fx.json",
+  "fx_passed": true,
+  "stems_passed": true,
+  "native_window": [
+    1280,
+    720
+  ],
+  "fx_callbacks": 98,
+  "fx_underflows": 0,
+  "stems_callbacks": 89,
+  "stems_underflows": 0,
+  "independent_review": "pending"
+}

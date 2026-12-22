@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "errors": [],
+  "source": "Native Windows physical output, labeled synthetic fixture",
+  "evidence": [
+    {
+      "action": "initial",
+      "pid": 28192,
+      "cue": 22016,
+      "position": 23296.0,
+      "diagnostics": {
+        "block_ms": 5.804988662131519,
+        "requested_latency": "low",
+        "reported_output_ms": 23.49206349206349,
+        "cpu_load": 0.07878404902475382,
+        "callback_p95_ms": 1.0693999676732324,
+        "callback_max_ms": 2.1712000016123056,
+        "underflows": 0,
+        "execution_mode": "process",
+        "worker_pid": 28192
+      }
+    },
+    {
+      "action": "stop",
+      "exitcode": 0,
+      "seconds": 0.125
+    },
+    {
+      "action": "restarted",
+      "pid": 10160,
+      "position": 45568.0,
+      "cue": 22016
+    },
+    {
+      "action": "crash_detected",
+      "error": "Comunicación con audio interrumpida: [WinError 232] Se está cerrando la canalización"
+    },
+    {
+      "action": "recovered",
+      "pid": 32288,
+      "diagnostics": {
+        "block_ms": 5.804988662131519,
+        "requested_latency": "low",
+        "reported_output_ms": 23.49206349206349,
+        "cpu_load": 0.0,
+        "callback_p95_ms": null,
+        "callback_max_ms": null,
+        "underflows": 0,
+        "execution_mode": "process",
+        "worker_pid": 32288
+      }
+    },
+    {
+      "action": "stop",
+      "exitcode": 0,
+      "seconds": 0.17199999996228144
+    },
+    {
+      "action": "invalid_device",
+      "error": "No output device matching 'PILLDJ nonexistent verification output'"
+    }
+  ],
+  "elapsed_seconds": 10.812000000034459
+}

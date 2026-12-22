@@ -1,0 +1,50 @@
+[
+  {
+    "variant": "dj-equilibrada",
+    "actualViewport": 1104,
+    "width": 1024,
+    "height": 724,
+    "overflow": [],
+    "actualWaveformBars": 256,
+    "allPreviewButtonsDisabled": true,
+    "fileRows": 1,
+    "documentOverflow": false,
+    "screenshot": "verification\\dj-equilibrada-1120.png"
+  },
+  {
+    "variant": "dj-mesa",
+    "actualViewport": 1104,
+    "width": 1024,
+    "height": 724,
+    "overflow": [],
+    "actualWaveformBars": 256,
+    "allPreviewButtonsDisabled": true,
+    "fileRows": 1,
+    "documentOverflow": false,
+    "screenshot": "verification\\dj-mesa-1120.png"
+  },
+  {
+    "variant": "dj-ondas",
+    "actualViewport": 1104,
+    "width": 1024,
+    "height": 724,
+    "overflow": [],
+    "actualWaveformBars": 256,
+    "allPreviewButtonsDisabled": true,
+    "fileRows": 1,
+    "documentOverflow": false,
+    "screenshot": "verification\\dj-ondas-1120.png"
+  },
+  {
+    "variant": "dj-equilibrada",
+    "actualViewport": 500,
+    "width": 288,
+    "height": 1224,
+    "overflow": [],
+    "actualWaveformBars": 256,
+    "allPreviewButtonsDisabled": true,
+    "fileRows": 1,
+    "documentOverflow": false,
+    "screenshot": "verification\\dj-equilibrada-narrow.png"
+  }
+]

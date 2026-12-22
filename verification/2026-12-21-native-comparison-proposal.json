@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-21",
+  "kind": "proposal_not_benchmark_result",
+  "user_choice": "C++/QML versus Rust/Slint",
+  "comparison_choice_authorized": true,
+  "dependency_installation_authorized": false,
+  "prototype_builds_authorized": false,
+  "distribution_build_suspended": true,
+  "implemented": false,
+  "benchmark_status": "not_run",
+  "document": "docs/design/2026-12-21-comparacion-qt-rust.md",
+  "existing_tools": {
+    "cmake": "4.3.3",
+    "rustc": "1.94.0",
+    "cargo": "1.94.0",
+    "msvc": "14.44.35207",
+    "qt_cpp_sdk_found_in_checked_locations": false
+  },
+  "proposed_tools": {
+    "qt": {
+      "version": "6.12.1",
+      "target": "msvc2022_64",
+      "modules": ["qtbase", "qtdeclarative", "qtsvg", "qttools", "qtshadertools"],
+      "root": ".tools/qt/6.12.1"
+    },
+    "rust": {
+      "toolchain": "1.100.1-x86_64-pc-windows-msvc",
+      "components": ["rustfmt", "clippy"],
+      "change_global_default": false,
+      "slint_declared_minimum_rust": "1.95"
+    }
+  },
+  "proposed_rust_direct_dependencies": {
+    "slint": {
+      "version": "=1.19.1",
+      "default_features": false,
+      "features": ["std", "compat-1-18", "backend-winit", "renderer-femtovg-wgpu", "accessibility"]
+    },
+    "slint-build": {"version": "=1.19.1", "kind": "build"},
+    "tokio": {
+      "version": "=1.55.0",
+      "default_features": false,
+      "features": ["rt", "net", "io-util", "time", "sync"]
+    },
+    "serde_json": {"version": "=1.0.157"},
+    "windows-sys": {
+      "version": "=0.101.0",
+      "features": ["Win32_Foundation", "Win32_Storage_FileSystem", "Win32_System_IO", "Win32_System_Pipes", "Win32_Security"]
+    }
+  },
+  "transitive_dependencies": "Resolve only after authorization; retain Cargo.lock, dependency tree and license inventory",
+  "transport_gate": {
+    "status": "source_review_only_not_executed",
+    "client_access_mask": "0x00100003",
+    "overlapped": true,
+    "preserve_server_acl": true,
+    "qt_proposal": "CreateFileW with existing specific rights, then QLocalSocket::setSocketDescriptor",
+    "rust_proposal": "CreateFileW with existing specific rights, then Tokio NamedPipeClient::from_raw_handle",
+    "must_test": ["ownership", "cancellation", "fragmentation", "Unicode", "strict JSON", "restricted token denial", "EOF", "timeout", "client loss and reconnect"]
+  },
+  "measurement_plan": {
+    "same_backend": true,
+    "one_external_client_at_a_time": true,
+    "same_audio_device_and_parameters": true,
+    "same_visual_layout_and_assets": true,
+    "include_backend_audio_and_analysis_processes": true,
+    "proposed_repetitions": 3,
+    "proposed_warmup_seconds": 10,
+    "proposed_measurement_seconds": 60,
+    "metrics": ["CPU", "private bytes", "private working set", "render intervals", "input to observed state", "pipe RTT", "audio callback duration", "underflows", "startup", "artifact size"],
+    "physical_display_latency_measured": false
+  }
+}

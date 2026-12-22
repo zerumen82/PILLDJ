@@ -1,0 +1,45 @@
+{
+  "passed": false,
+  "errors": [
+    "Tiempo agotado en analyze",
+    "El coste p95 del callback no deja margen al bloque",
+    "Carga de audio sin margen suficiente"
+  ],
+  "source": "Native Windows Qt, physical output, labeled synthetic fixtures",
+  "audio": {
+    "block_ms": 2.9024943310657596,
+    "requested_latency": "low",
+    "reported_output_ms": 23.49206349206349,
+    "cpu_load": 1.4066393707547376,
+    "callback_p95_ms": 8.386774992686696,
+    "callback_max_ms": 102.97409998020157,
+    "underflows": 0
+  },
+  "profile": {},
+  "callbacks": 8011,
+  "underflows": 0,
+  "snapshot_seconds": 2.632562358276644,
+  "snapshot_peak": 0.010260755938997768,
+  "mix_order": [
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-128-files\\analysis-C.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-128-files\\deck-A.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-128-files\\deck-B.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-128-files\\deck-A.wav"
+  ],
+  "persisted_order": [
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-128-files\\analysis-C.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-128-files\\deck-A.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-128-files\\deck-B.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-128-files\\deck-A.wav"
+  ],
+  "analyzed_features": null,
+  "loaded_deck_b": "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-128-files\\deck-B.wav",
+  "cache_load_seconds": null,
+  "window": [
+    1920,
+    1129
+  ],
+  "window_maximized": true,
+  "ui_timer_p95_ms": 172.0000000204891,
+  "elapsed_seconds": 92.01600000000326
+}

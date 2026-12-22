@@ -1,0 +1,1 @@
+[{"action": "get_state"}, {"action": "set_control", "deck": "B", "control": "gain", "value": 0.65}, {"action": "get_state"}, {"action": "load_track", "deck": "A", "path": "missing-relative.wav"}, {"action": "library_query", "scope": "mix"}]

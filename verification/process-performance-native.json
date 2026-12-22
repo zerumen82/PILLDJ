@@ -1,0 +1,73 @@
+{
+  "application_name": "PILLDJ",
+  "window_title": "PILLDJ · Neon Console",
+  "passed": false,
+  "errors": [
+    "Tiempo agotado",
+    "Persistencia deck A: [Errno 2] No such file or directory: 'C:\\\\Users\\\\INdaHouse\\\\AppData\\\\Local\\\\PILLDJ\\\\looproll-autoloop-verification-cues\\\\6e89faeae1d269798e394f747409a4d033ad8d36262c6a8786a9a7290898ca2d.json'",
+    "Persistencia deck B: [Errno 2] No such file or directory: 'C:\\\\Users\\\\INdaHouse\\\\AppData\\\\Local\\\\PILLDJ\\\\looproll-autoloop-verification-cues\\\\91191a46320e675c8dc4d5c5ddaa4904be87bc775f1b1c227dbc56a6d7987656.json'",
+    "Sin muestras reales de salida",
+    "SYNC no dejó evidencia de fase alineada",
+    "No se recorrieron todos los pads",
+    "No se completaron los gestos de jog",
+    "No se guardaron los ocho Hot Cues de ambos decks"
+  ],
+  "underflows_total": 0,
+  "playback_callbacks": 15642,
+  "sample_rate": 44100,
+  "audio_device": "8",
+  "physical_output_channels": 2,
+  "master_channels": [
+    0,
+    1
+  ],
+  "bpm": {
+    "A": null,
+    "B": null
+  },
+  "beat_counts": {
+    "A": 0,
+    "B": 0
+  },
+  "sync_at_audio_block_start": null,
+  "pad_states_exercised": [],
+  "hotcue_frames": {
+    "A": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "B": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "restored_hotcue_frames": {},
+  "hotcue_keys": {},
+  "persisted_hotcue_seconds": {},
+  "hotcue_directory": "C:\\Users\\INdaHouse\\AppData\\Local\\PILLDJ\\looproll-autoloop-verification-cues",
+  "central_fx_count": 4,
+  "fx_depth_b": 1.0,
+  "snapshot_seconds": 0.0,
+  "snapshot_peak": 0,
+  "window": [
+    1920,
+    1009
+  ],
+  "window_maximized": true,
+  "screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\process-performance-native.png",
+  "elapsed_seconds": 91.36000000004424,
+  "performance_extended": true,
+  "jog_gestures": []
+}

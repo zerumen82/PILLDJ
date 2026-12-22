@@ -1,0 +1,137 @@
+{
+  "passed": true,
+  "errors": [],
+  "physical_input_required": true,
+  "button_events": [
+    {
+      "source": "midi:DJControl Inpulse 500 0",
+      "action": {
+        "action": "fx_button",
+        "slot": 0,
+        "pressed": true
+      },
+      "selected": [
+        "flanger"
+      ],
+      "seconds": 38.125
+    },
+    {
+      "source": "midi:DJControl Inpulse 500 0",
+      "action": {
+        "action": "fx_button",
+        "slot": 0,
+        "pressed": false
+      },
+      "selected": [
+        "flanger"
+      ],
+      "seconds": 38.43799999996554
+    },
+    {
+      "source": "midi:DJControl Inpulse 500 0",
+      "action": {
+        "action": "fx_button",
+        "slot": 1,
+        "pressed": true
+      },
+      "selected": [
+        "flanger",
+        "tremolo"
+      ],
+      "seconds": 38.98499999998603
+    },
+    {
+      "source": "midi:DJControl Inpulse 500 0",
+      "action": {
+        "action": "fx_button",
+        "slot": 1,
+        "pressed": false
+      },
+      "selected": [
+        "flanger",
+        "tremolo"
+      ],
+      "seconds": 39.20299999997951
+    },
+    {
+      "source": "midi:DJControl Inpulse 500 0",
+      "action": {
+        "action": "fx_button",
+        "slot": 2,
+        "pressed": true
+      },
+      "selected": [
+        "flanger",
+        "gate",
+        "tremolo"
+      ],
+      "seconds": 39.65599999995902
+    },
+    {
+      "source": "midi:DJControl Inpulse 500 0",
+      "action": {
+        "action": "fx_button",
+        "slot": 2,
+        "pressed": false
+      },
+      "selected": [
+        "flanger",
+        "gate",
+        "tremolo"
+      ],
+      "seconds": 39.90599999995902
+    },
+    {
+      "source": "midi:DJControl Inpulse 500 0",
+      "action": {
+        "action": "fx_button",
+        "slot": 3,
+        "pressed": true
+      },
+      "selected": [
+        "crusher",
+        "flanger",
+        "gate",
+        "tremolo"
+      ],
+      "seconds": 40.29699999996228
+    }
+  ],
+  "slots_seen": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "assignments": [
+    "flanger",
+    "tremolo",
+    "gate",
+    "crusher"
+  ],
+  "fx_levels": {
+    "delay": 0.0,
+    "reverb": 0.0,
+    "lpf": 0.0,
+    "hpf": 0.0,
+    "flanger": 1.0,
+    "tremolo": 1.0,
+    "gate": 1.0,
+    "crusher": 1.0
+  },
+  "midi_events": 2193,
+  "midi_jsonl": "D:\\PROJECTS\\PILLDJ\\verification\\inpulse-controller-live.jsonl",
+  "input_ports": [
+    "DJControl Inpulse 500 0"
+  ],
+  "output_ports": [
+    "Microsoft GS Wavetable Synth 0",
+    "DJControl Inpulse 500 1"
+  ],
+  "audio_device": "16",
+  "callbacks": 1613,
+  "underflows": 0,
+  "snapshot_seconds": 14.071292517006803,
+  "sample_rate": 44100,
+  "elapsed_seconds": 40.96899999998277
+}

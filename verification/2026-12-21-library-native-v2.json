@@ -1,0 +1,797 @@
+{
+  "passed": false,
+  "errors": [
+    "MIX no se guardó mientras Qt estaba bloqueado",
+    "No se capturaron muestras reales del master"
+  ],
+  "source": "Native Windows Qt, physical output, labeled synthetic fixtures",
+  "analysis_background_priority": true,
+  "audio": {
+    "block_ms": 5.804988662131519,
+    "requested_latency": "low",
+    "timer_resolution_request_ms": 1,
+    "reported_output_ms": 23.49206349206349,
+    "cpu_load": 0.3288178287769487,
+    "callback_p95_ms": 2.4183149999771554,
+    "callback_max_ms": 2.558200000294164,
+    "control_to_callback_p95_ms": null,
+    "ipc_to_callback_p95_ms": null,
+    "underflows": 0,
+    "execution_mode": "process",
+    "worker_pid": 5736,
+    "bridge_cycle_p95_ms": 3.3296750000317843
+  },
+  "profile": {},
+  "callbacks": 175,
+  "underflows": 0,
+  "snapshot_seconds": 0.0,
+  "snapshot_peak": 0,
+  "mix_order": [
+    "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-A.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-B.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\analysis-C.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-A.wav"
+  ],
+  "persisted_order": [
+    "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-A.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-B.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\analysis-C.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-A.wav"
+  ],
+  "analyzed_features": null,
+  "loaded_deck_b": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-B.wav",
+  "cache_load_seconds": null,
+  "audio_stop_seconds": 0.1253887000002578,
+  "audio_worker_exitcode": 0,
+  "window": [
+    1920,
+    1009
+  ],
+  "window_maximized": true,
+  "window_active": true,
+  "ui_timer_p95_ms": null,
+  "elapsed_seconds": 18.54736559999992,
+  "overlay": {},
+  "backend_api": {
+    "client_identity": {
+      "pid": 17140,
+      "server_pid": 14816
+    },
+    "endpoint": "\\\\.\\pipe\\pilldj-native-68864ffdf8f14cbf8f82034dd744f971",
+    "commands": [
+      "fx",
+      "get_state",
+      "get_waveform",
+      "hello",
+      "library",
+      "library_query",
+      "load_track",
+      "performance",
+      "set_control",
+      "transport"
+    ],
+    "applied_ack": false,
+    "library_initial": {
+      "revision": 16,
+      "mix_revision": 2,
+      "scope": "mix",
+      "offset": 0,
+      "next_offset": null,
+      "total": 4,
+      "rows": [
+        {
+          "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-A.wav",
+          "duration": 20.0,
+          "bpm": 120.18531976744185,
+          "note": "A",
+          "status": "Analizado",
+          "error": null,
+          "id": "2b85c06087ad4f57872d903e8f394402",
+          "name": "deck-A.wav",
+          "order": 1
+        },
+        {
+          "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-B.wav",
+          "duration": 20.0,
+          "bpm": 120.18531976744185,
+          "note": "E",
+          "status": "Analizado",
+          "error": null,
+          "id": "d290b3679b06414db2b3941639b6c3a6",
+          "name": "deck-B.wav",
+          "order": 2
+        },
+        {
+          "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\analysis-C.wav",
+          "duration": 20.0,
+          "bpm": null,
+          "note": null,
+          "status": "Sin análisis BPM",
+          "error": null,
+          "id": "cf95833647ab45ccbb8f4584c0a81d3c",
+          "name": "analysis-C.wav",
+          "order": 3
+        },
+        {
+          "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-A.wav",
+          "duration": 20.0,
+          "bpm": 120.18531976744185,
+          "note": "A",
+          "status": "Analizado",
+          "error": null,
+          "id": "14e53b64ef004f9d90979ce7de63fba1",
+          "name": "deck-A.wav",
+          "order": 4
+        }
+      ]
+    },
+    "blocked_ui_probe": {
+      "blocked_seconds": 1.0005706000001737,
+      "reply_completed_while_blocked": true,
+      "round_trip_batch_seconds": 0.8073570999999902,
+      "callbacks_before": 0,
+      "callbacks_after": 172,
+      "position_before": null,
+      "position_after": 0.8068934240362812,
+      "requested_gain_db": 3.6000000000000005
+    },
+    "library_blocked_probe": {
+      "before": {
+        "version": 1,
+        "session_id": "native-ipc-qa",
+        "request_id": "4d155da533e74872b0fe2e3e1c809173",
+        "kind": "result",
+        "payload": {
+          "closed": false,
+          "fx": {
+            "assignments": [
+              "delay",
+              "reverb",
+              "flanger",
+              "crusher"
+            ],
+            "selected": [
+              "crusher",
+              "delay",
+              "flanger",
+              "reverb"
+            ],
+            "mode": "toggle",
+            "amounts": {
+              "A": 0.8,
+              "B": 0.8
+            },
+            "bypass": {
+              "A": false,
+              "B": false
+            }
+          },
+          "library": {
+            "revision": 17,
+            "mix_revision": 2,
+            "mix_ready": true,
+            "saved_mix_revision": 2,
+            "current_folder": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files",
+            "folder_generation": 1,
+            "folder_revision": 2,
+            "browsing": false,
+            "scans_pending": 0,
+            "progress": "",
+            "error": null,
+            "analysis_generation": 0,
+            "analysis_running": false,
+            "analysis_paused": false,
+            "analysis_completed": 0,
+            "analysis_total": 0,
+            "entry_count": 3,
+            "mix_count": 4,
+            "closed": false
+          },
+          "audio": {
+            "running": true,
+            "sample_rate": 44100,
+            "block_size": 256,
+            "last_error": ""
+          },
+          "decks": {
+            "A": {
+              "track_id": "3d17ce6c845c4a079427e38297503fa9",
+              "generation": 1,
+              "filename": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-A.wav",
+              "duration_seconds": 20.0,
+              "requested_playing": false,
+              "rendered_playing": null,
+              "position_seconds": null,
+              "rms": null,
+              "bpm": 120.18531976744185,
+              "performance": {
+                "bank": "hotcue",
+                "vinyl": true,
+                "slip": false,
+                "pressed_slots": [],
+                "sample_loading": [],
+                "sample_errors": {},
+                "sample_generations": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "sample_files": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "sample_active": []
+              },
+              "rendered_performance": null,
+              "requested_controls": {
+                "gain_db": 0.0,
+                "volume": 1.0,
+                "pitch": 0.0,
+                "eq_mode": "traditional",
+                "knobs": {
+                  "gain": 0.5,
+                  "high": 0.5,
+                  "mid": 0.5,
+                  "low": 0.5,
+                  "aux": 0.5
+                }
+              },
+              "load": {
+                "generation": 1,
+                "phase": "ready",
+                "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-A.wav",
+                "error": null
+              }
+            },
+            "B": {
+              "track_id": "441e3f4f5c7d4d4b961dd8b52058984c",
+              "generation": 1,
+              "filename": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-B.wav",
+              "duration_seconds": 20.0,
+              "requested_playing": false,
+              "rendered_playing": null,
+              "position_seconds": null,
+              "rms": null,
+              "bpm": 120.18531976744185,
+              "performance": {
+                "bank": "hotcue",
+                "vinyl": true,
+                "slip": false,
+                "pressed_slots": [],
+                "sample_loading": [],
+                "sample_errors": {},
+                "sample_generations": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "sample_files": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "sample_active": []
+              },
+              "rendered_performance": null,
+              "requested_controls": {
+                "gain_db": 3.6000000000000005,
+                "volume": 1.0,
+                "pitch": 0.0,
+                "eq_mode": "traditional",
+                "knobs": {
+                  "gain": 0.65,
+                  "high": 0.5,
+                  "mid": 0.5,
+                  "low": 0.5,
+                  "aux": 0.5
+                }
+              },
+              "load": {
+                "generation": 1,
+                "phase": "ready",
+                "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-B.wav",
+                "error": null
+              }
+            }
+          }
+        }
+      },
+      "changed": {
+        "version": 1,
+        "session_id": "native-ipc-qa",
+        "request_id": "15c0795571b54bd0a3d7d79a798f53dd",
+        "kind": "accepted",
+        "payload": {
+          "deck": "B",
+          "control": "gain"
+        }
+      },
+      "after": {
+        "version": 1,
+        "session_id": "native-ipc-qa",
+        "request_id": "e9d32573341340f2ad1a5549e765ecaa",
+        "kind": "result",
+        "payload": {
+          "closed": false,
+          "fx": {
+            "assignments": [
+              "delay",
+              "reverb",
+              "flanger",
+              "crusher"
+            ],
+            "selected": [
+              "crusher",
+              "delay",
+              "flanger",
+              "reverb"
+            ],
+            "mode": "toggle",
+            "amounts": {
+              "A": 0.8,
+              "B": 0.8
+            },
+            "bypass": {
+              "A": false,
+              "B": false
+            }
+          },
+          "library": {
+            "revision": 19,
+            "mix_revision": 4,
+            "mix_ready": true,
+            "saved_mix_revision": 2,
+            "current_folder": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files",
+            "folder_generation": 1,
+            "folder_revision": 2,
+            "browsing": false,
+            "scans_pending": 0,
+            "progress": "",
+            "error": null,
+            "analysis_generation": 0,
+            "analysis_running": false,
+            "analysis_paused": false,
+            "analysis_completed": 0,
+            "analysis_total": 0,
+            "entry_count": 3,
+            "mix_count": 4,
+            "closed": false
+          },
+          "audio": {
+            "running": true,
+            "sample_rate": 44100,
+            "block_size": 256,
+            "last_error": ""
+          },
+          "decks": {
+            "A": {
+              "track_id": "3d17ce6c845c4a079427e38297503fa9",
+              "generation": 1,
+              "filename": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-A.wav",
+              "duration_seconds": 20.0,
+              "requested_playing": true,
+              "rendered_playing": true,
+              "position_seconds": 0.8068934240362812,
+              "rms": 0.0003299382803693855,
+              "bpm": 120.18531976744185,
+              "performance": {
+                "bank": "hotcue",
+                "vinyl": true,
+                "slip": false,
+                "pressed_slots": [],
+                "sample_loading": [],
+                "sample_errors": {},
+                "sample_generations": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "sample_files": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "sample_active": []
+              },
+              "rendered_performance": {
+                "jogging": false,
+                "rolling": false,
+                "slicing": false,
+                "hotcue_seconds": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "loop_region_seconds": null,
+                "loop_length_beats": null
+              },
+              "requested_controls": {
+                "gain_db": 0.0,
+                "volume": 1.0,
+                "pitch": 0.0,
+                "eq_mode": "traditional",
+                "knobs": {
+                  "gain": 0.5,
+                  "high": 0.5,
+                  "mid": 0.5,
+                  "low": 0.5,
+                  "aux": 0.5
+                }
+              },
+              "load": {
+                "generation": 1,
+                "phase": "ready",
+                "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-A.wav",
+                "error": null
+              }
+            },
+            "B": {
+              "track_id": "441e3f4f5c7d4d4b961dd8b52058984c",
+              "generation": 1,
+              "filename": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-B.wav",
+              "duration_seconds": 20.0,
+              "requested_playing": true,
+              "rendered_playing": true,
+              "position_seconds": 0.8068934240362812,
+              "rms": 0.0007021536613673468,
+              "bpm": 120.18531976744185,
+              "performance": {
+                "bank": "hotcue",
+                "vinyl": true,
+                "slip": false,
+                "pressed_slots": [],
+                "sample_loading": [],
+                "sample_errors": {},
+                "sample_generations": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "sample_files": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "sample_active": []
+              },
+              "rendered_performance": {
+                "jogging": false,
+                "rolling": false,
+                "slicing": false,
+                "hotcue_seconds": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "loop_region_seconds": null,
+                "loop_length_beats": null
+              },
+              "requested_controls": {
+                "gain_db": 3.6000000000000005,
+                "volume": 1.0,
+                "pitch": 0.0,
+                "eq_mode": "traditional",
+                "knobs": {
+                  "gain": 0.65,
+                  "high": 0.5,
+                  "mid": 0.5,
+                  "low": 0.5,
+                  "aux": 0.5
+                }
+              },
+              "load": {
+                "generation": 1,
+                "phase": "ready",
+                "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-B.wav",
+                "error": null
+              }
+            }
+          }
+        }
+      },
+      "moved": {
+        "version": 1,
+        "session_id": "native-ipc-qa",
+        "request_id": "e77752c9c0c14729b770134401a12246",
+        "kind": "accepted",
+        "payload": {
+          "revision": 18,
+          "mix_revision": 3
+        }
+      },
+      "restored": {
+        "version": 1,
+        "session_id": "native-ipc-qa",
+        "request_id": "f9adb23a13854da3bb9d46c41ce7e1af",
+        "kind": "accepted",
+        "payload": {
+          "revision": 19,
+          "mix_revision": 4
+        }
+      },
+      "saved": {
+        "revision": 19,
+        "mix_revision": 4,
+        "mix_ready": true,
+        "saved_mix_revision": 2,
+        "current_folder": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files",
+        "folder_generation": 1,
+        "folder_revision": 2,
+        "browsing": false,
+        "scans_pending": 0,
+        "progress": "",
+        "error": null,
+        "analysis_generation": 0,
+        "analysis_running": false,
+        "analysis_paused": false,
+        "analysis_completed": 0,
+        "analysis_total": 0,
+        "entry_count": 3,
+        "mix_count": 4,
+        "closed": false
+      }
+    },
+    "final_state": {
+      "closed": false,
+      "fx": {
+        "assignments": [
+          "delay",
+          "reverb",
+          "flanger",
+          "crusher"
+        ],
+        "selected": [
+          "crusher",
+          "delay",
+          "flanger",
+          "reverb"
+        ],
+        "mode": "toggle",
+        "amounts": {
+          "A": 0.8,
+          "B": 0.8
+        },
+        "bypass": {
+          "A": false,
+          "B": false
+        }
+      },
+      "library": {
+        "revision": 19,
+        "mix_revision": 4,
+        "mix_ready": true,
+        "saved_mix_revision": 2,
+        "current_folder": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files",
+        "folder_generation": 1,
+        "folder_revision": 2,
+        "browsing": false,
+        "scans_pending": 0,
+        "progress": "",
+        "error": null,
+        "analysis_generation": 0,
+        "analysis_running": false,
+        "analysis_paused": false,
+        "analysis_completed": 0,
+        "analysis_total": 0,
+        "entry_count": 3,
+        "mix_count": 4,
+        "closed": false
+      },
+      "audio": {
+        "running": true,
+        "sample_rate": 44100,
+        "block_size": 256,
+        "last_error": ""
+      },
+      "decks": {
+        "A": {
+          "track_id": "3d17ce6c845c4a079427e38297503fa9",
+          "generation": 1,
+          "filename": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-A.wav",
+          "duration_seconds": 20.0,
+          "requested_playing": true,
+          "rendered_playing": true,
+          "position_seconds": 0.9984580498866213,
+          "rms": 0.00017393017954761499,
+          "bpm": 120.18531976744185,
+          "performance": {
+            "bank": "hotcue",
+            "vinyl": true,
+            "slip": false,
+            "pressed_slots": [],
+            "sample_loading": [],
+            "sample_errors": {},
+            "sample_generations": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sample_files": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "sample_active": []
+          },
+          "rendered_performance": {
+            "jogging": false,
+            "rolling": false,
+            "slicing": false,
+            "hotcue_seconds": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "loop_region_seconds": null,
+            "loop_length_beats": null
+          },
+          "requested_controls": {
+            "gain_db": 0.0,
+            "volume": 1.0,
+            "pitch": 0.0,
+            "eq_mode": "traditional",
+            "knobs": {
+              "gain": 0.5,
+              "high": 0.5,
+              "mid": 0.5,
+              "low": 0.5,
+              "aux": 0.5
+            }
+          },
+          "load": {
+            "generation": 1,
+            "phase": "ready",
+            "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-A.wav",
+            "error": null
+          }
+        },
+        "B": {
+          "track_id": "441e3f4f5c7d4d4b961dd8b52058984c",
+          "generation": 1,
+          "filename": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-B.wav",
+          "duration_seconds": 20.0,
+          "requested_playing": true,
+          "rendered_playing": true,
+          "position_seconds": 0.9984580498866213,
+          "rms": 0.00027540908674391815,
+          "bpm": 120.18531976744185,
+          "performance": {
+            "bank": "hotcue",
+            "vinyl": true,
+            "slip": false,
+            "pressed_slots": [],
+            "sample_loading": [],
+            "sample_errors": {},
+            "sample_generations": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sample_files": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "sample_active": []
+          },
+          "rendered_performance": {
+            "jogging": false,
+            "rolling": false,
+            "slicing": false,
+            "hotcue_seconds": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "loop_region_seconds": null,
+            "loop_length_beats": null
+          },
+          "requested_controls": {
+            "gain_db": 3.6000000000000005,
+            "volume": 1.0,
+            "pitch": 0.0,
+            "eq_mode": "traditional",
+            "knobs": {
+              "gain": 0.65,
+              "high": 0.5,
+              "mid": 0.5,
+              "low": 0.5,
+              "aux": 0.5
+            }
+          },
+          "load": {
+            "generation": 1,
+            "phase": "ready",
+            "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-library-native-v2-files\\deck-B.wav",
+            "error": null
+          }
+        }
+      }
+    },
+    "framed_requests": 81,
+    "pipe_request_p95_ms": 1.4002200000504668,
+    "pipe_request_max_ms": 1.611000000139029,
+    "transport": "Windows named pipe, separate client process"
+  }
+}

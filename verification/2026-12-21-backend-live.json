@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "source": "Win32 source application window",
+  "windows": [
+    {
+      "title": "PILLDJ · Neon Console",
+      "pid": 43696,
+      "visible": true,
+      "maximized": true
+    }
+  ]
+}

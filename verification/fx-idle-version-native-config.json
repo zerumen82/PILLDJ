@@ -1,0 +1,8 @@
+{
+  "analysis": {
+    "max_seconds": 20.0
+  },
+  "performance": {
+    "cue_directory": "fx-idle-version-cues"
+  }
+}

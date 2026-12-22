@@ -1,0 +1,19 @@
+[
+  {
+    "manifest": "C:\\Users\\INdaHouse\\AppData\\Local\\PILLDJ\\stems\\cache\\9a421cdb6abec27c3411a817cde802ccce856866571663ec0b61cbfe4258e2c7\\manifest.json",
+    "source": "D:\\PROJECTS\\PILLDJ\\verification\\pilldj-stems_input.wav",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 3060 Ti",
+    "sources": [
+      "drums",
+      "bass",
+      "other",
+      "vocals"
+    ],
+    "elapsed_seconds": 11.5,
+    "peak_gpu_bytes": 577916416,
+    "model_checksums": {
+      "955717e8-8726e21a.th": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4"
+    }
+  }
+]

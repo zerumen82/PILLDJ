@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-12-21T10:06:27.950648+01:00",
+  "scope": "Qt-free services and in-process framed JSON API; named pipe/host/supervisor/native frontend pending",
+  "tests": {
+    "passed": true,
+    "count": 236,
+    "seconds": 146.673
+  },
+  "checks": {
+    "ruff check --no-cache main.py audio backend controllers protocol ui utils tests verification/verify_library_session.py": {
+      "exitcode": 0,
+      "output": "All checks passed!"
+    },
+    "ruff format --check main.py audio backend controllers protocol ui utils tests verification/verify_library_session.py": {
+      "exitcode": 0,
+      "output": "103 files already formatted"
+    },
+    "D:\\PROJECTS\\PILLDJ\\venv\\Scripts\\python.exe -m pip check": {
+      "exitcode": 0,
+      "output": "No broken requirements found."
+    }
+  },
+  "configuration_parameters": 316,
+  "local_links_checked": 103,
+  "broken_links": [],
+  "changed_existing_files": [
+    "config.json",
+    "ui\\main_window.py",
+    "utils\\config.py",
+    "tests\\test_config.py"
+  ],
+  "new_python_files": [
+    "backend\\api.py",
+    "backend\\deck_service.py",
+    "backend\\service.py",
+    "backend\\__init__.py",
+    "protocol\\framing.py",
+    "protocol\\__init__.py",
+    "tests/test_ui_protocol.py",
+    "tests/test_deck_service.py",
+    "tests/test_backend_api.py",
+    "tests/test_backend_api_ui.py"
+  ],
+  "source_hashes": {
+    "config.json": "ac7d7f7b222ed43daba34d78200917d1ed54c363410233e592e0de2f2669692d",
+    "ui\\main_window.py": "548a4d90294b0e1dcf9d1e7d5ff24c37737d028e232521cbe0244233d77aebe0",
+    "utils\\config.py": "db1c9557535d333e383476ba2a90016111f495b840c786ef3195b8d1afd8c986",
+    "tests\\test_config.py": "b74611accf742b1b6fdcad493b5c7ae2f7bb756986b99b1825a7d71627d00996",
+    "backend\\api.py": "18d80a56382d3f61bc180438927531cc8070f93eed9ecb68f9490046ed60d810",
+    "backend\\deck_service.py": "adee026bbf7facdde5346f92a13b907dd37975c05eb8a86afc60e6f443cd8fe1",
+    "backend\\service.py": "51fa18de77fa14a72fbc89d6548d24d0ca6d370badd0cf1abcbf3fbfe877bc73",
+    "backend\\__init__.py": "d72f61810779b1d3aea3b30b48e832d8d417bb47e05594117894c8f6488b9498",
+    "protocol\\framing.py": "57de800bbd8e4462341d32df9d1315d89310abb4e1ba06f328d87d1c9623bbc9",
+    "protocol\\__init__.py": "581634f8b3279dd38efe5fb1d6306a8ed90d4d519b144a83a2e169a04c2908fa",
+    "tests/test_ui_protocol.py": "93da180309cf5247ccf34acc812f9aaca54a7c86864e85144aeaef28ce4d5c71",
+    "tests/test_deck_service.py": "f82cc5017580c9b2f330e8245d3fb178524b5235d076a36c0ae52cc7e0d57e23",
+    "tests/test_backend_api.py": "86426fd13a92e695f2bba5b82731fdc0321314cd85b24054f48cace3e32fc548",
+    "tests/test_backend_api_ui.py": "b7b2799d85ba48c4399638396de8997e463807ad57c21f5d514b0f0f9df06d11",
+    "AGENTS.md": "56e503df062062d56af29cf8f327a014e091d5267b0442043bc6eadff448454e",
+    "verification/verify_library_session.py": "22aeb5c64fb0a71a903ddbb6caf387a90e439a5bd03654e4ce43db9722e3fe0c"
+  },
+  "dsp_source_unchanged": true,
+  "theme_assets_and_palette_unchanged": true,
+  "controller_mappings_unchanged": true,
+  "native_report": "verification/2026-12-21-backend-api-native-final.json",
+  "native_json_requests": 11,
+  "applied_ack": false,
+  "midi_still_via_qt": true,
+  "backend_coordinator_separate_process": false,
+  "packages_installed": false,
+  "build_run": false,
+  "independent_review": "pending"
+}

@@ -1,0 +1,209 @@
+{
+  "recorded_at": "2026-12-20T11:00:51.491455+01:00",
+  "status": "SOURCE_REVIEW_READY",
+  "build": "SUSPENDED_BY_USER",
+  "independent_review": "PENDING_APPROVE",
+  "tests": {
+    "full_suite": 154,
+    "seconds": 71.122,
+    "log": "verification/polish-full-tests.log",
+    "final_targeted": {
+      "console": 7,
+      "fx_selection_ui": 4
+    }
+  },
+  "lint": {
+    "passed": true,
+    "format_passed": true,
+    "files": 75,
+    "log": "verification/polish-final-lint.log"
+  },
+  "native": {
+    "passed": true,
+    "errors": [],
+    "application": "PILLDJ",
+    "source": "Python/PyQt native Windows",
+    "fixture_directory": "D:\\PROJECTS\\PILLDJ\\verification\\polish-native-files",
+    "audio_device": "Altavoces (Realtek(R) Audio)",
+    "physical_channels": 2,
+    "sample_rate": 44100,
+    "playback_callbacks": 196,
+    "underflows": 0,
+    "snapshot_seconds": 1.7182766439909296,
+    "snapshot_peak": 0.023568636209880034,
+    "bpm": {
+      "A": 120.18531976744185,
+      "B": 120.18531976744185
+    },
+    "window": [
+      1920,
+      1009
+    ],
+    "window_maximized": true,
+    "available_screen": [
+      1920,
+      1032
+    ],
+    "control_geometry": {
+      "A": {
+        "play": [
+          51,
+          51
+        ],
+        "cue": [
+          51,
+          51
+        ],
+        "pad_height": 44,
+        "font_pt": 10
+      },
+      "B": {
+        "play": [
+          51,
+          51
+        ],
+        "cue": [
+          51,
+          51
+        ],
+        "pad_height": 44,
+        "font_pt": 10
+      }
+    },
+    "layout": {
+      "jog_a_x": 23,
+      "jog_b_x": 1567,
+      "pitch_a_x": 723,
+      "pitch_b_x": 1170,
+      "waveform_a_y": 29,
+      "waveform_b_y": 74
+    },
+    "icon_available": true,
+    "fx_assignments": [
+      "flanger",
+      "reverb",
+      "lpf",
+      "hpf"
+    ],
+    "cue_colors": [
+      "cue_red",
+      "cue_pink",
+      "cue_blue",
+      "cue_yellow",
+      "cue_green",
+      "cue_magenta",
+      "cue_cyan",
+      "cue_violet"
+    ],
+    "banks": [
+      "hotcue",
+      "loop",
+      "slicer",
+      "sampler"
+    ],
+    "loop": {
+      "start": 22528.0,
+      "end": 44544.0,
+      "beats": 1
+    },
+    "observations": [
+      {
+        "bank": "hotcue",
+        "points": 16
+      },
+      {
+        "bank": "loop",
+        "region": {
+          "start": 22528.0,
+          "end": 44544.0,
+          "beats": 1
+        }
+      },
+      {
+        "bank": "slicer",
+        "slot": 2,
+        "timeline": 52224.0
+      },
+      {
+        "bank": "sampler",
+        "active_slots": [
+          0
+        ],
+        "master_peak": 0.009999997913837433
+      },
+      {
+        "control": "direct_fx_selector",
+        "slot": 0,
+        "effect": "flanger",
+        "depth": 1.0
+      }
+    ],
+    "library_rows": 3,
+    "file_actions": [
+      "add_files",
+      "add_folder",
+      "load_A",
+      "load_B",
+      "exit"
+    ],
+    "screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\polish-native.png",
+    "elapsed_seconds": 11.46799999999348
+  },
+  "live_window": {
+    "windows": [
+      {
+        "has_native_icon": true,
+        "visible": true,
+        "title": "PILLDJ · Neon Console",
+        "maximized": true,
+        "pid": 37708
+      }
+    ],
+    "checked_at": "2026-12-20T10:59:51.5795839+01:00"
+  },
+  "icon": {
+    "svg": "themes/assets/pilldj-neon.svg",
+    "ico": "themes/assets/pilldj-neon.ico",
+    "sizes": [
+      16,
+      24,
+      32,
+      48,
+      64,
+      128,
+      256
+    ]
+  },
+  "palette_sources": [
+    "https://virtualdj.com/manuals/virtualdj/appendix/defaultcolors.html",
+    "https://virtualdj.com/manuals/virtualdj/interface/decks/decksadvanced/pads.html",
+    "https://virtualdj.com/forums/239436/VirtualDJ_Technical_Support/Help_setting_a_Default_Hotcue_color.html"
+  ],
+  "physical_rgb_pads": "NOT_VALIDATED",
+  "sha256": {
+    "main.py": "172f9ec5340e7e79f463541476d5c04894e9ea375fcf7c678fdd1d8cbf26549c",
+    "ui/branding.py": "613430d213d31b4582140be1fa3d3b79476a21f979c19b29b42cbd730ebb0cd0",
+    "ui/hardware.py": "ecc0eb5334b83deace1c42c5796ed093476780d6e1033534d1571eb6adfd1a6b",
+    "ui/theme.py": "c4a5e1a31df6f9ca2a583d8160dd16cf461194b9740b582eb34f9d8a6df3e62e",
+    "ui/main_window.py": "c2761ffe3ff9897b6d2bffbd80606338cf0bbbcebab43fc9def56015d55157c6",
+    "ui/mixer_widget.py": "c1f495d9a652ee887febb1afb28966a8a1332aa505d321d8969c1ae90c6b10c1",
+    "ui/fx_launcher.py": "b70589683dc0b36ae0eb9dbb8b8717aa80409b05053a0f7b567da8b9b41ee1d4",
+    "ui/performance_pads.py": "e54f59cd7d90d592d61811dc755bbd483930f3342eb64810b7663cb6bcbee63d",
+    "utils/identity.py": "d71638cca0e7a896e9a6ac198853f672a7d00c344624e84c2bb98fe122c704e5",
+    "utils/config.py": "60aabda6d1ea9def0c548643920e7c7b357dd846ed2e485c0fbd70c01aa12133",
+    "utils/verification_banks.py": "8d7766c99f1787c4eb38e63102cdb59da670cc8e571ca8bb3805db731713d921",
+    "config.json": "30c01279f0bd3515ca7421aad25cf598edc222063ab3f7baabc4f1d9eff7b2bb",
+    "branding.json": "6dddb74486b95229a2ce0560349d4afb3f675e351c2e138770a216860f161501",
+    "themes/default.qss": "69bbc8e3c14e7da200b23af3250c6ac3b524def166aa130ffcf2e6285ffe2f00",
+    "themes/assets/pilldj-neon.svg": "751c09d593fe60cd602aee8493505708eaf8c5bca34d309146ebac1297556db3",
+    "themes/assets/pilldj-neon.png": "f5e1891f7f8da2dbaf86b8eea3a27ae3bc0b64b45dc2554e92d1da5e7376859c",
+    "themes/assets/pilldj-neon.ico": "a82c5855f588a9429077210e1460bf7759bc75b40446a0cfbdea8c66dd120279",
+    "themes/assets/chevron-down.svg": "5ca0d56b165842aef910c8438bb1dbb580a75f8eafc46b9422f8616ff63c32fa",
+    "PILLDJ.spec": "e2f7bdab9a6224170708b5c505ae16772a64832eb12bd2b63341123754422444",
+    "verification/polish-native.json": "1382b4258fddbda1e07aafe9bf6bcbaed5d68b210f43ca46eb966aab43edc67e",
+    "verification/polish-native.png": "87a8d2241c31524b927a6b6cbbb7e19170d787306d90ea398ff2578067d05587",
+    "verification/polish-native-fx-rack.png": "d0edf9e09d965777d5e220a7f69bb526d2eddd3e16a81d40f1f07a50c1c7e4c9",
+    "verification/polish-native-fx-menu.png": "3fc95150385348238204cbbe1514950ec27dcaf879de84cca859500b9c8292a0",
+    "verification/polish-native-hotcues.png": "05fb245bde775de9d23875e1fb5bc1e3f69eabb8edd516334c29cdcdf53aff8a"
+  }
+}

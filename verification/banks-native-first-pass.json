@@ -1,0 +1,61 @@
+{
+  "passed": false,
+  "errors": [
+    "Slicer no entró en el transporte",
+    "No se completaron los bancos: slicer"
+  ],
+  "application": "PILLDJ",
+  "source": "Python/PyQt native Windows",
+  "fixture_directory": "D:\\PROJECTS\\PILLDJ\\verification\\banks-native-files",
+  "audio_device": "Altavoces (Realtek(R) Audio)",
+  "physical_channels": 2,
+  "sample_rate": 44100,
+  "playback_callbacks": 110,
+  "underflows": 0,
+  "snapshot_seconds": 0.9752380952380952,
+  "snapshot_peak": 0.01523917826169768,
+  "bpm": {
+    "A": 120.18531976744185,
+    "B": 120.18531976744185
+  },
+  "window": [
+    1920,
+    1129
+  ],
+  "window_maximized": true,
+  "banks": [
+    "hotcue",
+    "loop",
+    "slicer",
+    "sampler"
+  ],
+  "loop": {
+    "start": 22528.0,
+    "end": 44544.0,
+    "beats": 1
+  },
+  "observations": [
+    {
+      "bank": "hotcue",
+      "points": 16
+    },
+    {
+      "bank": "loop",
+      "region": {
+        "start": 22528.0,
+        "end": 44544.0,
+        "beats": 1
+      }
+    }
+  ],
+  "library_rows": 3,
+  "file_actions": [
+    "add_files",
+    "add_folder",
+    "load_A",
+    "load_B",
+    "exit"
+  ],
+  "screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\banks-native.png",
+  "elapsed_seconds": 12.061999999976251
+}

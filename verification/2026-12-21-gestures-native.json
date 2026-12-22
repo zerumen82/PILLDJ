@@ -1,0 +1,85 @@
+{
+  "passed": false,
+  "source": "Native Windows Qt, separate JSON pipe client, physical output, labeled synthetic audio",
+  "midi_ports_opened": false,
+  "checks": {},
+  "errors": [
+    "AttributeError(\"'Deck' object has no attribute 'beat_times'\")"
+  ],
+  "client": {
+    "pid": 14720,
+    "server_pid": 5764
+  },
+  "hello": {
+    "name": "PILLDJ",
+    "app_version": "0.0.0.0",
+    "host_mode": "embedded",
+    "independent_midi_actions": [
+      "autoloop_step",
+      "autoloop_toggle",
+      "crossfade",
+      "cue",
+      "eq_high",
+      "eq_low",
+      "eq_mid",
+      "filter_fx",
+      "fx_button",
+      "gain",
+      "hotcue",
+      "jog_move",
+      "jog_touch",
+      "pitch",
+      "play_pause",
+      "slip",
+      "sync",
+      "vinyl",
+      "volume"
+    ],
+    "commands": [
+      "fx",
+      "get_state",
+      "get_waveform",
+      "hello",
+      "load_track",
+      "performance",
+      "set_control",
+      "transport"
+    ],
+    "applied_ack": false,
+    "protocol_limits": {
+      "max_message_bytes": 1048576,
+      "read_chunk_bytes": 65536,
+      "max_depth": 24,
+      "identifier_characters": 128
+    },
+    "request_history_size": 128,
+    "control_ranges": {
+      "gain": [
+        0,
+        1
+      ],
+      "low": [
+        0,
+        1
+      ],
+      "mid": [
+        0,
+        1
+      ],
+      "high": [
+        0,
+        1
+      ],
+      "volume": [
+        0,
+        2.0
+      ],
+      "pitch": [
+        -12.0,
+        12.0
+      ]
+    }
+  },
+  "audio_stop_seconds": 1.3399999943430885e-05,
+  "audio_worker_exitcode": null
+}

@@ -1,0 +1,40 @@
+{
+  "application_name": "PILLDJ",
+  "window_title": "PILLDJ · Neon Console",
+  "passed": false,
+  "errors": [
+    "El proceso de análisis terminó sin resultado",
+    "No se capturaron muestras de salida distintas de cero",
+    "No se verificaron los tres modos por fuentes reales"
+  ],
+  "audio_device": "1",
+  "sample_rate": 44100,
+  "block_size": 1024,
+  "callbacks_during_playback": 332,
+  "underflows_during_playback": 0,
+  "underflows_during_analysis": 0,
+  "bpm_from_fixture": null,
+  "dominant_note": "Nota: error",
+  "waveform_points": 1000,
+  "captured_peak": 0,
+  "snapshots_wav": null,
+  "snapshots_seconds": 0.0,
+  "fixture_wav": "D:\\PROJECTS\\PILLDJ\\verification\\inpulse-stems-exe_input.wav",
+  "screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\inpulse-stems-exe.png",
+  "mapping_json_in_runtime": true,
+  "midi_backend_importable": true,
+  "hardware_controllers_verified": false,
+  "eq_modes_available": [
+    "traditional",
+    "isolator",
+    "four_band"
+  ],
+  "mixer_curve": "equal_power",
+  "library_rows": 1,
+  "theme_bundled": true,
+  "elapsed_seconds": 7.98399999999674,
+  "stems_requested": true,
+  "stems_ready": false,
+  "stem_modes_exercised": [],
+  "external_worker_bundled": true
+}

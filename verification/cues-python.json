@@ -1,0 +1,150 @@
+{
+  "application_name": "PILLDJ",
+  "window_title": "PILLDJ · Neon Console",
+  "passed": true,
+  "errors": [],
+  "underflows_total": 0,
+  "playback_callbacks": 131,
+  "sample_rate": 44100,
+  "bpm": {
+    "A": 120.18531976744185,
+    "B": 120.18531976744185
+  },
+  "beat_counts": {
+    "A": 15,
+    "B": 16
+  },
+  "sync_at_audio_block_start": {
+    "target": "B",
+    "target_position": 56258.0,
+    "master_position": 92610.0,
+    "target_phase": 0.18323037790697674,
+    "master_phase": 0.18323037790697674,
+    "target_pitch": 1.0,
+    "target_bpm": 120.18531976744185,
+    "master_pitch": 1.0,
+    "master_bpm": 120.18531976744185
+  },
+  "pad_states_exercised": [
+    {
+      "stage": 0,
+      "active": []
+    },
+    {
+      "stage": 1,
+      "active": [
+        "delay"
+      ]
+    },
+    {
+      "stage": 2,
+      "active": [
+        "reverb"
+      ]
+    },
+    {
+      "stage": 3,
+      "active": [
+        "lpf"
+      ]
+    },
+    {
+      "stage": 4,
+      "active": [
+        "hpf"
+      ]
+    },
+    {
+      "stage": 5,
+      "active": []
+    },
+    {
+      "stage": 6,
+      "active": [
+        "delay",
+        "reverb"
+      ]
+    }
+  ],
+  "hotcue_frames": {
+    "A": [
+      92610,
+      129474,
+      143810,
+      158146,
+      170434,
+      106946,
+      121282,
+      134594
+    ],
+    "B": [
+      56007,
+      93122,
+      107458,
+      121794,
+      134082,
+      148418,
+      162754,
+      176066
+    ]
+  },
+  "restored_hotcue_frames": {
+    "A": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "B": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "hotcue_keys": {
+    "A": "cfc41dc73cc404adbe1ef715377179ea1a8e25cf0245bc21d86e8bca9d392213",
+    "B": "fbe31ab4d1a743c4c9fc12cc7d151bdf1f3f9e808290adbe68e09a158060390c"
+  },
+  "persisted_hotcue_seconds": {
+    "A": [
+      2.1,
+      2.9359183673469387,
+      3.2609977324263038,
+      3.586077097505669,
+      3.8647165532879817,
+      2.425079365079365,
+      2.7501587301587302,
+      3.052018140589569
+    ],
+    "B": [
+      1.27,
+      2.111609977324263,
+      2.436689342403628,
+      2.761768707482993,
+      3.040408163265306,
+      3.365487528344671,
+      3.690566893424036,
+      3.992426303854875
+    ]
+  },
+  "hotcue_directory": "C:\\Users\\INdaHouse\\AppData\\Local\\PILLDJ\\hotcues-verification-20261219",
+  "central_fx_count": 4,
+  "fx_depth_b": 0.0,
+  "snapshot_seconds": 0.8359183673469388,
+  "snapshot_peak": 0.020663199946284294,
+  "window": [
+    1280,
+    720
+  ],
+  "screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\cues-python.png",
+  "elapsed_seconds": 12.73499999998603
+}

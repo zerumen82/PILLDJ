@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "error": "",
+  "underflows_total": 0,
+  "playback_callbacks": 87,
+  "bpm_a": 120.18531976744185,
+  "bpm_b": 120.18531976744185,
+  "note_a": "Nota: A",
+  "note_b": "Nota: E",
+  "library_rows": 2,
+  "curve": "full",
+  "captured_peak": 0.02301969937980175,
+  "window": [
+    1280,
+    800
+  ],
+  "elapsed_seconds": 8.125,
+  "snapshots_seconds": 0.7430385487528345
+}

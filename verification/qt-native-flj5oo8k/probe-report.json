@@ -1,0 +1,517 @@
+{
+    "hello": {
+        "kind": "result",
+        "payload": {
+            "app_version": "0.0.0.0",
+            "applied_ack": false,
+            "commands": [
+                "fx",
+                "get_state",
+                "get_waveform",
+                "hello",
+                "library",
+                "library_query",
+                "load_track",
+                "navigation",
+                "performance",
+                "set_control",
+                "transport"
+            ],
+            "control_ranges": {
+                "gain": [
+                    0,
+                    1
+                ],
+                "high": [
+                    0,
+                    1
+                ],
+                "low": [
+                    0,
+                    1
+                ],
+                "mid": [
+                    0,
+                    1
+                ],
+                "pitch": [
+                    -12,
+                    12
+                ],
+                "volume": [
+                    0,
+                    2
+                ]
+            },
+            "host_mode": "standalone",
+            "independent_midi_actions": [
+                "autoloop_step",
+                "autoloop_toggle",
+                "browse",
+                "crossfade",
+                "cue",
+                "eq_high",
+                "eq_low",
+                "eq_mid",
+                "filter_fx",
+                "fx_button",
+                "gain",
+                "hotcue",
+                "jog_move",
+                "jog_touch",
+                "load",
+                "pitch",
+                "play_pause",
+                "slip",
+                "sync",
+                "vinyl",
+                "volume"
+            ],
+            "library_limits": {
+                "batch_size": 64,
+                "page_size": 64
+            },
+            "name": "PILLDJ",
+            "protocol_limits": {
+                "identifier_characters": 128,
+                "max_depth": 24,
+                "max_message_bytes": 1048576,
+                "read_chunk_bytes": 65536
+            },
+            "request_history_size": 128
+        },
+        "request_id": "cd14438b546a496fa6a24f49375aa439",
+        "session_id": "41859bf1297e4394942b172f306610a8",
+        "version": 1
+    },
+    "replies": [
+        {
+            "response": {
+                "kind": "result",
+                "payload": {
+                    "audio": {
+                        "block_size": 256,
+                        "last_error": "",
+                        "running": true,
+                        "sample_rate": 44100
+                    },
+                    "closed": false,
+                    "controllers": null,
+                    "decks": {
+                        "A": {
+                            "bpm": null,
+                            "duration_seconds": 0,
+                            "filename": "",
+                            "generation": null,
+                            "load": {
+                                "error": null,
+                                "generation": 0,
+                                "path": "",
+                                "phase": "idle"
+                            },
+                            "performance": {
+                                "bank": "hotcue",
+                                "pressed_slots": [
+                                ],
+                                "sample_active": [
+                                ],
+                                "sample_errors": {
+                                },
+                                "sample_files": [
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null
+                                ],
+                                "sample_generations": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "sample_loading": [
+                                ],
+                                "slip": false,
+                                "vinyl": true
+                            },
+                            "position_seconds": null,
+                            "rendered_performance": null,
+                            "rendered_playing": null,
+                            "requested_controls": {
+                                "eq_mode": "traditional",
+                                "gain_db": 0,
+                                "knobs": {
+                                },
+                                "pitch": 0,
+                                "volume": 1
+                            },
+                            "requested_playing": false,
+                            "rms": null,
+                            "track_id": null
+                        },
+                        "B": {
+                            "bpm": null,
+                            "duration_seconds": 0,
+                            "filename": "",
+                            "generation": null,
+                            "load": {
+                                "error": null,
+                                "generation": 0,
+                                "path": "",
+                                "phase": "idle"
+                            },
+                            "performance": {
+                                "bank": "hotcue",
+                                "pressed_slots": [
+                                ],
+                                "sample_active": [
+                                ],
+                                "sample_errors": {
+                                },
+                                "sample_files": [
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null
+                                ],
+                                "sample_generations": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "sample_loading": [
+                                ],
+                                "slip": false,
+                                "vinyl": true
+                            },
+                            "position_seconds": null,
+                            "rendered_performance": null,
+                            "rendered_playing": null,
+                            "requested_controls": {
+                                "eq_mode": "traditional",
+                                "gain_db": 0,
+                                "knobs": {
+                                },
+                                "pitch": 0,
+                                "volume": 1
+                            },
+                            "requested_playing": false,
+                            "rms": null,
+                            "track_id": null
+                        }
+                    },
+                    "fx": {
+                        "amounts": {
+                            "A": 0.5,
+                            "B": 0.5
+                        },
+                        "assignments": [
+                            "delay",
+                            "reverb",
+                            "lpf",
+                            "hpf"
+                        ],
+                        "bypass": {
+                            "A": false,
+                            "B": false
+                        },
+                        "mode": "toggle",
+                        "selected": [
+                        ]
+                    },
+                    "library": {
+                        "analysis_completed": 0,
+                        "analysis_generation": 0,
+                        "analysis_paused": false,
+                        "analysis_running": false,
+                        "analysis_total": 0,
+                        "browsing": false,
+                        "closed": false,
+                        "current_folder": "",
+                        "entry_count": 0,
+                        "error": null,
+                        "folder_generation": 0,
+                        "folder_revision": 0,
+                        "mix_count": 0,
+                        "mix_ready": true,
+                        "mix_revision": 1,
+                        "progress": "",
+                        "revision": 1,
+                        "saved_mix_revision": 1,
+                        "scans_pending": 0
+                    },
+                    "navigation": {
+                        "active": "collection",
+                        "collection_count": 0,
+                        "collection_selected": null,
+                        "last_load": null,
+                        "mix_count": 0,
+                        "mix_selected": null,
+                        "owner": null,
+                        "revision": 0
+                    }
+                },
+                "request_id": "00afa384715f4246a12a411d2f9a68de",
+                "session_id": "41859bf1297e4394942b172f306610a8",
+                "version": 1
+            },
+            "rtt_ms": 1.7786
+        },
+        {
+            "response": {
+                "kind": "accepted",
+                "payload": {
+                    "control": "gain",
+                    "deck": "B"
+                },
+                "request_id": "864124bdf8294342b4f173b8494701d1",
+                "session_id": "41859bf1297e4394942b172f306610a8",
+                "version": 1
+            },
+            "rtt_ms": 0.9345
+        },
+        {
+            "response": {
+                "kind": "result",
+                "payload": {
+                    "audio": {
+                        "block_size": 256,
+                        "last_error": "",
+                        "running": true,
+                        "sample_rate": 44100
+                    },
+                    "closed": false,
+                    "controllers": null,
+                    "decks": {
+                        "A": {
+                            "bpm": null,
+                            "duration_seconds": 0,
+                            "filename": "",
+                            "generation": null,
+                            "load": {
+                                "error": null,
+                                "generation": 0,
+                                "path": "",
+                                "phase": "idle"
+                            },
+                            "performance": {
+                                "bank": "hotcue",
+                                "pressed_slots": [
+                                ],
+                                "sample_active": [
+                                ],
+                                "sample_errors": {
+                                },
+                                "sample_files": [
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null
+                                ],
+                                "sample_generations": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "sample_loading": [
+                                ],
+                                "slip": false,
+                                "vinyl": true
+                            },
+                            "position_seconds": null,
+                            "rendered_performance": null,
+                            "rendered_playing": null,
+                            "requested_controls": {
+                                "eq_mode": "traditional",
+                                "gain_db": 0,
+                                "knobs": {
+                                },
+                                "pitch": 0,
+                                "volume": 1
+                            },
+                            "requested_playing": false,
+                            "rms": null,
+                            "track_id": null
+                        },
+                        "B": {
+                            "bpm": null,
+                            "duration_seconds": 0,
+                            "filename": "",
+                            "generation": null,
+                            "load": {
+                                "error": null,
+                                "generation": 0,
+                                "path": "",
+                                "phase": "idle"
+                            },
+                            "performance": {
+                                "bank": "hotcue",
+                                "pressed_slots": [
+                                ],
+                                "sample_active": [
+                                ],
+                                "sample_errors": {
+                                },
+                                "sample_files": [
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null
+                                ],
+                                "sample_generations": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "sample_loading": [
+                                ],
+                                "slip": false,
+                                "vinyl": true
+                            },
+                            "position_seconds": null,
+                            "rendered_performance": null,
+                            "rendered_playing": null,
+                            "requested_controls": {
+                                "eq_mode": "traditional",
+                                "gain_db": 3.6000000000000005,
+                                "knobs": {
+                                    "gain": 0.65
+                                },
+                                "pitch": 0,
+                                "volume": 1
+                            },
+                            "requested_playing": false,
+                            "rms": null,
+                            "track_id": null
+                        }
+                    },
+                    "fx": {
+                        "amounts": {
+                            "A": 0.5,
+                            "B": 0.5
+                        },
+                        "assignments": [
+                            "delay",
+                            "reverb",
+                            "lpf",
+                            "hpf"
+                        ],
+                        "bypass": {
+                            "A": false,
+                            "B": false
+                        },
+                        "mode": "toggle",
+                        "selected": [
+                        ]
+                    },
+                    "library": {
+                        "analysis_completed": 0,
+                        "analysis_generation": 0,
+                        "analysis_paused": false,
+                        "analysis_running": false,
+                        "analysis_total": 0,
+                        "browsing": false,
+                        "closed": false,
+                        "current_folder": "",
+                        "entry_count": 0,
+                        "error": null,
+                        "folder_generation": 0,
+                        "folder_revision": 0,
+                        "mix_count": 0,
+                        "mix_ready": true,
+                        "mix_revision": 1,
+                        "progress": "",
+                        "revision": 1,
+                        "saved_mix_revision": 1,
+                        "scans_pending": 0
+                    },
+                    "navigation": {
+                        "active": "collection",
+                        "collection_count": 0,
+                        "collection_selected": null,
+                        "last_load": null,
+                        "mix_count": 0,
+                        "mix_selected": null,
+                        "owner": null,
+                        "revision": 0
+                    }
+                },
+                "request_id": "128387ab75b9445db1f83d64306de6c5",
+                "session_id": "41859bf1297e4394942b172f306610a8",
+                "version": 1
+            },
+            "rtt_ms": 1.1826
+        },
+        {
+            "response": {
+                "kind": "error",
+                "payload": {
+                    "code": "bad_request",
+                    "deck": "A",
+                    "message": "Se requiere una ruta absoluta",
+                    "path": "missing-relative.wav"
+                },
+                "request_id": "39de26f282c44ff9aa0b47e4bfdde6b1",
+                "session_id": "41859bf1297e4394942b172f306610a8",
+                "version": 1
+            },
+            "rtt_ms": 0.4657
+        },
+        {
+            "response": {
+                "kind": "result",
+                "payload": {
+                    "mix_revision": 1,
+                    "next_offset": null,
+                    "offset": 0,
+                    "revision": 1,
+                    "rows": [
+                    ],
+                    "scope": "mix",
+                    "total": 0
+                },
+                "request_id": "7634cb3c5d2a4df8ae26626d69ece37c",
+                "session_id": "41859bf1297e4394942b172f306610a8",
+                "version": 1
+            },
+            "rtt_ms": 0.4276
+        }
+    ],
+    "server_pid": 11068,
+    "transport_completed": true
+}

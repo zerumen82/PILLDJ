@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual envs / local tools
+venv/
+.venv/
+.venv-stems/
+.tools/
+
+# Build outputs
+build/
+dist/
+frontend-qt/build/
+
+# Local runtime / data
+*.log
+*.sqlite3
+*.db
+
+# Verification artifacts (keep selected README images in docs/images)
+verification/*.wav
+verification/*.log
+verification/*-files/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# OpenCode local
+.opencode/
+
+# Legacy build artifacts
+verification/legacy-dist/
+*.exe
+*.dll
+*.pyd
+

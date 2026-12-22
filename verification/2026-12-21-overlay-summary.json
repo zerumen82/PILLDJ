@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-21T08:40:59.707937+01:00",
+  "scope": "PyQt library overlay; no native frontend/backend service implemented",
+  "tests": {
+    "count": 211,
+    "seconds": 137.753,
+    "passed": true
+  },
+  "checks": {
+    "ruff check --no-cache main.py audio controllers ui utils tests verification/verify_library_session.py": {
+      "exitcode": 0,
+      "output": "All checks passed!"
+    },
+    "ruff format --check main.py audio controllers ui utils tests verification/verify_library_session.py": {
+      "exitcode": 0,
+      "output": "93 files already formatted"
+    },
+    "D:\\PROJECTS\\PILLDJ\\venv\\Scripts\\python.exe -m pip check": {
+      "exitcode": 0,
+      "output": "No broken requirements found."
+    }
+  },
+  "local_links": {
+    "checked": 88,
+    "broken": []
+  },
+  "configuration_parameters": {
+    "total": 311,
+    "undocumented": []
+  },
+  "changed_existing_files": [
+    "config.json",
+    "ui\\file_workspace.py",
+    "ui\\fx_launcher.py",
+    "ui\\layout.py",
+    "ui\\library.py",
+    "ui\\main_window.py",
+    "ui\\performance_pads.py",
+    "utils\\config.py",
+    "tests\\test_config.py"
+  ],
+  "new_python_files": [
+    "ui/library_overlay.py",
+    "tests/test_library_overlay.py"
+  ],
+  "source_hashes": {
+    "config.json": "7b6cb102cac4a79040a26805e587b1ab9bcc21e03a682eba7602f04be39a9b8a",
+    "ui\\file_workspace.py": "01498cb32991c62535475403f63077ea961bb2ab62d046352012c9ecc3c74713",
+    "ui\\fx_launcher.py": "0ae953e5035fe6271e66e9d7e67ad854e05f8b58fff8e74748b82492e7869b3c",
+    "ui\\layout.py": "1b8c1c21747af099f45664a4e67abe981226a4846ba96fb1cd1e2b09d26375b2",
+    "ui\\library.py": "26fc1b6058790578e82feabecb74d50b890c3be95ea95b335533c0642fc95121",
+    "ui\\main_window.py": "ceb1264b0290330ee162e64ba00bb978ca250178eaab95fb6504c620009be0b5",
+    "ui\\performance_pads.py": "f8c373faeed2c5d6484ceda9078234178d678bb13ce70fe3cace491eb74cf687",
+    "utils\\config.py": "9c1aef145613ec570920d2724d3ca2b039c8458e0d4eb5746aeaa0d1eb7bb3c0",
+    "tests\\test_config.py": "e4af35c863836bce9939b4a1f7b4f1d6fb1557383d502a6f81a08dbe759fd230",
+    "ui/library_overlay.py": "29e7b70f212629d19ae998a2f05fb1192ab9d50ae3023af6ca8159725ccc8485",
+    "tests/test_library_overlay.py": "7c05684965ff2ddc504d7fef285c61778fe41908a4bcfdd17173d9c0c1adf3a9",
+    "verification/verify_library_session.py": "2c4ba8d3141d992fb893e2bcda752429e2722cebbdda95841fae4c1da2d3248d"
+  },
+  "audio_dsp_source_unchanged": true,
+  "native_report": "verification/2026-12-21-overlay-default-final.json",
+  "build_run": false,
+  "packages_installed": false,
+  "independent_review": "pending",
+  "full_resource_metrics": "pending",
+  "presentation_frame_metrics": "pending"
+}

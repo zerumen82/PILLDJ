@@ -1,0 +1,24 @@
+{
+  "name": "PILLDJ",
+  "window_subtitle": "Neon Console",
+  "legacy_names": [
+    "VIRTUALIADJ"
+  ],
+  "binary_version": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "icon_svg": "themes/assets/pilldj-neon.svg",
+  "icon_ico": "themes/assets/pilldj-neon.ico",
+  "icon_sizes": [
+    16,
+    24,
+    32,
+    48,
+    64,
+    128,
+    256
+  ]
+}

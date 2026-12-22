@@ -1,0 +1,517 @@
+{
+  "audio": {
+    "timer_resolution_ms": 1,
+    "execution_mode": "process",
+    "process": {
+      "bridge_period_seconds": 0.002,
+      "state_publish_ms": 20,
+      "start_timeout_seconds": 20,
+      "stop_timeout_seconds": 3,
+      "response_timeout_seconds": 5
+    },
+    "sample_rate": 44100,
+    "block_size": 256,
+    "latency": "low",
+    "python_switch_interval_seconds": 0.0005,
+    "max_callback_utilization": 0.85,
+    "prefer_default_wasapi": true,
+    "wasapi_auto_convert": true,
+    "diagnostic_blocks": 256,
+    "diagnostic_refresh_ms": 500,
+    "channels": 2,
+    "output_device": null,
+    "output_channels": null,
+    "master_channels": null,
+    "preferred_outputs": [
+      {
+        "device_contains": "DJControl Inpulse 500",
+        "hostapi_contains": "Windows WASAPI"
+      }
+    ]
+  },
+  "deck": {
+    "pitch_min": -12.0,
+    "pitch_max": 12.0,
+    "volume_max": 2.0,
+    "waveform_points": 1000
+  },
+  "effects": {
+    "eq_frequencies": {
+      "low": 200.0,
+      "mid": 2000.0,
+      "high": 10000.0
+    },
+    "eq_q": 0.7,
+    "eq_limit_db": 24.0,
+    "lpf_hz": 20000.0,
+    "hpf_hz": 20.0,
+    "filter_q": 0.707,
+    "delay_max_seconds": 1.0,
+    "delay_seconds": 0.3,
+    "delay_feedback": 0.3,
+    "delay_mix": 0.25,
+    "reverb_seconds": 1.5,
+    "reverb_decay_seconds": 0.4,
+    "reverb_mix": 0.2,
+    "eq_modes": {
+      "traditional": "Tradicional · 3 bandas",
+      "isolator": "Isolator · corte total",
+      "four_band": "EQ · 4 bandas"
+    },
+    "four_band_frequencies": {
+      "low": 120.0,
+      "low_mid": 500.0,
+      "high_mid": 2500.0,
+      "high": 10000.0
+    },
+    "isolator_crossover": [
+      240.0,
+      2400.0
+    ],
+    "delay_feedback_max": 0.95,
+    "launcher": {
+      "mode": "toggle",
+      "depth": 1.0,
+      "initial_active": [],
+      "attack_ms": 5.0,
+      "release_ms": 15.0,
+      "filter_cutoff": {
+        "lpf": 1000.0,
+        "hpf": 500.0
+      },
+      "catalog": {
+        "delay": {
+          "label": "Delay",
+          "color": "accent_a"
+        },
+        "reverb": {
+          "label": "Reverb",
+          "color": "accent_b"
+        },
+        "lpf": {
+          "label": "LPF",
+          "color": "warning"
+        },
+        "hpf": {
+          "label": "HPF",
+          "color": "danger"
+        },
+        "flanger": {
+          "label": "Flanger",
+          "color": "accent_a"
+        },
+        "tremolo": {
+          "label": "Tremolo",
+          "color": "accent_b"
+        },
+        "gate": {
+          "label": "Gate",
+          "color": "warning"
+        },
+        "crusher": {
+          "label": "Crusher",
+          "color": "danger"
+        }
+      },
+      "assignments": [
+        "delay",
+        "reverb",
+        "lpf",
+        "hpf"
+      ]
+    },
+    "modulation": {
+      "tremolo": {
+        "rate_hz": 4.0,
+        "depth": 0.8
+      },
+      "gate": {
+        "rate_hz": 4.0,
+        "duty": 0.5,
+        "edge_ms": 2.0
+      },
+      "crusher": {
+        "bits": 8,
+        "hold_samples": 4
+      },
+      "flanger": {
+        "rate_hz": 0.25,
+        "delay_ms": 5.0,
+        "depth_ms": 3.0,
+        "stereo_phase": 0.25,
+        "mix": 0.5
+      }
+    }
+  },
+  "ui": {
+    "refresh_ms": 20,
+    "pitch_steps_per_semitone": 100,
+    "volume_steps_per_unit": 100,
+    "crossfade_steps": 1000,
+    "timeline_seconds": 12.0
+  },
+  "backend": {
+    "request_history_size": 128,
+    "ipc": {
+      "enabled": true,
+      "io_poll_seconds": 0.1,
+      "handshake_seconds": 5.0,
+      "idle_seconds": 60.0,
+      "session_ttl_seconds": 120.0,
+      "max_sessions": 8,
+      "request_timeout_seconds": 12.0,
+      "close_timeout_seconds": 12.0,
+      "startup_timeout_seconds": 15.0
+    },
+    "coordinator": {
+      "queue_size": 256,
+      "poll_seconds": 0.005,
+      "call_timeout_seconds": 10.0,
+      "close_timeout_seconds": 10.0
+    },
+    "protocol": {
+      "max_message_bytes": 1048576,
+      "read_chunk_bytes": 65536,
+      "max_depth": 24,
+      "identifier_characters": 128
+    }
+  },
+  "analysis": {
+    "cache_version": 1,
+    "hop_length": 512,
+    "max_seconds": 120.0,
+    "worker_poll_seconds": 0.05,
+    "worker_stop_seconds": 1.0,
+    "background_priority": true
+  },
+  "controllers": {
+    "poll_seconds": 0.001,
+    "join_seconds": 1.0,
+    "report_bytes": 64
+  },
+  "verification": {
+    "seconds": 2.0,
+    "timeout_seconds": 90.0,
+    "track_seconds": 20.0,
+    "tone_hz": 440.0,
+    "tone_level": 0.02,
+    "rhythm_bpm": 120.0,
+    "sync_fixture_offset_seconds": 0.175,
+    "sync_fixture_master_seconds": 2.1,
+    "sync_fixture_slave_seconds": 1.27,
+    "fx_high_tone_level": 0.3,
+    "fx_high_tone_hz": 10000.0,
+    "sync_phase_tolerance": 1e-08,
+    "reuse_fixture_files": false,
+    "jog_stage_seconds": 0.4,
+    "controller_track_seconds": 120.0,
+    "controller_timeout_seconds": 300.0,
+    "controller_fx_bank": [
+      "flanger",
+      "tremolo",
+      "gate",
+      "crusher"
+    ],
+    "controller_profile": "Hercules DJControl Inpulse 500",
+    "bank_stage_seconds": 0.6,
+    "bank_loop_cycles": 2.5,
+    "bank_sample_seconds": 2.0
+  },
+  "logging": {
+    "filename": "error.log",
+    "max_bytes": 2000000,
+    "backup_count": 2
+  },
+  "mixer": {
+    "curve": "equal_power",
+    "smoothing_ms": 3.0,
+    "gain_limit_db": 12.0,
+    "assignments": {
+      "A": "left",
+      "B": "right"
+    },
+    "curves": {
+      "equal_power": {
+        "label": "Suave · potencia constante",
+        "kind": "equal_power"
+      },
+      "full": {
+        "label": "Full · nivel completo",
+        "kind": "full"
+      },
+      "cut": {
+        "label": "Cut · corte corto",
+        "kind": "cut",
+        "threshold": 0.02
+      },
+      "scratch": {
+        "label": "Scratch · corte progresivo",
+        "kind": "cut",
+        "threshold": 0.08
+      }
+    }
+  },
+  "appearance": {
+    "palette": {
+      "background": "#010203",
+      "panel": "#040608",
+      "raised": "#101418",
+      "text": "#DDEAF0",
+      "muted": "#93A1AA",
+      "line": "#262E33",
+      "accent_a": "#00E5FF",
+      "accent_b": "#B536FF",
+      "metal_light": "#77858E",
+      "metal_mid": "#343C42",
+      "metal_dark": "#0B0E11",
+      "screen": "#020405",
+      "shadow": "#000000",
+      "warning": "#ffd36a",
+      "danger": "#ff647f",
+      "success": "#75FF38",
+      "platter_highlight": "#30383D",
+      "platter_dark": "#06090B",
+      "cue_red": "#FF0000",
+      "cue_pink": "#E69696",
+      "cue_blue": "#0000FF",
+      "cue_yellow": "#FFFF00",
+      "cue_green": "#00FF00",
+      "cue_magenta": "#FF00FF",
+      "cue_cyan": "#00FFFF",
+      "cue_violet": "#9600FF",
+      "bank_loop": "#39D8FF",
+      "bank_slicer": "#6545FF",
+      "loop_pressed": "#DDFBFF",
+      "slicer_pressed": "#69A1FF"
+    },
+    "metrics": {
+      "width": 1600,
+      "height": 1000,
+      "minimum_width": 1120,
+      "jog_radius": 175,
+      "jog_grooves": 14,
+      "knob_radius": 24,
+      "gap": 8,
+      "waveform_height": 44,
+      "overview_height": 38,
+      "mixer_width": 410,
+      "pitch_height": 215,
+      "meter_floor_db": -60.0,
+      "meter_ceiling_db": 6.0,
+      "meter_segments": 24,
+      "library_height": 180,
+      "font_size": 11,
+      "glow_layers": 4,
+      "knob_drag_scale": 0.006,
+      "beat_grid_alpha": 85,
+      "fx_pad_height": 44,
+      "deck_padding": 14,
+      "deck_spacing": 3,
+      "hotcue_pad_height": 48,
+      "hotcue_gap": 4,
+      "meter_height": 72,
+      "channel_fader_height": 105,
+      "fx_selector_height": 44,
+      "toolbar_control_height": 26,
+      "mixer_spacing": 3,
+      "fx_selector_font_px": 10,
+      "transport_button_size": 56,
+      "bank_controls_height": 32,
+      "brand_icon_size": 52,
+      "fx_assignment_height": 27
+    },
+    "hardware": {
+      "metal_texture": "black-anodized.png",
+      "texture_tile_px": 640,
+      "panel_radius": 10,
+      "screw_margin": 9,
+      "screw_radius": 3.5,
+      "emission_layers": 8,
+      "key_radius": 6,
+      "pad_caption_px": 10,
+      "fader_ticks": 11,
+      "reference_width": 1600,
+      "reference_height": 1100,
+      "minimum_font_pt": 8,
+      "meter_strip_width": 18,
+      "dial_ridges": 32,
+      "platter_ridges": 84,
+      "platter_dimples": 36,
+      "engraving_px": 11,
+      "scaled_metrics": [
+        "jog_radius",
+        "knob_radius",
+        "gap",
+        "waveform_height",
+        "overview_height",
+        "mixer_width",
+        "pitch_height",
+        "library_height",
+        "font_size",
+        "fx_pad_height",
+        "deck_padding",
+        "deck_spacing",
+        "hotcue_pad_height",
+        "hotcue_gap",
+        "meter_height",
+        "channel_fader_height",
+        "fx_selector_height",
+        "toolbar_control_height",
+        "mixer_spacing",
+        "fx_selector_font_px",
+        "transport_button_size",
+        "bank_controls_height",
+        "brand_icon_size",
+        "fx_assignment_height"
+      ],
+      "font_family": "Bahnschrift",
+      "display_font_family": "Consolas",
+      "inactive_key_alpha": 65,
+      "chassis_shade_alpha": 155,
+      "ready_emission_scale": 0.48,
+      "ready_rim_alpha": 165,
+      "label_glow_radius": 14,
+      "label_glow_alpha": 205,
+      "encoder_steps_per_turn": 24,
+      "encoder_drag_step_px": 10,
+      "button_tracking_px": 0.25,
+      "lit_text_luminance": 0.6,
+      "pad_number_px": 16,
+      "fx_number_px": 14,
+      "fx_caption_px": 10,
+      "secondary_font_px": 11,
+      "brand_font_px": 26,
+      "brand_tracking_px": 3,
+      "fx_assignment_font_px": 12,
+      "emission_alpha": {
+        "key": 85,
+        "bank": 190,
+        "pad": 225,
+        "fx": 175,
+        "transport": 145
+      },
+      "emission_edge_alpha": {
+        "key": 15,
+        "bank": 85,
+        "pad": 115,
+        "fx": 65,
+        "transport": 20
+      }
+    }
+  },
+  "stems": {
+    "environment": ".venv-stems",
+    "directory": "stems",
+    "model": "htdemucs",
+    "device": "auto",
+    "cpu_threads": 2,
+    "segment_seconds": 7.0,
+    "overlap": 0.25,
+    "shifts": 0,
+    "poll_seconds": 0.1,
+    "stop_seconds": 2.0,
+    "modern_crossover_hz": [
+      240.0,
+      2400.0
+    ],
+    "gain_max_db": 6.0,
+    "modes": {
+      "ezremix": "EZRemix",
+      "modern": "Modern · adaptación",
+      "stems": "Stems · 4 fuentes"
+    },
+    "cache_version": 1
+  },
+  "performance": {
+    "hotcue_slots": 8,
+    "pad_columns": 4,
+    "cue_directory": "hotcues",
+    "loop_lengths_beats": [
+      0.125,
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "autoloop_sizes_beats": [0.03125, 0.0625, 0.125, 0.25, 0.5, 1, 2, 4, 8, 16, 32],
+    "autoloop_default_beats": 4,
+    "loop_edge_ms": 2.0,
+    "slicer_beats_per_slice": 1,
+    "sample_max_seconds": 30.0,
+    "sample_gain": 0.5,
+    "sample_bank_max_mb": 128.0,
+    "banks": {
+      "hotcue": {
+        "label": "HOT CUE",
+        "color": "accent_a"
+      },
+      "loop": {
+        "label": "LOOP",
+        "color": "bank_loop",
+        "active_color": "loop_pressed"
+      },
+      "slicer": {
+        "label": "SLICER",
+        "color": "bank_slicer",
+        "active_color": "slicer_pressed"
+      },
+      "sampler": {
+        "label": "SAMPLER",
+        "color": "accent_b"
+      }
+    },
+    "sample_edge_ms": 2.0,
+    "hotcue_colors": [
+      "cue_red",
+      "cue_pink",
+      "cue_blue",
+      "cue_yellow",
+      "cue_green",
+      "cue_magenta",
+      "cue_cyan",
+      "cue_violet"
+    ]
+  },
+  "transport": {
+    "vinyl_rpm": 33.333333333333336,
+    "scratch_max_rate": 8.0,
+    "transition_ms": 5.0,
+    "nudge_limit": 0.2,
+    "nudge_per_turn": 1.0,
+    "nudge_timeout_ms": 100.0,
+    "touch_radius_ratio": 0.8,
+    "center_deadzone_ratio": 0.1,
+    "default_mode": "vinyl",
+    "slip_default": false,
+    "settle_frames": 0.001
+  },
+  "library": {
+    "database": "library.sqlite3",
+    "database_timeout_seconds": 2.0,
+    "tree_initial_width": 200,
+    "table_initial_width": 900,
+    "header_precision": 50,
+    "extensions": [
+      ".wav",
+      ".mp3",
+      ".flac",
+      ".ogg",
+      ".aiff",
+      ".aif",
+      ".opus"
+    ],
+    "scan_batch_size": 64,
+    "follow_symlinks": false,
+    "minimum_visible_rows": 3,
+    "overlay": {
+      "shortcut": "Ctrl+L",
+      "close_after_load": false,
+      "padding": 8,
+      "spacing": 6,
+      "minimum_search_width": 120
+    }
+  }
+}

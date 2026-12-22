@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-20T22:55:12.551661+00:00",
+  "windows": [
+    {
+      "hwnd": 20907522,
+      "pid": 42224,
+      "title": "PILLDJ · Neon Console",
+      "visible": true,
+      "maximized": true,
+      "client": [
+        1920,
+        1009
+      ]
+    }
+  ],
+  "screenshot": null
+}

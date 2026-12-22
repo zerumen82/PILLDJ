@@ -1,0 +1,317 @@
+{
+  "port": "DJControl Inpulse 500 0",
+  "events": [
+    {
+      "t": 1797935215.9216,
+      "type": "control_change",
+      "bytes": [
+        178,
+        14,
+        1
+      ],
+      "channel": 2,
+      "control": 14,
+      "value": 1
+    },
+    {
+      "t": 1797935237.0503,
+      "type": "note_on",
+      "bytes": [
+        145,
+        44,
+        127
+      ],
+      "channel": 1,
+      "note": 44,
+      "velocity": 127
+    },
+    {
+      "t": 1797935237.1419,
+      "type": "note_on",
+      "bytes": [
+        145,
+        44,
+        0
+      ],
+      "channel": 1,
+      "note": 44,
+      "velocity": 0
+    },
+    {
+      "t": 1797935237.7021,
+      "type": "control_change",
+      "bytes": [
+        177,
+        14,
+        1
+      ],
+      "channel": 1,
+      "control": 14,
+      "value": 1
+    },
+    {
+      "t": 1797935238.4871,
+      "type": "note_on",
+      "bytes": [
+        145,
+        44,
+        127
+      ],
+      "channel": 1,
+      "note": 44,
+      "velocity": 127
+    },
+    {
+      "t": 1797935238.6197,
+      "type": "note_on",
+      "bytes": [
+        145,
+        44,
+        0
+      ],
+      "channel": 1,
+      "note": 44,
+      "velocity": 0
+    },
+    {
+      "t": 1797935239.0991,
+      "type": "control_change",
+      "bytes": [
+        177,
+        14,
+        127
+      ],
+      "channel": 1,
+      "control": 14,
+      "value": 127
+    },
+    {
+      "t": 1797935239.4052,
+      "type": "control_change",
+      "bytes": [
+        177,
+        14,
+        127
+      ],
+      "channel": 1,
+      "control": 14,
+      "value": 127
+    },
+    {
+      "t": 1797935240.7116,
+      "type": "note_on",
+      "bytes": [
+        146,
+        44,
+        127
+      ],
+      "channel": 2,
+      "note": 44,
+      "velocity": 127
+    },
+    {
+      "t": 1797935240.8341,
+      "type": "note_on",
+      "bytes": [
+        146,
+        44,
+        0
+      ],
+      "channel": 2,
+      "note": 44,
+      "velocity": 0
+    },
+    {
+      "t": 1797935241.2526,
+      "type": "control_change",
+      "bytes": [
+        178,
+        14,
+        1
+      ],
+      "channel": 2,
+      "control": 14,
+      "value": 1
+    },
+    {
+      "t": 1797935242.1009,
+      "type": "note_on",
+      "bytes": [
+        146,
+        44,
+        127
+      ],
+      "channel": 2,
+      "note": 44,
+      "velocity": 127
+    },
+    {
+      "t": 1797935242.2957,
+      "type": "note_on",
+      "bytes": [
+        146,
+        44,
+        0
+      ],
+      "channel": 2,
+      "note": 44,
+      "velocity": 0
+    },
+    {
+      "t": 1797935242.7554,
+      "type": "control_change",
+      "bytes": [
+        178,
+        14,
+        127
+      ],
+      "channel": 2,
+      "control": 14,
+      "value": 127
+    },
+    {
+      "t": 1797935251.0873,
+      "type": "control_change",
+      "bytes": [
+        177,
+        2,
+        57
+      ],
+      "channel": 1,
+      "control": 2,
+      "value": 57
+    },
+    {
+      "t": 1797935251.0873,
+      "type": "control_change",
+      "bytes": [
+        177,
+        34,
+        56
+      ],
+      "channel": 1,
+      "control": 34,
+      "value": 56
+    },
+    {
+      "t": 1797935251.0873,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        102
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 102
+    },
+    {
+      "t": 1797935251.0873,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        66
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 66
+    },
+    {
+      "t": 1797935251.0873,
+      "type": "control_change",
+      "bytes": [
+        178,
+        1,
+        57
+      ],
+      "channel": 2,
+      "control": 1,
+      "value": 57
+    },
+    {
+      "t": 1797935251.0873,
+      "type": "control_change",
+      "bytes": [
+        178,
+        33,
+        72
+      ],
+      "channel": 2,
+      "control": 33,
+      "value": 72
+    },
+    {
+      "t": 1797935251.0873,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935251.0873,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        68
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 68
+    },
+    {
+      "t": 1797935251.098,
+      "type": "control_change",
+      "bytes": [
+        176,
+        9,
+        42
+      ],
+      "channel": 0,
+      "control": 9,
+      "value": 42
+    },
+    {
+      "t": 1797935251.098,
+      "type": "control_change",
+      "bytes": [
+        176,
+        41,
+        49
+      ],
+      "channel": 0,
+      "control": 41,
+      "value": 49
+    },
+    {
+      "t": 1797935251.098,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935251.098,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        92
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 92
+    }
+  ]
+}

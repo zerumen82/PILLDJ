@@ -1,0 +1,782 @@
+[
+  {
+    "Name": "qt.qt6.6121.addons",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qt5compat",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qt5compat.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qt5compat.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qt5compat-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qt5compat.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qt5compat-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtactiveqt",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtactiveqt.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtactiveqt.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtactiveqt-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtactiveqt.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtactiveqt-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtcanvaspainter",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtcanvaspainter.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtcanvaspainter.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtcanvaspainter-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtcanvaspainter.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtcanvaspainter-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtcharts",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtcharts.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtcharts.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtcharts-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtcharts.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtcharts-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtconnectivity",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtconnectivity.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtconnectivity.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtconnectivity-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtconnectivity.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtconnectivity-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtdatavis3d",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtdatavis3d.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtdatavis3d.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtdatavis3d-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtdatavis3d.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtdatavis3d-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtgraphs",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtgraphs.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtgraphs.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtgraphs-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtgraphs.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtgraphs-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtgrpc",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtgrpc.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtgrpc.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtgrpc-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtgrpc.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtgrpc-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qthttpserver",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qthttpserver.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qthttpserver.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qthttpserver-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qthttpserver.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qthttpserver-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtimageformats",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtimageformats.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtimageformats.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtimageformats-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtimageformats.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtimageformats-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtlanguageserver",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtlanguageserver.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtlanguageserver-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtlottie",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtlottie.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtlottie.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtlottie-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtlottie.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtlottie-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtmultimedia",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtmultimedia.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtmultimedia.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtmultimedia-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtmultimedia.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtmultimedia-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtnetworkauth",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtnetworkauth.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtnetworkauth.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtnetworkauth-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtnetworkauth.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtnetworkauth-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtopenapi",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtopenapi.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtopenapi.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtopenapi-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtopenapi.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtopenapi-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtpositioning",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtpositioning.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtpositioning.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtpositioning-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtpositioning.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtpositioning-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquick3d",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquick3d.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquick3d.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtquick3d-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquick3d.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtquick3d-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquick3dphysics",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquick3dphysics.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquick3dphysics.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtquick3dphysics-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquick3dphysics.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtquick3dphysics-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquickeffectmaker",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquickeffectmaker.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquickeffectmaker.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtquickeffectmaker-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquickeffectmaker.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtquickeffectmaker-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquicktimeline",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquicktimeline.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquicktimeline.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtquicktimeline-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtquicktimeline.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtquicktimeline-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtremoteobjects",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtremoteobjects.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtremoteobjects.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtremoteobjects-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtremoteobjects.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtremoteobjects-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtscxml",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtscxml.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtscxml.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtscxml-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtscxml.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtscxml-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtsensors",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtsensors.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtsensors.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtsensors-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtsensors.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtsensors-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtserialbus",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtserialbus.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtserialbus.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtserialbus-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtserialbus.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtserialbus-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtserialport",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtserialport.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtserialport.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtserialport-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtserialport.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtserialport-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtshadertools",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtshadertools.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtshadertools.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtshadertools-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtshadertools.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtshadertools-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtspeech",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtspeech.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtspeech.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtspeech-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtspeech.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtspeech-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qttasktree",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qttasktree.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qttasktree.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qttasktree-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qttasktree.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qttasktree-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtvirtualkeyboard",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtvirtualkeyboard.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtvirtualkeyboard.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtvirtualkeyboard-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtvirtualkeyboard.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtvirtualkeyboard-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtwebchannel",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtwebchannel.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtwebchannel.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtwebchannel-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtwebchannel.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtwebchannel-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtwebsockets",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtwebsockets.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtwebsockets.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtwebsockets-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtwebsockets.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtwebsockets-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtwebview",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtwebview.debug_information",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtwebview.debug_information.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtwebview-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.addons.qtwebview.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtwebview-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.debug_info",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": ""
+  },
+  {
+    "Name": "qt.qt6.6121.debug_info.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtbase-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z, qtsvg-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z, qtdeclarative-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z, qttools-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64-debug-symbols.7z"
+  },
+  {
+    "Name": "qt.qt6.6121.win64_msvc2022_64",
+    "Version": "6.12.1-0-202611180427",
+    "ReleaseDate": "2026-11-18",
+    "DownloadableArchives": "qtbase-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z, qtsvg-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z, qtdeclarative-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z, qtdoc-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z, qttools-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z, qttranslations-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z, opengl32sw-64-mesa_11_2_2-signed_sha256.7z"
+  }
+]

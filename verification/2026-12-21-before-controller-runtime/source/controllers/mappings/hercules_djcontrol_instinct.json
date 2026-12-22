@@ -1,0 +1,23 @@
+{
+  "name": "Hercules DJControl Instinct",
+  "type": "hid",
+  "verified": false,
+  "notes": "Borrador heredado sin capturas HID ni offsets/máscaras verificados. No activar hasta validar VID/PID y cada control en hardware real.",
+  "vid": "0x06f8",
+  "pid": "0xb000",
+  "buttons": {
+    "play_a": { "type": "button", "code": 1, "deck": "A", "action": "play_pause" },
+    "play_b": { "type": "button", "code": 2, "deck": "B", "action": "play_pause" },
+    "cue_a": { "type": "button", "code": 3, "deck": "A", "action": "cue" },
+    "cue_b": { "type": "button", "code": 4, "deck": "B", "action": "cue" }
+  },
+  "faders": {
+    "crossfader": { "type": "axis", "code": 1, "action": "crossfade" },
+    "pitch_a": { "type": "axis", "code": 2, "deck": "A", "action": "pitch" },
+    "pitch_b": { "type": "axis", "code": 3, "deck": "B", "action": "pitch" }
+  },
+  "encoders": {
+    "volume_a": { "type": "encoder", "code": 1, "deck": "A", "action": "volume" },
+    "volume_b": { "type": "encoder", "code": 2, "deck": "B", "action": "volume" }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "scope": "Initial independent review: Qt framing and pipe transport only",
+  "decision": "CHANGES_REQUESTED",
+  "issues": [
+    {
+      "priority": "P2",
+      "file": "frontend-qt/src/frame_codec.cpp",
+      "finding": "Wrapper version is checked only as QJson double equal to 1; valid envelopes with wire version 1.0 or 1e0 accepted, while Python framing explicitly requires integer JSON version.",
+      "evidence": "2026-12-21-qt-reviewer-raw-probe.json",
+      "fix": "Require lexical integer 1 for wrapper version and add valid-envelope regression cases."
+    },
+    {
+      "priority": "P2",
+      "file": "frontend-qt/src/frame_codec.cpp",
+      "finding": "Identifier regex uses $, which can match before final newline; identifiers should exactly match ASCII contract. Transport correlation catches an altered response ID, but codec itself remains permissive.",
+      "fix": "Use absolute anchors \\A and \\z or exact captured-length check; add envelope tests with trailing LF."
+    },
+    {
+      "priority": "P2",
+      "file": "frontend-qt/tests/codec_tests.cpp",
+      "finding": "Several malformed payload tests omit valid wrapper fields, so exceptions alone cannot establish duplicate-key/UTF8/surrogate checks.",
+      "fix": "Use valid envelopes with only intended malformed nested payload."
+    }
+  ],
+  "observations": [
+    "Independent raw local pipe QA did not open backend/audio/MIDI or change user data.",
+    "Existing probe binary adopted restricted OVERLAPPED HANDLE and completed valid hello with actual Python PipeListener.",
+    "Escaped duplicate payload keys and lone surrogate payload were rejected by real compiled probe.",
+    "Probe JSON error text appears mojibake; inspect string exception conversion.",
+    "Endpoint validation should match Python ASCII simple-name length contract, including rejecting embedded NUL.",
+    "No approval of UI, audio functionality, full frontend or distribution build."
+  ],
+  "source_hashes": {
+    "frontend-qt/src/frame_codec.h": "1e39ff4a77474ab08ba308172a4400600f28d7cf2c3a0cecf590bbb5dba819ce",
+    "frontend-qt/src/frame_codec.cpp": "675273a22876c8c3818b9895a3f756ee824618dbbcbf8d4cc60d97b77f1b187a",
+    "frontend-qt/src/pipe_client.h": "4e5ff81a420c27795334146f2692efbea32f0479a6e015e8db32c62615a5e1d8",
+    "frontend-qt/src/pipe_client.cpp": "60b405efc0125562d750d2031916df66996b36e1133cf5094d1a4acb9a05ed4f",
+    "frontend-qt/tests/codec_tests.cpp": "7b9c7836b4d670d72effb4896fc3dfa79acae471aabdd3c2a4b5a9f31b397026",
+    "frontend-qt/tests/pipe_probe.cpp": "7a2c2ec9656ba49be17fcd28104633b8769ad4bb3f07418abf1f261c849b697b",
+    "frontend-qt/CMakeLists.txt": "5a91d654d3a84d6f84338a9dfe66ac1dcbfbc5e99e30404dcc87c23efa837634"
+  }
+}

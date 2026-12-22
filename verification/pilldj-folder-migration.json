@@ -1,0 +1,170 @@
+[
+  {
+    "Name": "__pycache__",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\__pycache__",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\__pycache__",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": ".ruff_cache",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\.ruff_cache",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\.ruff_cache",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": ".venv-stems",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\.venv-stems",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\.venv-stems",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": "audio",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\audio",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\audio",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": "build",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\build",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\build",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": "controllers",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\controllers",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\controllers",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": "dist",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\dist",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\dist",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": "docs",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\docs",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\docs",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": "tests",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\tests",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\tests",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": "themes",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\themes",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\themes",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": "ui",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\ui",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\ui",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": "utils",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\utils",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\utils",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": "venv",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\venv",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\venv",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": "verification",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\verification",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\verification",
+    "LinkType": "Junction"
+  },
+  {
+    "Name": "AGENTS.md",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\AGENTS.md",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\AGENTS.md",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "branding.json",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\branding.json",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\branding.json",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "config.json",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\config.json",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\config.json",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "error.log",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\error.log",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\error.log",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "log.md",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\log.md",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\log.md",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "main.py",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\main.py",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\main.py",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "memory.md",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\memory.md",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\memory.md",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "PILLDJ.spec",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\PILLDJ.spec",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\PILLDJ.spec",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "pyproject.toml",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\pyproject.toml",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\pyproject.toml",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "README.md",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\README.md",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\README.md",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "requirements-lock.txt",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\requirements-lock.txt",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\requirements-lock.txt",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "requirements-stems-lock.txt",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\requirements-stems-lock.txt",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\requirements-stems-lock.txt",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "requirements-stems.txt",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\requirements-stems.txt",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\requirements-stems.txt",
+    "LinkType": "HardLink"
+  },
+  {
+    "Name": "requirements.txt",
+    "Canonical": "D:\\PROJECTS\\PILLDJ\\requirements.txt",
+    "Compatibility": "D:\\PROJECTS\\VIRTUALIADJ\\requirements.txt",
+    "LinkType": "HardLink"
+  }
+]

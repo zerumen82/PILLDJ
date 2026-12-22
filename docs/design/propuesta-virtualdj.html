@@ -1,0 +1,311 @@
+<div id="dj-virtualdj-20261219" aria-label="Diseño de mesa para PILLDJ">
+  <style>
+    #dj-virtualdj-20261219 .dj-app {
+      --dj-bg: light-dark(#edf0f3,#111416);
+      --dj-panel: light-dark(#fafbfc,#191d21);
+      --dj-raised: light-dark(#e2e7ec,#242a30);
+      --dj-ink: light-dark(#19232d,#edf2f6);
+      --dj-soft: light-dark(#4e5e6d,#a6b1bc);
+      --dj-line: light-dark(#c6ced7,#333d46);
+      --dj-a: #4aa9ff; --dj-b: #ed687c;
+      color:var(--dj-ink); background:var(--dj-bg);
+      font:12px/1.4 "Segoe UI",Arial,sans-serif;
+      border:1px solid var(--dj-line); border-radius:4px;
+      overflow:hidden; min-height:var(--dj-stage-min,720px); display:flex; flex-direction:column;
+      color-scheme:dark; font-variant-numeric:tabular-nums;
+    }
+    #dj-virtualdj-20261219 .dj-app * { box-sizing:border-box; min-width:0; }
+    #dj-virtualdj-20261219 .dj-chrome {
+      display:flex; gap:12px; align-items:center; flex-wrap:wrap;
+      padding:12px 16px; border-bottom:1px solid var(--dj-line);
+    }
+    #dj-virtualdj-20261219 .dj-brand { font-size:15px; font-weight:650; letter-spacing:1.6px; }
+    #dj-virtualdj-20261219 .dj-brand span { color:var(--dj-a); }
+    #dj-virtualdj-20261219 .dj-tag {
+      color:var(--dj-soft); font-size:10px; text-transform:uppercase;
+      letter-spacing:1.2px; padding:3px 7px; background:var(--dj-raised); border-radius:3px;
+    }
+    #dj-virtualdj-20261219 .dj-nav { margin-left:auto; color:var(--dj-soft); padding-right:85px; }
+    #dj-virtualdj-20261219 .dj-wave-area { padding:10px 14px; background:var(--dj-bg); }
+    #dj-virtualdj-20261219 .dj-wave-header {
+      display:flex; justify-content:space-between; gap:10px;
+      color:var(--dj-soft); margin-bottom:5px; font-size:10px;
+      letter-spacing:.6px; text-transform:uppercase; flex-wrap:wrap;
+    }
+    #dj-virtualdj-20261219 .dj-wave {
+      background:var(--dj-panel); position:relative; height:62px;
+      display:flex; align-items:center; overflow:hidden;
+    }
+    #dj-virtualdj-20261219 .dj-wave svg { width:100%; height:100%; display:block; }
+    #dj-virtualdj-20261219 .dj-wave .dj-baseline {
+      position:absolute; width:100%; height:1px; background:var(--dj-line); top:50%;
+    }
+    #dj-virtualdj-20261219 .dj-wave .dj-empty { position:relative; margin:auto; color:var(--dj-soft); }
+    #dj-virtualdj-20261219 .dj-wave-id { position:absolute; left:8px; top:5px; z-index:1; font-weight:650; }
+    #dj-virtualdj-20261219 .dj-a { color:var(--dj-a); }
+    #dj-virtualdj-20261219 .dj-b { color:var(--dj-b); }
+    #dj-virtualdj-20261219 .dj-workspace {
+      display:grid; grid-template-columns:minmax(0,1fr) 196px minmax(0,1fr);
+      border-top:1px solid var(--dj-line); border-bottom:1px solid var(--dj-line);
+    }
+    #dj-virtualdj-20261219 .dj-deck { padding:12px; background:var(--dj-panel); }
+    #dj-virtualdj-20261219 .dj-track { display:flex; align-items:baseline; gap:9px; }
+    #dj-virtualdj-20261219 .dj-track-title {
+      white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:13px;
+    }
+    #dj-virtualdj-20261219 .dj-deck-id { font-size:18px; font-weight:650; }
+    #dj-virtualdj-20261219 .dj-track-meta {
+      display:flex; justify-content:space-between; gap:8px; margin-top:5px;
+      color:var(--dj-soft); font-size:10px;
+    }
+    #dj-virtualdj-20261219 .dj-deck-body {
+      display:grid; grid-template-columns:106px minmax(0,1fr) 22px;
+      align-items:center; gap:10px; padding-top:12px; min-height:125px;
+    }
+    #dj-virtualdj-20261219 .dj-jog {
+      border-radius:50%; width:100px; height:100px;
+      background:repeating-radial-gradient(circle,var(--dj-panel) 0 4px,var(--dj-raised) 5px 6px);
+      border:2px solid var(--dj-line); position:relative;
+      display:flex; align-items:center; justify-content:center;
+    }
+    #dj-virtualdj-20261219 .dj-jog::after {
+      content:""; position:absolute; top:2px; left:49%; height:14px; width:2px;
+      background:currentColor;
+    }
+    #dj-virtualdj-20261219 .dj-center {
+      width:54px; height:54px; background:var(--dj-bg); border:1px solid var(--dj-line);
+      border-radius:50%; display:flex; flex-direction:column; justify-content:center;
+      text-align:center; font-size:10px; color:var(--dj-soft);
+    }
+    #dj-virtualdj-20261219 .dj-center strong { color:var(--dj-ink); font-size:13px; font-weight:550; }
+    #dj-virtualdj-20261219 .dj-numbers {
+      display:flex; flex-direction:column; gap:5px; font-size:11px; color:var(--dj-soft);
+    }
+    #dj-virtualdj-20261219 .dj-tempo { font-size:29px; font-weight:550; line-height:1.2; color:var(--dj-ink); }
+    #dj-virtualdj-20261219 .dj-time { color:var(--dj-ink); font-size:16px; }
+    #dj-virtualdj-20261219 .dj-pitch-rail {
+      height:92px; width:4px; background:var(--dj-line); margin:0 auto; position:relative;
+    }
+    #dj-virtualdj-20261219 .dj-pitch-rail::after {
+      content:""; width:17px; height:7px; position:absolute; left:-6px; top:45%;
+      background:var(--dj-soft); border-radius:2px;
+    }
+    #dj-virtualdj-20261219 .dj-pitch-caption { font-size:9px; color:var(--dj-soft); margin-top:4px; text-align:center; }
+    #dj-virtualdj-20261219 .dj-controls { display:flex; gap:6px; margin-top:11px; }
+    #dj-virtualdj-20261219 .dj-control {
+      font-family:inherit; font-weight:600; font-size:10px; line-height:1.2;
+      background:var(--dj-raised); color:var(--dj-ink);
+      border:1px solid var(--dj-line); border-radius:4px; padding:8px 10px;
+      flex:1; text-align:center; min-height:32px;
+    }
+    #dj-virtualdj-20261219 .dj-control:disabled { opacity:.8; }
+    #dj-virtualdj-20261219 .dj-play-a { border-color:var(--dj-a); color:var(--dj-a); }
+    #dj-virtualdj-20261219 .dj-play-b { border-color:var(--dj-b); color:var(--dj-b); }
+    #dj-virtualdj-20261219 .dj-mixer {
+      background:var(--dj-bg); padding:12px 10px; border-left:1px solid var(--dj-line);
+      border-right:1px solid var(--dj-line); text-align:center;
+    }
+    #dj-virtualdj-20261219 .dj-mixer-head { font-size:10px; letter-spacing:1.4px; color:var(--dj-soft); }
+    #dj-virtualdj-20261219 .dj-eq-grid {
+      display:grid; grid-template-columns:1fr 40px 1fr; align-items:center;
+      gap:8px 3px; margin-top:12px;
+    }
+    #dj-virtualdj-20261219 .dj-eq-label { font-size:9px; color:var(--dj-soft); }
+    #dj-virtualdj-20261219 .dj-knob {
+      width:24px; height:24px; border:2px solid var(--dj-line); border-radius:50%;
+      background:var(--dj-raised); margin:0 auto; position:relative;
+    }
+    #dj-virtualdj-20261219 .dj-knob::before {
+      content:""; width:2px; height:8px; top:1px; left:9px; position:absolute; background:var(--dj-ink);
+    }
+    #dj-virtualdj-20261219 .dj-volume-row {
+      display:flex; justify-content:space-around; gap:12px; margin:14px 0 8px; align-items:center;
+    }
+    #dj-virtualdj-20261219 .dj-volume {
+      height:40px; width:4px; background:var(--dj-line); position:relative;
+    }
+    #dj-virtualdj-20261219 .dj-volume::after {
+      content:""; height:6px; width:18px; left:-7px; top:18px; position:absolute; background:var(--dj-soft);
+    }
+    #dj-virtualdj-20261219 .dj-zero-meter { height:42px; width:5px; background:var(--dj-raised); }
+    #dj-virtualdj-20261219 .dj-cross {
+      height:4px; position:relative; background:var(--dj-line); margin:9px 5px 4px;
+    }
+    #dj-virtualdj-20261219 .dj-cross::after {
+      content:""; position:absolute; width:10px; height:13px; left:calc(50% - 5px);
+      top:-5px; background:var(--dj-ink); border-radius:2px;
+    }
+    #dj-virtualdj-20261219 .dj-cross-label { display:flex; justify-content:space-between; font-size:9px; color:var(--dj-soft); }
+    #dj-virtualdj-20261219 .dj-library { flex:1; display:flex; min-height:190px; background:var(--dj-panel); }
+    #dj-virtualdj-20261219 .dj-sidebar {
+      width:145px; flex-shrink:0; border-right:1px solid var(--dj-line); padding:12px 8px;
+    }
+    #dj-virtualdj-20261219 .dj-side-label { color:var(--dj-soft); font-size:9px; letter-spacing:1px; padding:0 6px 9px; }
+    #dj-virtualdj-20261219 .dj-side-item { padding:7px 8px; color:var(--dj-soft); }
+    #dj-virtualdj-20261219 .dj-side-current { color:var(--dj-ink); background:var(--dj-raised); border-radius:3px; }
+    #dj-virtualdj-20261219 .dj-list { flex:1; min-width:0; }
+    #dj-virtualdj-20261219 .dj-search-row {
+      padding:10px; display:flex; align-items:center; justify-content:space-between;
+      gap:10px; color:var(--dj-soft); border-bottom:1px solid var(--dj-line);
+    }
+    #dj-virtualdj-20261219 .dj-search {
+      background:var(--dj-bg); border:1px solid var(--dj-line); padding:6px 10px;
+      border-radius:4px; flex:1; color:var(--dj-soft); font-size:11px; font-family:inherit;
+    }
+    #dj-virtualdj-20261219 .dj-table { width:100%; border-collapse:collapse; text-align:left; table-layout:fixed; }
+    #dj-virtualdj-20261219 .dj-table th {
+      color:var(--dj-soft); font-size:9px; font-weight:500; text-transform:uppercase;
+      letter-spacing:.6px; padding:7px 10px; border-bottom:1px solid var(--dj-line);
+    }
+    #dj-virtualdj-20261219 .dj-table td { padding:9px 10px; font-size:11px; overflow-wrap:anywhere; }
+    #dj-virtualdj-20261219 .dj-table .dj-selected { background:color-mix(in srgb,var(--dj-a) 12%,var(--dj-panel)); }
+    #dj-virtualdj-20261219 .dj-table th:first-child { width:53%; }
+    #dj-virtualdj-20261219 .dj-library-note { color:var(--dj-soft); padding:15px 10px; font-size:11px; }
+    #dj-virtualdj-20261219 .dj-status {
+      display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px;
+      border-top:1px solid var(--dj-line); padding:7px 12px; font-size:10px; color:var(--dj-soft);
+    }
+    #dj-virtualdj-20261219 .dj-mesa .dj-wave-area { display:block; padding:8px 12px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-wave-area .dj-wave { height:36px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-workspace { grid-template-columns:minmax(0,1fr) 218px minmax(0,1fr); }
+    #dj-virtualdj-20261219 .dj-mesa .dj-jog { width:148px; height:148px; border-width:3px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-center { width:76px; height:76px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-center strong { font-size:22px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-deck-body { grid-template-columns:154px minmax(0,1fr) 22px; min-height:174px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-local-overview { margin-top:10px; height:30px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-track-title { font-size:14px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-deck-id { font-size:22px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-tempo { font-size:32px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-pitch-rail { height:130px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-eq-grid { margin-top:17px; gap:13px 6px; grid-template-columns:1fr 48px 1fr; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-eq-label { font-size:10px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-knob { width:30px; height:30px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-knob::before { left:12px; height:10px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-volume-row { margin-top:17px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-volume,
+    #dj-virtualdj-20261219 .dj-mesa .dj-zero-meter { height:62px; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-volume::after { top:30px; }
+    #dj-virtualdj-20261219 .dj-local-overview { display:none; }
+    #dj-virtualdj-20261219 .dj-mesa .dj-local-overview { display:flex; }
+    #dj-virtualdj-20261219 .dj-ondas .dj-wave { height:100px; }
+    #dj-virtualdj-20261219 .dj-ondas .dj-jog,
+    #dj-virtualdj-20261219 .dj-ondas .dj-pitch-box,
+    #dj-virtualdj-20261219 .dj-ondas .dj-eq-grid,
+    #dj-virtualdj-20261219 .dj-ondas .dj-volume-row { display:none; }
+    #dj-virtualdj-20261219 .dj-ondas .dj-workspace { grid-template-columns:minmax(0,1fr) 124px minmax(0,1fr); }
+    #dj-virtualdj-20261219 .dj-ondas .dj-deck-body { display:block; min-height:0; padding-top:7px; }
+    #dj-virtualdj-20261219 .dj-ondas .dj-numbers { flex-direction:row; align-items:center; flex-wrap:wrap; gap:8px; }
+    #dj-virtualdj-20261219 .dj-ondas .dj-tempo { font-size:23px; }
+    #dj-virtualdj-20261219 .dj-ondas .dj-time { font-size:13px; }
+    #dj-virtualdj-20261219 .dj-ondas .dj-mixer { display:flex; flex-direction:column; justify-content:center; gap:10px; }
+    #dj-virtualdj-20261219 .dj-ondas .dj-sidebar { width:170px; }
+    @media(max-width:740px) {
+      #dj-virtualdj-20261219 .dj-workspace,
+      #dj-virtualdj-20261219 .dj-ondas .dj-workspace,
+      #dj-virtualdj-20261219 .dj-mesa .dj-workspace { grid-template-columns:minmax(0,1fr); }
+      #dj-virtualdj-20261219 .dj-mixer { border:0; border-top:1px solid var(--dj-line); border-bottom:1px solid var(--dj-line); }
+      #dj-virtualdj-20261219 .dj-eq-grid,
+      #dj-virtualdj-20261219 .dj-mesa .dj-eq-grid { grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:9px; }
+      #dj-virtualdj-20261219 .dj-volume-row { display:none; }
+      #dj-virtualdj-20261219 .dj-library { flex-direction:column; }
+      #dj-virtualdj-20261219 .dj-sidebar,
+      #dj-virtualdj-20261219 .dj-ondas .dj-sidebar {
+        width:auto; display:flex; gap:5px; border-right:0; border-bottom:1px solid var(--dj-line);
+        padding:6px; flex-wrap:wrap;
+      }
+      #dj-virtualdj-20261219 .dj-side-label { display:none; }
+      #dj-virtualdj-20261219 .dj-nav { padding-right:0; }
+      #dj-virtualdj-20261219 .dj-app { min-height:calc(var(--dj-stage-min,720px) + 500px); }
+      #dj-virtualdj-20261219 .dj-table td,#dj-virtualdj-20261219 .dj-table th { padding:8px 6px; }
+      #dj-virtualdj-20261219 .dj-table th:first-child { width:46%; }
+      #dj-virtualdj-20261219 .dj-table .dj-note-col { display:none; }
+      #dj-virtualdj-20261219 .dj-mesa .dj-deck-body { grid-template-columns:106px minmax(0,1fr) 22px; }
+      #dj-virtualdj-20261219 .dj-mesa .dj-jog { width:100px; height:100px; }
+      #dj-virtualdj-20261219 .dj-mesa .dj-center { width:60px; height:60px; }
+      #dj-virtualdj-20261219 .dj-mesa .dj-center strong { font-size:17px; }
+      #dj-virtualdj-20261219 .dj-mesa .dj-tempo { font-size:27px; }
+    }
+  </style>
+  <div aria-label="Dirección visual elegida: estilo de mesa">
+    <div id="dj-mesa-virtual" class="dj-app dj-mesa" aria-label="Propuesta Mesa Virtual"></div>
+  </div>
+  <script>
+    (() => {
+      const root = document.getElementById('dj-virtualdj-20261219');
+      const heights = [44,7,4,4,4,4,4,14,44,7,4,4,4,4,4,28,44,7,4,4,4,4,4,39,44,7,4,4,4,4,4,44,44,7,4,4,4,4,4,43,44,7,4,4,4,4,4,41,44,7,4,4,4,4,4,39,44,7,4,4,4,4,4,36,44,7,4,4,4,4,4,32,44,7,4,4,4,4,4,28,44,7,4,4,4,4,4,24,44,7,4,4,4,4,4,19,44,7,4,4,4,4,4,14,44,7,4,4,4,4,4,8,44,7,4,4,4,4,4,4,44,7,4,4,4,4,4,4];
+      // Picos reales del WAV de verificación, agrupados en 128 segmentos.
+      // El único archivo y sus metadatos proceden de verification/exe-runtime.json.
+      function wave(empty, local) {
+        let content = '<span class="dj-baseline"></span>';
+        if (empty) {
+          content += '<span class="dj-empty">Sin pista cargada</span>';
+        } else {
+          const upper = heights.map((height,index) => index*6 + ',' + (48-height));
+          const lower = heights.map((height,index) => index*6 + ',' + (48+height)).reverse();
+          content += '<svg viewBox="0 0 768 96" preserveAspectRatio="none" role="img" aria-label="Amplitud real de la señal de prueba de ocho segundos"><polygon points="' + upper.concat(lower).join(' ') + '" fill="currentColor"></polygon></svg>';
+        }
+        return '<div class="dj-wave dj-a' + (local ? ' dj-local-overview' : '') + '">' + content + '</div>';
+      }
+      function deck(id, empty) {
+        const color = id === 'A' ? 'dj-a' : 'dj-b';
+        const file = empty ? 'Sin pista cargada' : 'exe-runtime_input.wav';
+        const body = '<div class="dj-jog ' + color + '" aria-hidden="true"><div class="dj-center"><strong>' + (empty ? '—' : '120.2') + '</strong>BPM · DECK ' + id + '</div></div>' +
+          '<div class="dj-numbers"><span class="dj-tempo">' + (empty ? '—' : '120.2') +
+          '</span><span>BPM estimado</span><span class="dj-time">' + (empty ? '00:00' : '00:00 / 00:08') +
+          '</span><span>Nota ' + (empty ? '—' : 'A') + ' · Pitch 0.00 st</span></div>' +
+          '<div class="dj-pitch-box"><div class="dj-pitch-rail"></div><div class="dj-pitch-caption">PITCH</div></div>';
+        return '<section class="dj-deck" aria-label="Deck ' + id + '">' +
+          '<div class="dj-track"><span class="dj-deck-id ' + color + '">' + id + '</span><span class="dj-track-title">' + file + '</span></div>' +
+          '<div class="dj-track-meta"><span>' + (empty ? 'Arrastrar una pista al deck' : 'Señal de verificación local') + '</span><span>' + (empty ? 'VACÍO' : 'PAUSA') + '</span></div>' +
+          wave(empty,true) + '<div class="dj-deck-body">' + body + '</div>' +
+          '<div class="dj-controls"><button class="dj-control dj-play-' + id.toLowerCase() + '" type="button" disabled>PLAY</button>' +
+          '<button class="dj-control" type="button" disabled>PAUSA</button><button class="dj-control" type="button" disabled>CUE</button><button class="dj-control" type="button" disabled>SYNC</button></div></section>';
+      }
+      function mixer() {
+        const eq = ['AGUDOS','MEDIOS','GRAVES'].map(label =>
+          '<div class="dj-knob" aria-hidden="true"></div><span class="dj-eq-label">' + label + '</span><div class="dj-knob" aria-hidden="true"></div>'
+        ).join('');
+        return '<section class="dj-mixer" aria-label="Mixer central">' +
+          '<div class="dj-mixer-head">MIXER A / B</div><div class="dj-eq-grid">' + eq + '</div>' +
+          '<div class="dj-volume-row"><div class="dj-volume"></div><div class="dj-zero-meter"></div><span class="dj-eq-label">0 dB<br>EQ<br>−∞<br>salida</span><div class="dj-zero-meter"></div><div class="dj-volume"></div></div>' +
+          '<div><div class="dj-cross"></div><div class="dj-cross-label"><span>A</span><span>CROSSFADER</span><span>B</span></div></div></section>';
+      }
+      function library() {
+        return '<section class="dj-library" aria-label="Biblioteca propuesta">' +
+          '<aside class="dj-sidebar"><div class="dj-side-label">COLECCIÓN LOCAL</div><div class="dj-side-item dj-side-current">Biblioteca</div><div class="dj-side-item">Carpetas</div><div class="dj-side-item">Listas</div></aside>' +
+          '<div class="dj-list"><div class="dj-search-row"><input class="dj-search" aria-label="Búsqueda propuesta" placeholder="Buscar archivo…" disabled><span>1 referencia</span></div>' +
+          '<table class="dj-table"><thead><tr><th>Archivo</th><th>BPM</th><th>Duración</th><th class="dj-note-col">Nota</th></tr></thead>' +
+          '<tbody><tr class="dj-selected"><td>exe-runtime_input.wav</td><td>120.2</td><td>00:08</td><td class="dj-note-col">A</td></tr></tbody></table>' +
+          '<div class="dj-library-note">Referencia de audio local de la verificación anterior.</div></div></section>';
+      }
+      const shells = Array.from(root.querySelectorAll('.dj-app'));
+      shells.forEach(shell => {
+        const label = shell.getAttribute('aria-label').replace('Propuesta ','');
+        shell.innerHTML = '<header class="dj-chrome"><div class="dj-brand">VIRTUAL<span>IA</span>DJ</div><span class="dj-tag">Propuesta visual</span><span class="dj-nav">' + label + '</span></header>' +
+          '<section class="dj-wave-area" aria-label="Zona compartida de ondas">' +
+          '<div class="dj-wave-header"><span>Deck A · amplitud de referencia</span><span>Vista previa pausada · 8 s</span></div>' + wave(false,false) +
+          '<div class="dj-wave-header" style="margin-top:5px"><span>Deck B</span><span>Sin datos</span></div>' + wave(true,false) + '</section>' +
+          '<div class="dj-workspace">' + deck('A',false) + mixer() + deck('B',true) + '</div>' +
+          library() + '<footer class="dj-status"><span>Estudio de distribución · sin reproducción</span><span>Datos: fixture local · 44.1 kHz</span></footer>';
+      });
+      const design = { theme:'Oscura', accent:'#4aa9ff', accentB:'#ed687c', libraryHeight:210 };
+      function applyDesign() {
+        shells.forEach(shell => {
+          shell.style.colorScheme = design.theme === 'Oscura' ? 'dark' : 'light';
+          shell.style.setProperty('--dj-a',design.accent);
+          shell.style.setProperty('--dj-b',design.accentB);
+          shell.style.setProperty('--dj-stage-min',(design.libraryHeight + 512) + 'px');
+          shell.querySelector('.dj-library').style.minHeight = design.libraryHeight + 'px';
+        });
+      }
+      applyDesign();
+      if (globalThis.Tweak) {
+        const tweak = new Tweak({container:root,onChange:applyDesign});
+        tweak.addSelect(design,'theme',{label:'Apariencia',options:['Oscura','Clara']});
+        tweak.addColorPicker(design,'accent',{label:'Color del deck A',reference:'--dj-a'});
+        tweak.addColorPicker(design,'accentB',{label:'Color del deck B',reference:'--dj-b'});
+        tweak.addSlider(design,'libraryHeight',{label:'Altura de biblioteca',min:190,max:330,step:10,unit:'px'});
+      }
+    })();
+  </script>
+</div>

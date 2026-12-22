@@ -1,0 +1,16 @@
+{
+    "frame_metric_limit": "Submission callback intervals; not physical display latency or continuous FPS guarantee",
+    "frame_swapped_intervals_ms": [
+        10915.4387
+    ],
+    "frontend_pid": 5864,
+    "frontend_private_bytes": 207458304,
+    "graphics_api": 4,
+    "last_error": "Timeout conectando al backend",
+    "observations": [
+    ],
+    "replies": [
+    ],
+    "source": "Qt Quick native window; QA scenario with explicit test fixtures",
+    "steps_attempted": 0
+}

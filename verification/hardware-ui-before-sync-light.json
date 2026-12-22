@@ -1,0 +1,239 @@
+{
+  "application_name": "PILLDJ",
+  "window_title": "PILLDJ · Neon Console",
+  "passed": false,
+  "errors": [
+    "Underflows durante análisis o reproducción"
+  ],
+  "underflows_total": 4,
+  "playback_callbacks": 138,
+  "sample_rate": 44100,
+  "audio_device": "1",
+  "physical_output_channels": 2,
+  "master_channels": [
+    0,
+    1
+  ],
+  "bpm": {
+    "A": 120.18531976744185,
+    "B": 120.18531976744185
+  },
+  "beat_counts": {
+    "A": 15,
+    "B": 16
+  },
+  "sync_at_audio_block_start": {
+    "target": "B",
+    "target_position": 56258.0,
+    "master_position": 92610.0,
+    "target_phase": 0.18323037790697674,
+    "master_phase": 0.18323037790697674,
+    "target_pitch": 1.0,
+    "target_bpm": 120.18531976744185,
+    "master_pitch": 1.0,
+    "master_bpm": 120.18531976744185
+  },
+  "pad_states_exercised": [
+    {
+      "stage": 0,
+      "active": []
+    },
+    {
+      "stage": 1,
+      "active": [
+        "delay"
+      ]
+    },
+    {
+      "stage": 2,
+      "active": [
+        "reverb"
+      ]
+    },
+    {
+      "stage": 3,
+      "active": [
+        "lpf"
+      ]
+    },
+    {
+      "stage": 4,
+      "active": [
+        "hpf"
+      ]
+    },
+    {
+      "stage": 5,
+      "active": [
+        "flanger"
+      ]
+    },
+    {
+      "stage": 6,
+      "active": [
+        "tremolo"
+      ]
+    },
+    {
+      "stage": 7,
+      "active": [
+        "gate"
+      ]
+    },
+    {
+      "stage": 8,
+      "active": [
+        "crusher"
+      ]
+    },
+    {
+      "stage": 9,
+      "active": []
+    },
+    {
+      "stage": 10,
+      "active": [
+        "delay",
+        "reverb"
+      ]
+    }
+  ],
+  "hotcue_frames": {
+    "A": [
+      92610,
+      95682,
+      95682,
+      101826,
+      107970,
+      98754,
+      105922,
+      112066
+    ],
+    "B": [
+      56007,
+      59330,
+      59330,
+      65474,
+      71618,
+      77762,
+      84930,
+      91074
+    ]
+  },
+  "restored_hotcue_frames": {
+    "A": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "B": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "hotcue_keys": {
+    "A": "bc437c4622374d305e1a97d4719062e339dda5b75b459935ec5a02d06d1f2726",
+    "B": "71f43badc8f738c8c0b21474b123ff310f75421cb5dfbcb56ec2f746ba2b851b"
+  },
+  "persisted_hotcue_seconds": {
+    "A": [
+      2.1,
+      2.1696598639455784,
+      2.1696598639455784,
+      2.3089795918367346,
+      2.4482993197278913,
+      2.2393197278911563,
+      2.401859410430839,
+      2.5411791383219953
+    ],
+    "B": [
+      1.27,
+      1.3453514739229024,
+      1.3453514739229024,
+      1.4846712018140589,
+      1.6239909297052155,
+      1.763310657596372,
+      1.9258503401360545,
+      2.0651700680272107
+    ]
+  },
+  "hotcue_directory": "C:\\Users\\INdaHouse\\AppData\\Local\\PILLDJ\\inpulse-verification-cues",
+  "central_fx_count": 4,
+  "fx_depth_b": 1.0,
+  "snapshot_seconds": 1.3235374149659864,
+  "snapshot_peak": 0.019975496135242132,
+  "window": [
+    1280,
+    720
+  ],
+  "screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\hardware-ui-performance.png",
+  "elapsed_seconds": 13.89100000000326,
+  "performance_extended": true,
+  "jog_gestures": [
+    {
+      "phase": "reverse",
+      "render": {
+        "mode": "vinyl",
+        "start_position": 136642.0,
+        "end_position": 133185.3745563981,
+        "step": -3.375610784767474,
+        "base_pitch": 1.0,
+        "frames": 1024,
+        "slip_position": null
+      },
+      "release": {
+        "mode": "vinyl",
+        "slip_position": null,
+        "restored_position": 133185.3745563981,
+        "restore_requested": true
+      }
+    },
+    {
+      "phase": "nudge",
+      "render": {
+        "mode": "cd",
+        "start_position": 142196.57455639806,
+        "end_position": 143425.37455639805,
+        "step": 1.2,
+        "base_pitch": 1.0,
+        "frames": 1024,
+        "slip_position": null
+      },
+      "release": {
+        "mode": "cd",
+        "slip_position": null,
+        "restored_position": 156737.37455639805,
+        "restore_requested": true
+      }
+    },
+    {
+      "phase": "slip",
+      "render": {
+        "mode": "vinyl",
+        "start_position": 143425.37455639805,
+        "end_position": 139968.74911279615,
+        "step": -3.375610784767474,
+        "base_pitch": 1.0,
+        "frames": 1024,
+        "slip_position": 162881.37455639805
+      },
+      "release": {
+        "mode": "vinyl",
+        "slip_position": 179265.37455639805,
+        "restored_position": 179265.37455639805,
+        "restore_requested": true
+      }
+    }
+  ]
+}

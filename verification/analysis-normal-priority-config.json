@@ -1,0 +1,9 @@
+{
+  "analysis": {
+    "max_seconds": 24.0,
+    "background_priority": false
+  },
+  "performance": {
+    "cue_directory": "looproll-autoloop-verification-cues"
+  }
+}

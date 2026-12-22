@@ -1,0 +1,1030 @@
+{
+  "name": "Hercules DJControl Inpulse 500",
+  "type": "midi",
+  "port_prefix": "DJControl Inpulse 500",
+  "verified": true,
+  "protocol_source": "https://ts.hercules.com/download/sound/manuals/DJC_Inpulse500/DJControlInpulse500_MIDI_Commands.pdf",
+  "validation": {
+    "scope": "Partial profile: only individually observed controls enabled; input captures plus DSP/Qt regression; physical FX launch on WASAPI passed.",
+    "sources": {
+      "verification/inpulse500-capture-initial.json": "f5d9d2a140a5d0029a6a17e66238df36019f3fca48bea6c69fd0b0f7139cf8e6",
+      "verification/inpulse500-capture-controls.json": "a73e9bf4590b324ee3ccc13be57d6ce2754a24cc163479dc201c091bc78b825e",
+      "verification/inpulse-controller-live.jsonl": "f2f7cc39e5a462d1547831c6ed1c59b799521cdf06dd25f0279745cd93e06749",
+      "verification/inpulse-fx4-release.jsonl": "96067ccdddbf7ea097cb02bf77bdc4be49664e13ffa59b3d18f676cca6e33a71"
+    },
+    "physical_fx_report": "verification/inpulse-controller-live.json",
+    "fx4_release_report": "verification/inpulse-fx4-release.json",
+    "led_confirmation": "verification/inpulse500-led-probe.json",
+    "enabled_controls": [
+      "play_A",
+      "cue_A",
+      "sync_A",
+      "load_A",
+      "pad_A_1_cue",
+      "pad_A_5_cue",
+      "pad_A_6_cue",
+      "play_B",
+      "sync_B",
+      "load_B",
+      "pad_B_0_cue",
+      "pad_B_1_cue",
+      "pad_B_2_cue",
+      "pad_B_3_cue",
+      "pad_B_5_cue",
+      "pad_B_6_cue",
+      "pad_B_7_cue",
+      "fx_0",
+      "fx_1",
+      "fx_2",
+      "fx_3",
+      "slip_A",
+      "jog_touch_A",
+      "vinyl_B",
+      "slip_B",
+      "jog_touch_B",
+      "volume_A",
+      "filter_A",
+      "low_A",
+      "mid_A",
+      "gain_A",
+      "pitch_A",
+      "volume_B",
+      "filter_B",
+      "low_B",
+      "mid_B",
+      "gain_B",
+      "pitch_B",
+      "crossfade",
+      "jog_move_A_9",
+      "jog_move_A_10",
+      "jog_move_B_9",
+      "jog_move_B_10",
+      "autoloop_turn_A",
+      "autoloop_turn_B"
+    ],
+    "pending_controls": [
+      "pad_A_0_cue",
+      "pad_A_0_clear",
+      "pad_A_1_clear",
+      "pad_A_2_cue",
+      "pad_A_2_clear",
+      "pad_A_3_cue",
+      "pad_A_3_clear",
+      "pad_A_4_cue",
+      "pad_A_4_clear",
+      "pad_A_5_clear",
+      "pad_A_6_clear",
+      "pad_A_7_cue",
+      "pad_A_7_clear",
+      "cue_B",
+      "pad_B_0_clear",
+      "pad_B_1_clear",
+      "pad_B_2_clear",
+      "pad_B_3_clear",
+      "pad_B_4_cue",
+      "pad_B_4_clear",
+      "pad_B_5_clear",
+      "pad_B_6_clear",
+      "pad_B_7_clear",
+      "vinyl_A",
+      "high_A",
+      "high_B",
+      "browse",
+      "autoloop_push_A",
+      "autoloop_push_B"
+    ],
+    "autoloop_scope": "Rotation CC14 both directions on both decks observed in inpulse500-capture-controls.json; push Note44 documented but not observed, remains disabled. No new physical test claimed."
+  },
+  "buttons": {
+    "play_A": {
+      "type": "note",
+      "channel": 1,
+      "code": 7,
+      "deck": "A",
+      "action": "play_pause",
+      "verified": true
+    },
+    "cue_A": {
+      "type": "note",
+      "channel": 1,
+      "code": 6,
+      "deck": "A",
+      "action": "cue",
+      "verified": true
+    },
+    "sync_A": {
+      "type": "note",
+      "channel": 1,
+      "code": 5,
+      "deck": "A",
+      "action": "sync",
+      "verified": true
+    },
+    "load_A": {
+      "type": "note",
+      "channel": 1,
+      "code": 13,
+      "deck": "A",
+      "action": "load",
+      "verified": true
+    },
+    "pad_A_0_cue": {
+      "type": "note",
+      "channel": 6,
+      "code": 0,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 0,
+        "clear": false
+      },
+      "verified": false
+    },
+    "pad_A_0_clear": {
+      "type": "note",
+      "channel": 6,
+      "code": 8,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 0,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_A_1_cue": {
+      "type": "note",
+      "channel": 6,
+      "code": 1,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 1,
+        "clear": false
+      },
+      "verified": true
+    },
+    "pad_A_1_clear": {
+      "type": "note",
+      "channel": 6,
+      "code": 9,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 1,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_A_2_cue": {
+      "type": "note",
+      "channel": 6,
+      "code": 2,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 2,
+        "clear": false
+      },
+      "verified": false
+    },
+    "pad_A_2_clear": {
+      "type": "note",
+      "channel": 6,
+      "code": 10,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 2,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_A_3_cue": {
+      "type": "note",
+      "channel": 6,
+      "code": 3,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 3,
+        "clear": false
+      },
+      "verified": false
+    },
+    "pad_A_3_clear": {
+      "type": "note",
+      "channel": 6,
+      "code": 11,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 3,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_A_4_cue": {
+      "type": "note",
+      "channel": 6,
+      "code": 4,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 4,
+        "clear": false
+      },
+      "verified": false
+    },
+    "pad_A_4_clear": {
+      "type": "note",
+      "channel": 6,
+      "code": 12,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 4,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_A_5_cue": {
+      "type": "note",
+      "channel": 6,
+      "code": 5,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 5,
+        "clear": false
+      },
+      "verified": true
+    },
+    "pad_A_5_clear": {
+      "type": "note",
+      "channel": 6,
+      "code": 13,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 5,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_A_6_cue": {
+      "type": "note",
+      "channel": 6,
+      "code": 6,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 6,
+        "clear": false
+      },
+      "verified": true
+    },
+    "pad_A_6_clear": {
+      "type": "note",
+      "channel": 6,
+      "code": 14,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 6,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_A_7_cue": {
+      "type": "note",
+      "channel": 6,
+      "code": 7,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 7,
+        "clear": false
+      },
+      "verified": false
+    },
+    "pad_A_7_clear": {
+      "type": "note",
+      "channel": 6,
+      "code": 15,
+      "deck": "A",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 7,
+        "clear": true
+      },
+      "verified": false
+    },
+    "play_B": {
+      "type": "note",
+      "channel": 2,
+      "code": 7,
+      "deck": "B",
+      "action": "play_pause",
+      "verified": true
+    },
+    "cue_B": {
+      "type": "note",
+      "channel": 2,
+      "code": 6,
+      "deck": "B",
+      "action": "cue",
+      "verified": false
+    },
+    "sync_B": {
+      "type": "note",
+      "channel": 2,
+      "code": 5,
+      "deck": "B",
+      "action": "sync",
+      "verified": true
+    },
+    "load_B": {
+      "type": "note",
+      "channel": 2,
+      "code": 13,
+      "deck": "B",
+      "action": "load",
+      "verified": true
+    },
+    "pad_B_0_cue": {
+      "type": "note",
+      "channel": 7,
+      "code": 0,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 0,
+        "clear": false
+      },
+      "verified": true
+    },
+    "pad_B_0_clear": {
+      "type": "note",
+      "channel": 7,
+      "code": 8,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 0,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_B_1_cue": {
+      "type": "note",
+      "channel": 7,
+      "code": 1,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 1,
+        "clear": false
+      },
+      "verified": true
+    },
+    "pad_B_1_clear": {
+      "type": "note",
+      "channel": 7,
+      "code": 9,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 1,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_B_2_cue": {
+      "type": "note",
+      "channel": 7,
+      "code": 2,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 2,
+        "clear": false
+      },
+      "verified": true
+    },
+    "pad_B_2_clear": {
+      "type": "note",
+      "channel": 7,
+      "code": 10,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 2,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_B_3_cue": {
+      "type": "note",
+      "channel": 7,
+      "code": 3,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 3,
+        "clear": false
+      },
+      "verified": true
+    },
+    "pad_B_3_clear": {
+      "type": "note",
+      "channel": 7,
+      "code": 11,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 3,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_B_4_cue": {
+      "type": "note",
+      "channel": 7,
+      "code": 4,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 4,
+        "clear": false
+      },
+      "verified": false
+    },
+    "pad_B_4_clear": {
+      "type": "note",
+      "channel": 7,
+      "code": 12,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 4,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_B_5_cue": {
+      "type": "note",
+      "channel": 7,
+      "code": 5,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 5,
+        "clear": false
+      },
+      "verified": true
+    },
+    "pad_B_5_clear": {
+      "type": "note",
+      "channel": 7,
+      "code": 13,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 5,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_B_6_cue": {
+      "type": "note",
+      "channel": 7,
+      "code": 6,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 6,
+        "clear": false
+      },
+      "verified": true
+    },
+    "pad_B_6_clear": {
+      "type": "note",
+      "channel": 7,
+      "code": 14,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 6,
+        "clear": true
+      },
+      "verified": false
+    },
+    "pad_B_7_cue": {
+      "type": "note",
+      "channel": 7,
+      "code": 7,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 7,
+        "clear": false
+      },
+      "verified": true
+    },
+    "pad_B_7_clear": {
+      "type": "note",
+      "channel": 7,
+      "code": 15,
+      "deck": "B",
+      "action": "hotcue",
+      "edges": "both",
+      "args": {
+        "slot": 7,
+        "clear": true
+      },
+      "verified": false
+    },
+    "fx_0": {
+      "type": "note",
+      "channel": 0,
+      "code": 20,
+      "action": "fx_button",
+      "edges": "both",
+      "args": {
+        "slot": 0
+      },
+      "verified": true
+    },
+    "fx_1": {
+      "type": "note",
+      "channel": 0,
+      "code": 21,
+      "action": "fx_button",
+      "edges": "both",
+      "args": {
+        "slot": 1
+      },
+      "verified": true
+    },
+    "fx_2": {
+      "type": "note",
+      "channel": 0,
+      "code": 22,
+      "action": "fx_button",
+      "edges": "both",
+      "args": {
+        "slot": 2
+      },
+      "verified": true
+    },
+    "fx_3": {
+      "type": "note",
+      "channel": 0,
+      "code": 23,
+      "action": "fx_button",
+      "edges": "both",
+      "args": {
+        "slot": 3
+      },
+      "verified": true
+    },
+    "vinyl_A": {
+      "type": "note",
+      "channel": 1,
+      "code": 3,
+      "deck": "A",
+      "action": "vinyl",
+      "verified": false
+    },
+    "slip_A": {
+      "type": "note",
+      "channel": 1,
+      "code": 1,
+      "deck": "A",
+      "action": "slip",
+      "verified": true
+    },
+    "jog_touch_A": {
+      "type": "note",
+      "channel": 1,
+      "code": 8,
+      "deck": "A",
+      "action": "jog_touch",
+      "edges": "both",
+      "verified": true
+    },
+    "vinyl_B": {
+      "type": "note",
+      "channel": 2,
+      "code": 3,
+      "deck": "B",
+      "action": "vinyl",
+      "verified": true
+    },
+    "slip_B": {
+      "type": "note",
+      "channel": 2,
+      "code": 1,
+      "deck": "B",
+      "action": "slip",
+      "verified": true
+    },
+    "jog_touch_B": {
+      "type": "note",
+      "channel": 2,
+      "code": 8,
+      "deck": "B",
+      "action": "jog_touch",
+      "edges": "both",
+      "verified": true
+    },
+    "autoloop_push_A": {
+      "type": "note",
+      "channel": 1,
+      "code": 44,
+      "deck": "A",
+      "action": "autoloop_toggle",
+      "edges": "both",
+      "verified": false
+    },
+    "autoloop_push_B": {
+      "type": "note",
+      "channel": 2,
+      "code": 44,
+      "deck": "B",
+      "action": "autoloop_toggle",
+      "edges": "both",
+      "verified": false
+    }
+  },
+  "faders": {
+    "volume_A": {
+      "type": "cc14",
+      "channel": 1,
+      "code": 0,
+      "lsb": 32,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "A",
+      "action": "volume",
+      "verified": true,
+      "args": {
+        "volume_max": 1.0
+      }
+    },
+    "filter_A": {
+      "type": "cc14",
+      "channel": 1,
+      "code": 1,
+      "lsb": 33,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "A",
+      "action": "filter_fx",
+      "verified": true,
+      "center": 8192,
+      "center_deadband": 64
+    },
+    "low_A": {
+      "type": "cc14",
+      "channel": 1,
+      "code": 2,
+      "lsb": 34,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "A",
+      "action": "eq_low",
+      "verified": true,
+      "center": 8192,
+      "center_deadband": 64
+    },
+    "mid_A": {
+      "type": "cc14",
+      "channel": 1,
+      "code": 3,
+      "lsb": 35,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "A",
+      "action": "eq_mid",
+      "verified": true,
+      "center": 8192,
+      "center_deadband": 64
+    },
+    "high_A": {
+      "type": "cc14",
+      "channel": 1,
+      "code": 4,
+      "lsb": 36,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "A",
+      "action": "eq_high",
+      "verified": false,
+      "center": 8192,
+      "center_deadband": 64
+    },
+    "gain_A": {
+      "type": "cc14",
+      "channel": 1,
+      "code": 5,
+      "lsb": 37,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "A",
+      "action": "gain",
+      "verified": true,
+      "center": 8192,
+      "center_deadband": 64
+    },
+    "pitch_A": {
+      "type": "cc14",
+      "channel": 1,
+      "code": 8,
+      "lsb": 40,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "A",
+      "action": "pitch",
+      "verified": true,
+      "center": 8192,
+      "center_deadband": 64
+    },
+    "volume_B": {
+      "type": "cc14",
+      "channel": 2,
+      "code": 0,
+      "lsb": 32,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "B",
+      "action": "volume",
+      "verified": true,
+      "args": {
+        "volume_max": 1.0
+      }
+    },
+    "filter_B": {
+      "type": "cc14",
+      "channel": 2,
+      "code": 1,
+      "lsb": 33,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "B",
+      "action": "filter_fx",
+      "verified": true,
+      "center": 8192,
+      "center_deadband": 64
+    },
+    "low_B": {
+      "type": "cc14",
+      "channel": 2,
+      "code": 2,
+      "lsb": 34,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "B",
+      "action": "eq_low",
+      "verified": true,
+      "center": 8192,
+      "center_deadband": 64
+    },
+    "mid_B": {
+      "type": "cc14",
+      "channel": 2,
+      "code": 3,
+      "lsb": 35,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "B",
+      "action": "eq_mid",
+      "verified": true,
+      "center": 8192,
+      "center_deadband": 64
+    },
+    "high_B": {
+      "type": "cc14",
+      "channel": 2,
+      "code": 4,
+      "lsb": 36,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "B",
+      "action": "eq_high",
+      "verified": false,
+      "center": 8192,
+      "center_deadband": 64
+    },
+    "gain_B": {
+      "type": "cc14",
+      "channel": 2,
+      "code": 5,
+      "lsb": 37,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "B",
+      "action": "gain",
+      "verified": true,
+      "center": 8192,
+      "center_deadband": 64
+    },
+    "pitch_B": {
+      "type": "cc14",
+      "channel": 2,
+      "code": 8,
+      "lsb": 40,
+      "range": [
+        0,
+        16383
+      ],
+      "deck": "B",
+      "action": "pitch",
+      "verified": true,
+      "center": 8192,
+      "center_deadband": 64
+    },
+    "crossfade": {
+      "type": "cc14",
+      "channel": 0,
+      "code": 0,
+      "lsb": 32,
+      "range": [
+        0,
+        16383
+      ],
+      "action": "crossfade",
+      "verified": true
+    }
+  },
+  "encoders": {
+    "browse": {
+      "type": "cc",
+      "channel": 0,
+      "code": 1,
+      "encoding": "twos_complement_7bit",
+      "action": "browse",
+      "verified": false
+    },
+    "jog_move_A_9": {
+      "type": "cc",
+      "channel": 1,
+      "code": 9,
+      "encoding": "twos_complement_7bit",
+      "action": "jog_move",
+      "deck": "A",
+      "args": {
+        "ticks_per_turn": 720
+      },
+      "verified": true
+    },
+    "jog_move_A_10": {
+      "type": "cc",
+      "channel": 1,
+      "code": 10,
+      "encoding": "twos_complement_7bit",
+      "action": "jog_move",
+      "deck": "A",
+      "args": {
+        "ticks_per_turn": 720
+      },
+      "verified": true
+    },
+    "jog_move_B_9": {
+      "type": "cc",
+      "channel": 2,
+      "code": 9,
+      "encoding": "twos_complement_7bit",
+      "action": "jog_move",
+      "deck": "B",
+      "args": {
+        "ticks_per_turn": 720
+      },
+      "verified": true
+    },
+    "jog_move_B_10": {
+      "type": "cc",
+      "channel": 2,
+      "code": 10,
+      "encoding": "twos_complement_7bit",
+      "action": "jog_move",
+      "deck": "B",
+      "args": {
+        "ticks_per_turn": 720
+      },
+      "verified": true,
+      "validation_note": "Physical CC10 address and negative rotation observed; complete signed encoding validated against documented protocol and shared decoder regression. Positive direction on this exact CC remains a physical coverage limit."
+    },
+    "autoloop_turn_A": {
+      "type": "cc",
+      "channel": 1,
+      "code": 14,
+      "encoding": "twos_complement_7bit",
+      "action": "autoloop_step",
+      "deck": "A",
+      "verified": true
+    },
+    "autoloop_turn_B": {
+      "type": "cc",
+      "channel": 2,
+      "code": 14,
+      "encoding": "twos_complement_7bit",
+      "action": "autoloop_step",
+      "deck": "B",
+      "verified": true
+    }
+  },
+  "output_port_prefix": "DJControl Inpulse 500",
+  "feedback": {
+    "fx_0": {
+      "type": "note",
+      "channel": 0,
+      "code": 20,
+      "on": 127,
+      "off": 0,
+      "verified": true
+    },
+    "fx_1": {
+      "type": "note",
+      "channel": 0,
+      "code": 21,
+      "on": 127,
+      "off": 0,
+      "verified": true
+    },
+    "fx_2": {
+      "type": "note",
+      "channel": 0,
+      "code": 22,
+      "on": 127,
+      "off": 0,
+      "verified": true
+    },
+    "fx_3": {
+      "type": "note",
+      "channel": 0,
+      "code": 23,
+      "on": 127,
+      "off": 0,
+      "verified": true
+    }
+  }
+}

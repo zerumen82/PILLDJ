@@ -1,0 +1,14 @@
+{
+  "started": true,
+  "error": "",
+  "callbacks": 346,
+  "diagnostics": {
+    "block_ms": 5.804988662131519,
+    "requested_latency": "low",
+    "reported_output_ms": 23.49206349206349,
+    "cpu_load": 0.43070279468890244,
+    "callback_p95_ms": 2.7474000089569017,
+    "callback_max_ms": 3.3543999888934195,
+    "underflows": 0
+  }
+}

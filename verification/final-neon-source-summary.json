@@ -1,0 +1,85 @@
+{
+  "recorded_at": "2026-12-20T17:47:23.335498+01:00",
+  "status": "SOURCE_VISUALLY_VERIFIED",
+  "build": "SUSPENDED_BY_USER",
+  "independent_review": "PENDING_APPROVE",
+  "physical_rgb_leds": "NOT_NEWLY_VERIFIED",
+  "tests": {
+    "full_suite_before_final_cache_fixes": 157,
+    "full_suite_seconds": 76.591,
+    "full_suite_log": "verification/neon-full-tests.log",
+    "final_targeted_after_cache_fixes": 19,
+    "targeted_seconds": 13.528,
+    "targeted_log": "verification/neon-final-targeted-tests.log"
+  },
+  "lint": {
+    "passed": true,
+    "format_passed": true,
+    "files": 75,
+    "log": "verification/neon-final-lint.log"
+  },
+  "native_report": "verification/neon-native.json",
+  "audio": {
+    "audio_device": "Altavoces (Realtek(R) Audio)",
+    "physical_channels": 2,
+    "sample_rate": 44100,
+    "playback_callbacks": 197,
+    "underflows": 0,
+    "snapshot_seconds": 1.7182766439909296,
+    "snapshot_peak": 0.023050065785232367
+  },
+  "window": {
+    "size": [
+      1920,
+      1009
+    ],
+    "maximized": true,
+    "live": {
+      "checked_at": "2026-12-20T17:46:29.543963+01:00",
+      "windows": [
+        {
+          "title": "PILLDJ · Neon Console",
+          "pid": 37192,
+          "visible": true,
+          "maximized": true,
+          "has_native_icon": true
+        }
+      ]
+    }
+  },
+  "lighting_capture_stream_running": false,
+  "source_older_than_native_report": true,
+  "sha256": {
+    "main.py": "172f9ec5340e7e79f463541476d5c04894e9ea375fcf7c678fdd1d8cbf26549c",
+    "config.json": "4724f79e6822af2d41da8f4a018506d4565f1e10fc0d68e9253c6aa5f4d76d06",
+    "branding.json": "6dddb74486b95229a2ce0560349d4afb3f675e351c2e138770a216860f161501",
+    "ui/hardware.py": "5e4e492cc007e5d95662ba54ef9a10e9f7e27d6ab28010d03c69f50921c0967a",
+    "ui/performance_pads.py": "dddfcbc8da932c27f95387948082585832ddcb24a815932b6f3d990ea3db5268",
+    "ui/mixer_widget.py": "108895d12b9862ad8d60aa31f304668bdfad8605f62fb554e10b79c648493254",
+    "ui/theme.py": "aafe0e43dcfa9923d57adfe2f0a3e95aa4c91e0e5aecbf471f747f68da951a45",
+    "utils/config.py": "31e48820bf75528d1f5d0e4b9dc664bd7d7ed684e108d1fe8d1dc59ae86ae0d1",
+    "utils/verification_banks.py": "923d3e0a20075ec69778444a631825f2847671a27aee9bb73793f6252cfd5493",
+    "tests/test_console.py": "6b7bffa7506229bfd14b57496fa843e7d03e63f5db9e200d616227579b316579",
+    "tests/test_performance_banks_ui.py": "929d38ef49266ceecff411e744e86ef72927bbcff9c7b3e4a01ba265c6d77a31",
+    "tests/test_config.py": "01fbbe7cb290b94b1480ccf5944e5bcac1adf64e43d4ecfcfac179dd183c0d1b",
+    "themes/default.qss": "13ddd3de0d75f7760daaa6047b2b8beb17bedc3fdddbf9f839ba81affd1411b6",
+    "themes/assets/pilldj-neon.svg": "543189d8a965dbc71e73fe6c1bb81e012175221717b5ea3abaf645c46be7fb8e",
+    "themes/assets/pilldj-neon.png": "9ee636c7db6a2c50b20f9b069a4460f8d02cd0026a6bfcaa03061def1860e018",
+    "themes/assets/pilldj-neon.ico": "304568d053e81f772d7c79433c39458190d515b6c91abe8d7e95f31ee959cf5f"
+  },
+  "evidence_sha256": {
+    "verification/neon-native-archivo.png": "247a3f1eb913ae851853098534891a7061a78f802aaf9de988a7adda59a5aa4a",
+    "verification/neon-native-config.json": "e3a69e93f442d94007f60ba75df32b95bb9fd49f6a5c00a9cf5fd161fd8c98c7",
+    "verification/neon-native-fx-menu.png": "3fc95150385348238204cbbe1514950ec27dcaf879de84cca859500b9c8292a0",
+    "verification/neon-native-fx-rack.png": "a9e90ef15cfb31396c4db923a458603e166e29822b75a8e83bd96e45336fecd9",
+    "verification/neon-native-hotcues.png": "85c10a73511f83af4188d4c9e4043607018113726082f8a4053b5a919758a034",
+    "verification/neon-native-loop-slicer.png": "c8ea3857f6b3933097a9b7a27c83f1392f2b4c3b4607e9735bc9f2b35d1c9f72",
+    "verification/neon-native-sampler-active.png": "5bdf8b9434f63da985cd9969e7f6dc47b74479d7bc5aecb51ea7b0a3c6ec6ff1",
+    "verification/neon-native-slicer-paused.png": "bbabd3eae1d64175457c667326d3881893554aea5422925a808247d47983c778",
+    "verification/neon-native-slicer-ready.png": "79532f6a84ff1f391b7fd3766c49db101ca422998c6a69d5d37802dc6d58e8a0",
+    "verification/neon-native.json": "448fa59580e826b16631db193ba9921fb5a4a1f4621d150e12f9096c91351bb7",
+    "verification/neon-native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification/neon-native.png": "d656e85f3c67b2972726bb4f26f8a32dbc53539609c1f787dfca3741488ff2c6",
+    "verification/neon-native.wav": "d963ef8f9b6315550a42b0f3c310bd40e4a8a2f8f42909712a1ccfd3ad4abd61"
+  }
+}

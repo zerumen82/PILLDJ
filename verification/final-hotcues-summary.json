@@ -1,0 +1,63 @@
+{
+  "project": "PILLDJ",
+  "stage": "Hot Cues persistentes",
+  "canonical_root": "D:\\PROJECTS\\PILLDJ",
+  "exe": "D:\\PROJECTS\\PILLDJ\\dist\\PILLDJ.exe",
+  "exe_bytes": 142165570,
+  "exe_sha256": "e3a36abfa113f344f14ac8c08f1f5d12488208ea8e20adca8f405601d4c487b0",
+  "windows_identity": {
+    "ProductName": "PILLDJ",
+    "FileDescription": "PILLDJ",
+    "OriginalFilename": "PILLDJ.exe",
+    "FileVersion": "0.0.0.0"
+  },
+  "tests_passed": 95,
+  "test_log": "tests-hotcues-release.log",
+  "lint_log": "lint-hotcues.log",
+  "build_log": "build-hotcues-release.log",
+  "cross_process_comparisons": [
+    {
+      "before": "D:\\PROJECTS\\PILLDJ\\verification\\cues-python.png",
+      "after": "D:\\PROJECTS\\PILLDJ\\verification\\cues-exe-first.png",
+      "all_16_frames_equal": true
+    },
+    {
+      "before": "D:\\PROJECTS\\PILLDJ\\verification\\cues-exe-first.png",
+      "after": "D:\\PROJECTS\\PILLDJ\\verification\\cues-exe-restart.png",
+      "all_16_frames_equal": true
+    }
+  ],
+  "native_reports": [
+    {
+      "file": "cues-exe-first.json",
+      "passed": true,
+      "callbacks": 106,
+      "underflows": 0,
+      "window": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "cues-exe-restart.json",
+      "passed": true,
+      "callbacks": 108,
+      "underflows": 0,
+      "window": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "stems_report": "cues-stems.json",
+  "stems_passed": true,
+  "review_independent": "PENDING - no APPROVE",
+  "human_musical_listening": "PENDING",
+  "limits": [
+    "Sin sincronización visual de pads ya cargados",
+    "Edición en una sola instancia",
+    "Cambiar bytes/etiquetas crea otra identidad",
+    "Cierre forzado puede perder cambios pendientes",
+    "Metadatos corruptos protegidos contra sobrescritura; aviso en UI/log"
+  ]
+}

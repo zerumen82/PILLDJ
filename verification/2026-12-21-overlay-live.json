@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "source": "Win32 visible/maximized source application window",
+  "windows": [
+    {
+      "title": "PILLDJ · Neon Console",
+      "pid": 34648,
+      "visible": true,
+      "maximized": true,
+      "bounds": [
+        -8,
+        -8,
+        1928,
+        1040
+      ]
+    }
+  ]
+}

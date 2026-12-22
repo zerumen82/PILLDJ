@@ -1,0 +1,57 @@
+{
+  "HardwarePanel.paintEvent": {
+    "count": 1220,
+    "total_ms": 547.7338003693148,
+    "max_ms": 120.97529997117817
+  },
+  "HardwareButton.paintEvent": {
+    "count": 132,
+    "total_ms": 981.6602998762392,
+    "max_ms": 908.4041000460275
+  },
+  "JogWheel.paintEvent": {
+    "count": 418,
+    "total_ms": 240.68539956351742,
+    "max_ms": 12.099500047042966
+  },
+  "HardwareSlider.paintEvent": {
+    "count": 10,
+    "total_ms": 4.963099956512451,
+    "max_ms": 1.6214000061154366
+  },
+  "PowerMeterWidget.paintEvent": {
+    "count": 627,
+    "total_ms": 215.50739998929203,
+    "max_ms": 3.027700004167855
+  },
+  "DeckWidget._poll": {
+    "count": 417,
+    "total_ms": 152.77769922977313,
+    "max_ms": 11.334999988321215
+  },
+  "MainWindow._update_audio_status": {
+    "count": 206,
+    "total_ms": 62.573399976827204,
+    "max_ms": 3.420499968342483
+  },
+  "underflow_observations": [
+    {
+      "underflows": 0,
+      "callbacks": 5,
+      "playing": false,
+      "bpm": false
+    },
+    {
+      "underflows": 1,
+      "callbacks": 418,
+      "playing": true,
+      "bpm": true
+    },
+    {
+      "underflows": 2,
+      "callbacks": 420,
+      "playing": true,
+      "bpm": true
+    }
+  ]
+}

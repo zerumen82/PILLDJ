@@ -1,0 +1,72 @@
+{
+  "decision": "APPROVE",
+  "scope": "Supplement: Qt Quick development prototype sources and recorded runtime validation, not full UI parity or distribution",
+  "changes_reviewed": [
+    "Overlay below persistent overview waves with real per-deck transport controls",
+    "Overlay click/wheel shield and CtrlL/Escape shortcuts",
+    "Three-row compact library requirement and jog height bounds",
+    "Recursive nonfinite outgoing JSON rejection before QJson serializes to null",
+    "Launcher stderr captured into configured rotating UTF8 log; no logging in audio callback",
+    "Settings/branding/state QVariantMap cache and measurement callback lifetime"
+  ],
+  "independent_checks": {
+    "ctest": "2/2 passed; 0.20 seconds",
+    "python_ruff_check_format": "2 files green",
+    "qml_lint_and_quick_dependency_build": "exit0, no warnings; qt-reviewer-qmllint-supplement.log"
+  },
+  "runtime_evidence": {
+    "file": "verification/2026-12-21-qt-native-check.json",
+    "isolation": "D:\\PROJECTS\\PILLDJ\\verification\\qt-native-f6rfr9hw",
+    "callbacks": 3230,
+    "underflows": 0,
+    "ui_pause_ms": 351.1226,
+    "callbacks_observed_during_ui_pause": 52,
+    "geometry_preserved_with_overlay": true,
+    "overview_and_overlay_transport_visible": true,
+    "capture1280x720": true,
+    "same_host_reconnection": true,
+    "stderr_empty": true,
+    "audio_stopped_after_cleanup": true
+  },
+  "visual_observation": {
+    "severity": "P2 - explicitly deferred prototype usability limitation",
+    "capture": "verification/2026-12-21-qt-quick-narrow.png",
+    "finding": "At 1280x720, EQ dials shrink to tiny click targets and FX selector labels truncate heavily. Three library rows are visible, but compact screenshot must not be claimed as usability/parity validation.",
+    "action": "Record in log/README and fix sizing before accepting compact design as final."
+  },
+  "limitations": [
+    "Review is for a development prototype with documented missing features; original functional-scope limits still apply.",
+    "No relative performance/RAM superiority claim; no full process-group comparative benchmark.",
+    "No new physical MIDI/ASIO, long-session, Rust or distribution certification.",
+    "Reviewer inspected parent-run physical-audio evidence and images but did not independently open audio/MIDI."
+  ],
+  "source_hashes": {
+    "frontend-qt/.clang-format": "985b3098d31177e268172cdbc1fa18112ebb1a3ef511e5e0b8c8d3c2ffa202b7",
+    "frontend-qt/CMakeLists.txt": "2719a69131582507005c109d2b7db89b5d6c6280a852fc5513ccbacefaad2447",
+    "frontend-qt/launch.py": "e894e1be8ee265946b2dab414a51e727280f3ec2318a1aa3d7fd07a8dd2d8ede",
+    "frontend-qt/README.md": "3a7cba0e2d702ac0bdfb06c64ba796ae2e55eef83b9021f3917ca3a314e0e663",
+    "frontend-qt/settings.json": "8cc5768a3801aecb6787e57d0ce1642be77a0852d1232349201e502c3d5129ca",
+    "frontend-qt/qml/DeckPanel.qml": "c95302ea6968dd0f033824cb0cfcd66f8be6004077d99a749c789b11ddd698b5",
+    "frontend-qt/qml/HardwareDial.qml": "a22d9c2c9370cd349d98cf930473a94bcded169626bb84957b540ea641933d20",
+    "frontend-qt/qml/HardwarePanel.qml": "fcda11c18d8195c46e73145ab2a7ada2262e7c6dbdd1d1861dc2c874a33fffd4",
+    "frontend-qt/qml/Jog.qml": "8c0bbc36c7e13a8650dd45b060644bc1f9801895332947945bec74240213c9e6",
+    "frontend-qt/qml/LibraryPanel.qml": "46187f81dfe0ec241ab6e0875a93fc6493ac7f2c6761c32e2b91981cad2d1c76",
+    "frontend-qt/qml/Main.qml": "2a1849c7825ea65336cb9b285647148032f4c4acbfc0c750178d3ae87a5f3729",
+    "frontend-qt/qml/MixerPanel.qml": "c48c3f461a53d1bdf598eb22b7162c5575fd691eaf28b71467461986e6428054",
+    "frontend-qt/qml/NeonButton.qml": "1c7497c2116562050dc97adb5c41c8b9ff5297f1d4510394f58755fed676ea48",
+    "frontend-qt/qml/WaveView.qml": "3eb3ba825468fcfdb3a9fb2fb7881cbd76efa57f560e3b3ae778daf86ae2c909",
+    "frontend-qt/src/console_controller.cpp": "9335545665f97467f63ee6014c3f755b32230226f7b733910c1dea1837dc6375",
+    "frontend-qt/src/console_controller.h": "6575fd11daa190f9ef6e140349ba9354651603d35d433fc95e2689501f0edd40",
+    "frontend-qt/src/frame_codec.cpp": "373013c15608f09fb41bb1d25a1c3867763d8fae79aa22c4cdbb93f621c3add2",
+    "frontend-qt/src/frame_codec.h": "5ecca50810bdf01da411868af8b2dbd53ce003490b75f11dda4cb7f8fa31e1b8",
+    "frontend-qt/src/main.cpp": "3df913c228e276382576a30e97e27cc2413a73bcd94340f6e3bf3fb9b44f83c9",
+    "frontend-qt/src/pipe_client.cpp": "5c788f78ee55dec200c6ef2931b250bdb255044e8262408bb62d72676c4f4ed2",
+    "frontend-qt/src/pipe_client.h": "1d07c478d6ff128738d3a79d9fc8c14f0f2e66e61b2462fe05e8897fd2df0dab",
+    "frontend-qt/src/wave_item.cpp": "accee8cc3a059097c1ae2949720db30f0ddcb03d97e57d84ba44dc86d283699f",
+    "frontend-qt/src/wave_item.h": "df24557d775be37b7ddc7657c8c1eb1d7a015787071cd6cbe40e629111701c90",
+    "frontend-qt/tests/codec_tests.cpp": "07afcab319273700175e116874a338d2676bd8ccadf44373b1579a1a79ba6d60",
+    "frontend-qt/tests/controller_tests.cpp": "98e56a328eada3e70267f6548dbbb6e14cc85bb89019071bf5b1ca350db3fdf2",
+    "frontend-qt/tests/native_check.py": "54497226476252009a68afe9a7409af60ae5bc397e45fd6d912df7a92a9a7d70",
+    "frontend-qt/tests/pipe_probe.cpp": "138ae95f5c34d64d6e2afb31bf55c4818e2ca542163c0a12f7988540203cdda7"
+  }
+}

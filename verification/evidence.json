@@ -1,0 +1,50 @@
+{
+  "recorded_at": "2026-12-19T14:35:00.791043+01:00",
+  "audio_artifacts": {
+    "python-runtime_snapshots.wav": {
+      "bytes": 262232,
+      "frames": 32768,
+      "sample_rate": 44100,
+      "channels": 2,
+      "seconds": 0.7430385487528345,
+      "peak": 0.009591767564415932
+    },
+    "native-runtime_snapshots.wav": {
+      "bytes": 262232,
+      "frames": 32768,
+      "sample_rate": 44100,
+      "channels": 2,
+      "seconds": 0.7430385487528345,
+      "peak": 0.00958959013223648
+    },
+    "exe-runtime_snapshots.wav": {
+      "bytes": 262232,
+      "frames": 32768,
+      "sample_rate": 44100,
+      "channels": 2,
+      "seconds": 0.7430385487528345,
+      "peak": 0.013510894030332565
+    }
+  },
+  "runtime_reports": {
+    "python-runtime.json": {
+      "passed": true,
+      "underflows_during_analysis": 0,
+      "underflows_during_playback": 0,
+      "callbacks_during_playback": 86
+    },
+    "native-runtime.json": {
+      "passed": true,
+      "underflows_during_analysis": 0,
+      "underflows_during_playback": 0,
+      "callbacks_during_playback": 87
+    },
+    "exe-runtime.json": {
+      "passed": true,
+      "underflows_during_analysis": 0,
+      "underflows_during_playback": 0,
+      "callbacks_during_playback": 87
+    }
+  },
+  "exe_sha256": "5211fe930e0cdd7918006d26f02a1d7225139c615de73d0b334de2375abfc01b"
+}

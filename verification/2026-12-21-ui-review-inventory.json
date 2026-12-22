@@ -1,0 +1,138 @@
+{
+  "reviewed_at": "2026-12-21T00:25:16.114117+01:00",
+  "root": "D:\\PROJECTS\\PILLDJ",
+  "scope": "Read-only architecture and UI planning; no playback, performance rerun, build, install or production-code change",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "pyqt": "6.11.0",
+  "screens": [
+    {
+      "name": "2470W",
+      "width": 1920,
+      "height": 1080,
+      "available_width": 1920,
+      "available_height": 1032,
+      "scale": 1.0,
+      "refresh_hz_reported": 60.0
+    },
+    {
+      "name": "22W_LCD_TV",
+      "width": 1920,
+      "height": 1200,
+      "available_width": 1920,
+      "available_height": 1152,
+      "scale": 1.0,
+      "refresh_hz_reported": 59.885
+    }
+  ],
+  "toolchains": {
+    "rustc": "C:\\Users\\INdaHouse\\.cargo\\bin\\rustc.EXE",
+    "cargo": "C:\\Users\\INdaHouse\\.cargo\\bin\\cargo.EXE",
+    "rustup": "C:\\Users\\INdaHouse\\.cargo\\bin\\rustup.EXE",
+    "cmake": "C:\\Program Files\\CMake\\bin\\cmake.EXE",
+    "cl": null,
+    "ninja": null,
+    "qmake": null,
+    "qml": null,
+    "dotnet": "C:\\Program Files\\dotnet\\dotnet.EXE",
+    "rust_toolchains": {
+      "exitcode": 0,
+      "stdout": "stable-x86_64-pc-windows-msvc (active, default)",
+      "stderr": ""
+    },
+    "dotnet_sdks": {
+      "exitcode": 0,
+      "stdout": "9.0.302 [C:\\Program Files\\dotnet\\sdk]",
+      "stderr": ""
+    },
+    "msvc_installations": {
+      "exitcode": 0,
+      "stdout": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\nC:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools",
+      "stderr": ""
+    }
+  },
+  "sources": {
+    "AGENTS.md": {
+      "sha256": "1e6029a028ffc5ca1bfb1f7a515c131ca84c88bfa66e779137e71ed86e8e0fa8",
+      "bytes": 12080
+    },
+    "ui/main_window.py": {
+      "sha256": "e53561c2c26ab8ef08b28192a960b35825f03b9e25ad9758048486550a3831bd",
+      "bytes": 46469,
+      "lines": 1099
+    },
+    "ui/library.py": {
+      "sha256": "9084c50869a164040ced190820c0824299855816fd1da2497201c50e00efa447",
+      "bytes": 15182,
+      "lines": 390
+    },
+    "ui/file_workspace.py": {
+      "sha256": "a2fef7ef4937b2250955e2aafab79b8d99866554d109ca53f97a84076d6be222",
+      "bytes": 24296,
+      "lines": 605
+    },
+    "ui/fx_launcher.py": {
+      "sha256": "b70589683dc0b36ae0eb9dbb8b8717aa80409b05053a0f7b567da8b9b41ee1d4",
+      "bytes": 11580,
+      "lines": 282
+    },
+    "audio/remote_engine.py": {
+      "sha256": "d5271ef8a74d0083578dbc5b6bed1ca67d2e8d59307837cd9304c63fe9f5b5dc",
+      "bytes": 15669,
+      "lines": 407
+    },
+    "audio/remote_protocol.py": {
+      "sha256": "8b93caaad9dcf28539d03d4a7c53fa12a2385502cf0620c7d428c6f12d7b40fa",
+      "bytes": 4930,
+      "lines": 134
+    },
+    "audio/remote_state.py": {
+      "sha256": "7604d5c1e2fc1980f2346fa7a8f87c060f5328e445dc56a64b49fd5dda2eb6b4",
+      "bytes": 6812,
+      "lines": 181
+    },
+    "main.py": {
+      "sha256": "13dcc7169c48c9f5750dc4d189cbda3ea2abcf90281358acb2382f1be2ece7d5",
+      "bytes": 4791,
+      "lines": 134
+    },
+    "ui/layout.py": {
+      "sha256": "dd340ad57696a0a5b5075ce67e9b967b57f5f8ac7ed6dd5c5577fcf2a6a5687a",
+      "bytes": 3684,
+      "lines": 88
+    },
+    "verification/pilldj-source-final.json": {
+      "sha256": "1b076643cd9a8eec510dfe689a7b0655ec7f9a34e20cd04c29820782e9b10f01",
+      "bytes": 3129
+    },
+    "verification/pilldj-source-final.png": {
+      "sha256": "5deab8eb129719da5bf4cfca6c6870fc4768f4780a991526e924ceca34ddf2ea",
+      "bytes": 666616
+    }
+  },
+  "historical_evidence": {
+    "source": "verification/pilldj-source-final.json",
+    "date": "2026-12-20",
+    "rerun_this_review": false,
+    "audio": {
+      "block_ms": 5.804988662131519,
+      "requested_latency": "low",
+      "timer_resolution_request_ms": 1,
+      "reported_output_ms": 23.49206349206349,
+      "cpu_load": 0.4552057506485161,
+      "callback_p95_ms": 3.8312750111799687,
+      "callback_max_ms": 5.485900037456304,
+      "control_to_callback_p95_ms": 15.085299964994192,
+      "ipc_to_callback_p95_ms": 11.053800000809133,
+      "underflows": 0,
+      "execution_mode": "process",
+      "worker_pid": 33548,
+      "bridge_cycle_p95_ms": 15.61614997626748
+    },
+    "ui_timer_p95_ms": 76.60473002470096,
+    "callbacks": 2277,
+    "underflows": 0,
+    "analysis_background_priority": false
+  },
+  "qt_build_version": "6.11.0",
+  "qt_runtime_version": "6.11.2"
+}

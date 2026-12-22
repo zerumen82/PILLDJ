@@ -1,0 +1,4325 @@
+{
+  "port": "DJControl Inpulse 500 0",
+  "events": [
+    {
+      "t": 1797935088.5397,
+      "type": "control_change",
+      "bytes": [
+        177,
+        2,
+        56
+      ],
+      "channel": 1,
+      "control": 2,
+      "value": 56
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        177,
+        34,
+        48
+      ],
+      "channel": 1,
+      "control": 34,
+      "value": 48
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        86
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 86
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        178,
+        1,
+        56
+      ],
+      "channel": 2,
+      "control": 1,
+      "value": 56
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        178,
+        33,
+        52
+      ],
+      "channel": 2,
+      "control": 33,
+      "value": 52
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        176,
+        9,
+        41
+      ],
+      "channel": 0,
+      "control": 9,
+      "value": 41
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        176,
+        41,
+        66
+      ],
+      "channel": 0,
+      "control": 41,
+      "value": 66
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        176,
+        4,
+        57
+      ],
+      "channel": 0,
+      "control": 4,
+      "value": 57
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        176,
+        36,
+        67
+      ],
+      "channel": 0,
+      "control": 36,
+      "value": 67
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        177,
+        2,
+        56
+      ],
+      "channel": 1,
+      "control": 2,
+      "value": 56
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        177,
+        34,
+        101
+      ],
+      "channel": 1,
+      "control": 34,
+      "value": 101
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        88
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 88
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        113
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 113
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        68
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 68
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        52
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 52
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        113
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 113
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        176,
+        5,
+        56
+      ],
+      "channel": 0,
+      "control": 5,
+      "value": 56
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        176,
+        37,
+        74
+      ],
+      "channel": 0,
+      "control": 37,
+      "value": 74
+    },
+    {
+      "t": 1797935088.5509,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        88
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 88
+    },
+    {
+      "t": 1797935088.5514,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        83
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 83
+    },
+    {
+      "t": 1797935088.5514,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935088.5514,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        77
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 77
+    },
+    {
+      "t": 1797935088.5514,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935088.5514,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        24
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 24
+    },
+    {
+      "t": 1797935088.5514,
+      "type": "control_change",
+      "bytes": [
+        176,
+        5,
+        56
+      ],
+      "channel": 0,
+      "control": 5,
+      "value": 56
+    },
+    {
+      "t": 1797935088.5514,
+      "type": "control_change",
+      "bytes": [
+        176,
+        37,
+        30
+      ],
+      "channel": 0,
+      "control": 37,
+      "value": 30
+    },
+    {
+      "t": 1797935088.5514,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        88
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 88
+    },
+    {
+      "t": 1797935088.5514,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        118
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 118
+    },
+    {
+      "t": 1797935088.6342,
+      "type": "control_change",
+      "bytes": [
+        178,
+        1,
+        56
+      ],
+      "channel": 2,
+      "control": 1,
+      "value": 56
+    },
+    {
+      "t": 1797935088.6342,
+      "type": "control_change",
+      "bytes": [
+        178,
+        33,
+        71
+      ],
+      "channel": 2,
+      "control": 33,
+      "value": 71
+    },
+    {
+      "t": 1797935088.6447,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935088.6447,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        3
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 3
+    },
+    {
+      "t": 1797935088.6447,
+      "type": "control_change",
+      "bytes": [
+        176,
+        9,
+        41
+      ],
+      "channel": 0,
+      "control": 9,
+      "value": 41
+    },
+    {
+      "t": 1797935088.6447,
+      "type": "control_change",
+      "bytes": [
+        176,
+        41,
+        88
+      ],
+      "channel": 0,
+      "control": 41,
+      "value": 88
+    },
+    {
+      "t": 1797935088.6758,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935088.6758,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        29
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 29
+    },
+    {
+      "t": 1797935088.6758,
+      "type": "control_change",
+      "bytes": [
+        178,
+        1,
+        56
+      ],
+      "channel": 2,
+      "control": 1,
+      "value": 56
+    },
+    {
+      "t": 1797935088.6758,
+      "type": "control_change",
+      "bytes": [
+        178,
+        33,
+        94
+      ],
+      "channel": 2,
+      "control": 33,
+      "value": 94
+    },
+    {
+      "t": 1797935088.6862,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935088.6862,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        105
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 105
+    },
+    {
+      "t": 1797935088.6862,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935088.6862,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        113
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 113
+    },
+    {
+      "t": 1797935088.6862,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935088.6862,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        26
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 26
+    },
+    {
+      "t": 1797935088.6862,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935088.6862,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        7
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 7
+    },
+    {
+      "t": 1797935088.7271,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935088.7271,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        42
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 42
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        177,
+        2,
+        57
+      ],
+      "channel": 1,
+      "control": 2,
+      "value": 57
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        177,
+        34,
+        25
+      ],
+      "channel": 1,
+      "control": 34,
+      "value": 25
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        96
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 96
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        178,
+        1,
+        57
+      ],
+      "channel": 2,
+      "control": 1,
+      "value": 57
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        178,
+        33,
+        17
+      ],
+      "channel": 2,
+      "control": 33,
+      "value": 17
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        59
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 59
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        176,
+        9,
+        42
+      ],
+      "channel": 0,
+      "control": 9,
+      "value": 42
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        176,
+        41,
+        6
+      ],
+      "channel": 0,
+      "control": 41,
+      "value": 6
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        176,
+        10,
+        8
+      ],
+      "channel": 0,
+      "control": 10,
+      "value": 8
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        176,
+        42,
+        87
+      ],
+      "channel": 0,
+      "control": 42,
+      "value": 87
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        88
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 88
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        87
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 87
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935088.7373,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        65
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 65
+    },
+    {
+      "t": 1797935088.7792,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935088.7792,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        34
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 34
+    },
+    {
+      "t": 1797935088.7792,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935088.7792,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        109
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 109
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        16
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 16
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        176,
+        4,
+        57
+      ],
+      "channel": 0,
+      "control": 4,
+      "value": 57
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        176,
+        36,
+        97
+      ],
+      "channel": 0,
+      "control": 36,
+      "value": 97
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        177,
+        2,
+        57
+      ],
+      "channel": 1,
+      "control": 2,
+      "value": 57
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        177,
+        34,
+        43
+      ],
+      "channel": 1,
+      "control": 34,
+      "value": 43
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        4,
+        25
+      ],
+      "channel": 2,
+      "control": 4,
+      "value": 25
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        36,
+        45
+      ],
+      "channel": 2,
+      "control": 36,
+      "value": 45
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        90
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 90
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        17
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 17
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        47
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 47
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        76
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 76
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        176,
+        4,
+        57
+      ],
+      "channel": 0,
+      "control": 4,
+      "value": 57
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        176,
+        36,
+        50
+      ],
+      "channel": 0,
+      "control": 36,
+      "value": 50
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        88
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 88
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        96
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 96
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        86
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 86
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        29
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 29
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935088.7898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        26
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 26
+    },
+    {
+      "t": 1797935088.8211,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935088.8211,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        83
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 83
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        176,
+        4,
+        57
+      ],
+      "channel": 0,
+      "control": 4,
+      "value": 57
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        176,
+        36,
+        84
+      ],
+      "channel": 0,
+      "control": 36,
+      "value": 84
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        110
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 110
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        38
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 38
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        52
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 52
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        67
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 67
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        12
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 12
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        115
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 115
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        176,
+        4,
+        57
+      ],
+      "channel": 0,
+      "control": 4,
+      "value": 57
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        176,
+        36,
+        67
+      ],
+      "channel": 0,
+      "control": 36,
+      "value": 67
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        88
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 88
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        105
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 105
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        86
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 86
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935088.8313,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        37
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 37
+    },
+    {
+      "t": 1797935088.8728,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935088.8728,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        3
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 3
+    },
+    {
+      "t": 1797935088.8728,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935088.8728,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        55
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 55
+    },
+    {
+      "t": 1797935088.9548,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935088.9548,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        57
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 57
+    },
+    {
+      "t": 1797935088.9548,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935088.9548,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        83
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 83
+    },
+    {
+      "t": 1797935088.9651,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935088.9651,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        51
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 51
+    },
+    {
+      "t": 1797935088.9961,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935088.9961,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        127
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 127
+    },
+    {
+      "t": 1797935088.9961,
+      "type": "control_change",
+      "bytes": [
+        178,
+        1,
+        57
+      ],
+      "channel": 2,
+      "control": 1,
+      "value": 57
+    },
+    {
+      "t": 1797935088.9961,
+      "type": "control_change",
+      "bytes": [
+        178,
+        33,
+        35
+      ],
+      "channel": 2,
+      "control": 33,
+      "value": 35
+    },
+    {
+      "t": 1797935088.9961,
+      "type": "control_change",
+      "bytes": [
+        176,
+        9,
+        42
+      ],
+      "channel": 0,
+      "control": 9,
+      "value": 42
+    },
+    {
+      "t": 1797935088.9961,
+      "type": "control_change",
+      "bytes": [
+        176,
+        41,
+        23
+      ],
+      "channel": 0,
+      "control": 41,
+      "value": 23
+    },
+    {
+      "t": 1797935089.0068,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.0068,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        17
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 17
+    },
+    {
+      "t": 1797935089.0068,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.0068,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        47
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 47
+    },
+    {
+      "t": 1797935089.0068,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935089.0068,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        51
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 51
+    },
+    {
+      "t": 1797935089.0378,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.0378,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        21
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 21
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        176,
+        4,
+        57
+      ],
+      "channel": 0,
+      "control": 4,
+      "value": 57
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        176,
+        36,
+        97
+      ],
+      "channel": 0,
+      "control": 36,
+      "value": 97
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        90
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 90
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        9
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 9
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        43
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 43
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        67
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 67
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        12
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 12
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        93
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 93
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        8
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 8
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        113
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 113
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        59
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 59
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        52
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 52
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        176,
+        4,
+        57
+      ],
+      "channel": 0,
+      "control": 4,
+      "value": 57
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        176,
+        36,
+        54
+      ],
+      "channel": 0,
+      "control": 36,
+      "value": 54
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        88
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 88
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        105
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 105
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        86
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 86
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935089.0486,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        33
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 33
+    },
+    {
+      "t": 1797935089.0898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.0898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        79
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 79
+    },
+    {
+      "t": 1797935089.0898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.0898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        8
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 8
+    },
+    {
+      "t": 1797935089.0898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.0898,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        48
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 48
+    },
+    {
+      "t": 1797935089.1517,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.1517,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        83
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 83
+    },
+    {
+      "t": 1797935089.1517,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935089.1517,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        126
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 126
+    },
+    {
+      "t": 1797935089.1934,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.1934,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        38
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 38
+    },
+    {
+      "t": 1797935089.2766,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.2766,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        69
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 69
+    },
+    {
+      "t": 1797935089.2766,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.2766,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        12
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 12
+    },
+    {
+      "t": 1797935089.3697,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.3697,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        60
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 60
+    },
+    {
+      "t": 1797935089.5146,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.5146,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        110
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 110
+    },
+    {
+      "t": 1797935089.5146,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.5146,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        39
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 39
+    },
+    {
+      "t": 1797935089.5563,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935089.5563,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        68
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 68
+    },
+    {
+      "t": 1797935089.5563,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935089.5563,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        51
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 51
+    },
+    {
+      "t": 1797935089.5667,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.5667,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        29
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 29
+    },
+    {
+      "t": 1797935089.5972,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.5972,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        101
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 101
+    },
+    {
+      "t": 1797935089.5972,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.5972,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        30
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 30
+    },
+    {
+      "t": 1797935089.618,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.618,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        47
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 47
+    },
+    {
+      "t": 1797935089.618,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.618,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        48
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 48
+    },
+    {
+      "t": 1797935089.618,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935089.618,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        126
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 126
+    },
+    {
+      "t": 1797935089.6488,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.6488,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        100
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 100
+    },
+    {
+      "t": 1797935089.6488,
+      "type": "control_change",
+      "bytes": [
+        176,
+        4,
+        57
+      ],
+      "channel": 0,
+      "control": 4,
+      "value": 57
+    },
+    {
+      "t": 1797935089.6488,
+      "type": "control_change",
+      "bytes": [
+        176,
+        36,
+        92
+      ],
+      "channel": 0,
+      "control": 36,
+      "value": 92
+    },
+    {
+      "t": 1797935089.6488,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.6488,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        123
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 123
+    },
+    {
+      "t": 1797935089.6488,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        67
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 67
+    },
+    {
+      "t": 1797935089.6488,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        16
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 16
+    },
+    {
+      "t": 1797935089.6488,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935089.6488,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        93
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 93
+    },
+    {
+      "t": 1797935089.6488,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.6488,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        83
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 83
+    },
+    {
+      "t": 1797935089.6594,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.6594,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        65
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 65
+    },
+    {
+      "t": 1797935089.6594,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.6594,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        48
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 48
+    },
+    {
+      "t": 1797935089.6594,
+      "type": "control_change",
+      "bytes": [
+        176,
+        4,
+        57
+      ],
+      "channel": 0,
+      "control": 4,
+      "value": 57
+    },
+    {
+      "t": 1797935089.6594,
+      "type": "control_change",
+      "bytes": [
+        176,
+        36,
+        50
+      ],
+      "channel": 0,
+      "control": 36,
+      "value": 50
+    },
+    {
+      "t": 1797935089.6594,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935089.6594,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        3
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 3
+    },
+    {
+      "t": 1797935089.6594,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935089.6594,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        95
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 95
+    },
+    {
+      "t": 1797935089.6594,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935089.6594,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        42
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 42
+    },
+    {
+      "t": 1797935089.6801,
+      "type": "control_change",
+      "bytes": [
+        177,
+        2,
+        56
+      ],
+      "channel": 1,
+      "control": 2,
+      "value": 56
+    },
+    {
+      "t": 1797935089.6801,
+      "type": "control_change",
+      "bytes": [
+        177,
+        34,
+        127
+      ],
+      "channel": 1,
+      "control": 34,
+      "value": 127
+    },
+    {
+      "t": 1797935089.6801,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935089.6801,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        51
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 51
+    },
+    {
+      "t": 1797935089.6801,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        78
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 78
+    },
+    {
+      "t": 1797935089.6801,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        114
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 114
+    },
+    {
+      "t": 1797935089.7008,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.7008,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        52
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 52
+    },
+    {
+      "t": 1797935089.7008,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935089.7008,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        7
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 7
+    },
+    {
+      "t": 1797935089.7114,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935089.7114,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        113
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 113
+    },
+    {
+      "t": 1797935089.8749,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935089.8749,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        16
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 16
+    },
+    {
+      "t": 1797935089.8749,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935089.8749,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        24
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 24
+    },
+    {
+      "t": 1797935089.8855,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        88
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 88
+    },
+    {
+      "t": 1797935089.8855,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        114
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 114
+    },
+    {
+      "t": 1797935091.6505,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        78
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 78
+    },
+    {
+      "t": 1797935091.6505,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        122
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 122
+    },
+    {
+      "t": 1797935091.8638,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935091.8638,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        39
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 39
+    },
+    {
+      "t": 1797935091.8638,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935091.8638,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        42
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 42
+    },
+    {
+      "t": 1797935091.8744,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935091.8744,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        113
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 113
+    },
+    {
+      "t": 1797935091.8744,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935091.8744,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        45
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 45
+    },
+    {
+      "t": 1797935091.8744,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        78
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 78
+    },
+    {
+      "t": 1797935091.8744,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        83
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 83
+    },
+    {
+      "t": 1797935092.1998,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935092.1998,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        7
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 7
+    },
+    {
+      "t": 1797935092.3116,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935092.3116,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        3
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 3
+    },
+    {
+      "t": 1797935093.0946,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935093.0946,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        34
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 34
+    },
+    {
+      "t": 1797935093.0946,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935093.0946,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        68
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 68
+    },
+    {
+      "t": 1797935093.0946,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935093.0946,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        24
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 24
+    },
+    {
+      "t": 1797935093.1052,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935093.1052,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        12
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 12
+    },
+    {
+      "t": 1797935093.1052,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935093.1052,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        7
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 7
+    },
+    {
+      "t": 1797935093.1052,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935093.1052,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        32
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 32
+    },
+    {
+      "t": 1797935093.1052,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        78
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 78
+    },
+    {
+      "t": 1797935093.1052,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        109
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 109
+    },
+    {
+      "t": 1797935093.8049,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935093.8049,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        88
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 88
+    },
+    {
+      "t": 1797935093.8049,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935093.8049,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        65
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 65
+    },
+    {
+      "t": 1797935093.8049,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935093.8049,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        104
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 104
+    },
+    {
+      "t": 1797935093.8049,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935093.8049,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        42
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 42
+    },
+    {
+      "t": 1797935093.8049,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935093.8049,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        104
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 104
+    },
+    {
+      "t": 1797935093.8155,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        88
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 88
+    },
+    {
+      "t": 1797935093.8155,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        123
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 123
+    },
+    {
+      "t": 1797935093.8359,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935093.8359,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        25
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 25
+    },
+    {
+      "t": 1797935093.8359,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935093.8359,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        79
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 79
+    },
+    {
+      "t": 1797935093.8465,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935093.8465,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        17
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 17
+    },
+    {
+      "t": 1797935093.8465,
+      "type": "control_change",
+      "bytes": [
+        177,
+        3,
+        66
+      ],
+      "channel": 1,
+      "control": 3,
+      "value": 66
+    },
+    {
+      "t": 1797935093.8465,
+      "type": "control_change",
+      "bytes": [
+        177,
+        35,
+        72
+      ],
+      "channel": 1,
+      "control": 35,
+      "value": 72
+    },
+    {
+      "t": 1797935093.8465,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935093.8465,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        16
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 16
+    },
+    {
+      "t": 1797935093.8465,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935093.8465,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        39
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 39
+    },
+    {
+      "t": 1797935093.8465,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935093.8465,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        55
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 55
+    },
+    {
+      "t": 1797935093.8465,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935093.8465,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        95
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 95
+    },
+    {
+      "t": 1797935093.8877,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935093.8877,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        92
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 92
+    },
+    {
+      "t": 1797935093.8877,
+      "type": "control_change",
+      "bytes": [
+        176,
+        4,
+        57
+      ],
+      "channel": 0,
+      "control": 4,
+      "value": 57
+    },
+    {
+      "t": 1797935093.8877,
+      "type": "control_change",
+      "bytes": [
+        176,
+        36,
+        84
+      ],
+      "channel": 0,
+      "control": 36,
+      "value": 84
+    },
+    {
+      "t": 1797935093.8877,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935093.8877,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        70
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 70
+    },
+    {
+      "t": 1797935093.8877,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935093.8877,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        64
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 64
+    },
+    {
+      "t": 1797935093.9288,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935093.9288,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        126
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 126
+    },
+    {
+      "t": 1797935093.9288,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935093.9288,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        38
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 38
+    },
+    {
+      "t": 1797935093.9288,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935093.9288,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        37
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 37
+    },
+    {
+      "t": 1797935093.9394,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935093.9394,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        39
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 39
+    },
+    {
+      "t": 1797935094.5663,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935094.5663,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        110
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 110
+    },
+    {
+      "t": 1797935094.5663,
+      "type": "control_change",
+      "bytes": [
+        178,
+        2,
+        89
+      ],
+      "channel": 2,
+      "control": 2,
+      "value": 89
+    },
+    {
+      "t": 1797935094.5663,
+      "type": "control_change",
+      "bytes": [
+        178,
+        34,
+        57
+      ],
+      "channel": 2,
+      "control": 34,
+      "value": 57
+    },
+    {
+      "t": 1797935095.0423,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935095.0423,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        78
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 78
+    },
+    {
+      "t": 1797935095.0829,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935095.0829,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        113
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 113
+    },
+    {
+      "t": 1797935095.134,
+      "type": "control_change",
+      "bytes": [
+        177,
+        2,
+        57
+      ],
+      "channel": 1,
+      "control": 2,
+      "value": 57
+    },
+    {
+      "t": 1797935095.134,
+      "type": "control_change",
+      "bytes": [
+        177,
+        34,
+        25
+      ],
+      "channel": 1,
+      "control": 34,
+      "value": 25
+    },
+    {
+      "t": 1797935095.134,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935095.134,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        83
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 83
+    },
+    {
+      "t": 1797935095.134,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935095.134,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        55
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 55
+    },
+    {
+      "t": 1797935095.1446,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935095.1446,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        95
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 95
+    },
+    {
+      "t": 1797935095.1446,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        78
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 78
+    },
+    {
+      "t": 1797935095.1446,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        118
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 118
+    },
+    {
+      "t": 1797935095.2468,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        100
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 100
+    },
+    {
+      "t": 1797935095.2468,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        122
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 122
+    },
+    {
+      "t": 1797935096.0174,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935096.0174,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        92
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 92
+    },
+    {
+      "t": 1797935096.0174,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935096.0174,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        46
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 46
+    },
+    {
+      "t": 1797935096.0174,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935096.0174,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        38
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 38
+    },
+    {
+      "t": 1797935096.373,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935096.373,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        3
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 3
+    },
+    {
+      "t": 1797935097.6909,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        79
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 79
+    },
+    {
+      "t": 1797935097.6909,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        33
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 33
+    },
+    {
+      "t": 1797935097.7016,
+      "type": "control_change",
+      "bytes": [
+        177,
+        1,
+        101
+      ],
+      "channel": 1,
+      "control": 1,
+      "value": 101
+    },
+    {
+      "t": 1797935097.7016,
+      "type": "control_change",
+      "bytes": [
+        177,
+        33,
+        3
+      ],
+      "channel": 1,
+      "control": 33,
+      "value": 3
+    },
+    {
+      "t": 1797935097.7016,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        78
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 78
+    },
+    {
+      "t": 1797935097.7016,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        88
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 88
+    },
+    {
+      "t": 1797935097.8038,
+      "type": "control_change",
+      "bytes": [
+        178,
+        3,
+        78
+      ],
+      "channel": 2,
+      "control": 3,
+      "value": 78
+    },
+    {
+      "t": 1797935097.8038,
+      "type": "control_change",
+      "bytes": [
+        178,
+        35,
+        118
+      ],
+      "channel": 2,
+      "control": 35,
+      "value": 118
+    }
+  ]
+}

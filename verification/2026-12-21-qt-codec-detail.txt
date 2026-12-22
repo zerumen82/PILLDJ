@@ -1,0 +1,22 @@
+********* Start testing of CodecTests *********
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 11
+PASS   : CodecTests::initTestCase()
+PASS   : CodecTests::fragmentation()
+PASS   : CodecTests::rejectsMalformed(duplicate)
+PASS   : CodecTests::rejectsMalformed(escaped duplicate)
+PASS   : CodecTests::rejectsMalformed(nan)
+PASS   : CodecTests::rejectsMalformed(infinity)
+PASS   : CodecTests::rejectsMalformed(utf8)
+PASS   : CodecTests::rejectsMalformed(surrogate)
+PASS   : CodecTests::rejectsMalformed(extra wrapper)
+PASS   : CodecTests::rejectsMalformed(boolean version)
+PASS   : CodecTests::rejectsMalformed(bad ID)
+PASS   : CodecTests::rejectsMalformed(newline ID)
+PASS   : CodecTests::rejectsMalformed(float version)
+PASS   : CodecTests::rejectsMalformed(exponent version)
+PASS   : CodecTests::incomplete()
+PASS   : CodecTests::limitsAndConcatenation()
+PASS   : CodecTests::configuration()
+PASS   : CodecTests::cleanupTestCase()
+Totals: 18 passed, 0 failed, 0 skipped, 0 blacklisted, 2ms
+********* Finished testing of CodecTests *********

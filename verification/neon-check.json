@@ -1,0 +1,26 @@
+[
+  {
+    "variant": "dj-neon-console",
+    "actualViewport": 1104,
+    "width": 1024,
+    "height": 845.1875,
+    "overflow": [],
+    "actualWaveformPolygons": 2,
+    "allPreviewButtonsDisabled": true,
+    "fileRows": 1,
+    "documentOverflow": false,
+    "screenshot": "verification\\neon-desktop.png"
+  },
+  {
+    "variant": "dj-neon-console",
+    "actualViewport": 500,
+    "width": 288,
+    "height": 1456.375,
+    "overflow": [],
+    "actualWaveformPolygons": 2,
+    "allPreviewButtonsDisabled": true,
+    "fileRows": 1,
+    "documentOverflow": false,
+    "screenshot": "verification\\neon-narrow.png"
+  }
+]

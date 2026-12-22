@@ -1,0 +1,25 @@
+{
+  "kind": "offline DSP microbenchmark, not physical audio",
+  "python": "3.11.9",
+  "sample_rate": 44100,
+  "block_size": 256,
+  "channels": 2,
+  "decks": 2,
+  "block_budget_ms": 5.804988662131519,
+  "fixture": "synthetic 997 Hz tone, 0.1 amplitude",
+  "source_sha256": "03f71f7cbe64e8f71c240a98cb1006b46843fee7bb159e20d4277d35d289ea0e",
+  "cases": {
+    "all_fx_off": {
+      "repeats": 64,
+      "p50_ms": 0.6322499830275774,
+      "p95_ms": 0.7949949998874217,
+      "max_ms": 1.4085000148043036
+    },
+    "four_fx_on": {
+      "repeats": 64,
+      "p50_ms": 1.8625499797053635,
+      "p95_ms": 2.3030300100799646,
+      "max_ms": 2.8442000038921833
+    }
+  }
+}

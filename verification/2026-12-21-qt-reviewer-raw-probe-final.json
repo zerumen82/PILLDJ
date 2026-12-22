@@ -1,0 +1,44 @@
+[
+  {
+    "case": "valid",
+    "returncode": 0,
+    "completed": true,
+    "error": null,
+    "stderr": ""
+  },
+  {
+    "case": "float_version",
+    "returncode": 1,
+    "completed": false,
+    "error": "JSON/UTF-8 inv\u00e1lido, duplicado o fuera de l\u00edmite",
+    "stderr": ""
+  },
+  {
+    "case": "exp_version",
+    "returncode": 1,
+    "completed": false,
+    "error": "JSON/UTF-8 inv\u00e1lido, duplicado o fuera de l\u00edmite",
+    "stderr": ""
+  },
+  {
+    "case": "lf_request_id",
+    "returncode": 1,
+    "completed": false,
+    "error": "Identificador inv\u00e1lido",
+    "stderr": ""
+  },
+  {
+    "case": "lone_surrogate_payload",
+    "returncode": 1,
+    "completed": false,
+    "error": "JSON/UTF-8 inv\u00e1lido, duplicado o fuera de l\u00edmite",
+    "stderr": ""
+  },
+  {
+    "case": "duplicate_payload",
+    "returncode": 1,
+    "completed": false,
+    "error": "JSON/UTF-8 inv\u00e1lido, duplicado o fuera de l\u00edmite",
+    "stderr": ""
+  }
+]

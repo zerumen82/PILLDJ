@@ -1,0 +1,24 @@
+{
+  "exe_sha256": "2862de69ea68b92cd8c0b0863747929ce910f8b6cbc17a42c62fe76b6fa079fe",
+  "exe_bytes": 142151579,
+  "ui_reference": "Hercules DJControl Inpulse 500",
+  "runtime_report": "inpulse-exe.json",
+  "stems_report": "inpulse-stems.json",
+  "runtime_passed": true,
+  "stems_passed": true,
+  "native_window": [
+    1280,
+    720
+  ],
+  "hotcues_per_deck": {
+    "A": 8,
+    "B": 8
+  },
+  "central_fx_selectors": 4,
+  "fx_callbacks": 106,
+  "fx_underflows": 0,
+  "stems_callbacks": 87,
+  "stems_underflows": 0,
+  "hotcue_persistence": "current_load_only",
+  "independent_review": "pending"
+}

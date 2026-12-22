@@ -1,0 +1,13 @@
+{
+  "kind": "research_document_validation_not_runtime_verification",
+  "source_files_compared": 128,
+  "unchanged": true,
+  "changed_source_files": [],
+  "dependency_versions_and_features_match_registry_metadata": true,
+  "rust_pin_matches_official_channel_metadata": true,
+  "local_links_checked": 72,
+  "broken_links": [],
+  "prototype_build": "not_run",
+  "benchmark": "not_run",
+  "runtime_tests": "not_repeated_documentation_only"
+}

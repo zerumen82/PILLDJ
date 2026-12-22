@@ -1,0 +1,1162 @@
+{
+  "passed": true,
+  "source": "Native Windows Qt, separate JSON pipe client, physical output, labeled synthetic audio",
+  "midi_ports_opened": false,
+  "checks": {
+    "qt_blocked_gesture_probe": {
+      "seconds": 0.08510690000002796,
+      "callbacks": 15,
+      "state": {
+        "held": {
+          "version": 1,
+          "session_id": "native-ipc-qa",
+          "request_id": "6c33f9106aad472b95c06769aca1bdae",
+          "kind": "result",
+          "payload": {
+            "closed": false,
+            "fx": {
+              "assignments": [
+                "delay",
+                "reverb",
+                "lpf",
+                "hpf"
+              ],
+              "selected": [],
+              "mode": "toggle",
+              "amounts": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "bypass": {
+                "A": false,
+                "B": false
+              }
+            },
+            "audio": {
+              "running": true,
+              "sample_rate": 44100,
+              "block_size": 256,
+              "last_error": ""
+            },
+            "decks": {
+              "A": {
+                "track_id": "30dd6168f6614a6c9d89e624071749a0",
+                "generation": 1,
+                "filename": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-gestures-native-v2-files\\labeled-qa-pulse-120bpm.wav",
+                "duration_seconds": 20.0,
+                "requested_playing": true,
+                "rendered_playing": true,
+                "position_seconds": 0.1893424036281179,
+                "rms": 0.0,
+                "bpm": 120.18531976744185,
+                "performance": {
+                  "bank": "hotcue",
+                  "vinyl": true,
+                  "slip": false,
+                  "pressed_slots": [],
+                  "sample_loading": [],
+                  "sample_errors": {},
+                  "sample_generations": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "sample_files": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                  ],
+                  "sample_active": []
+                },
+                "rendered_performance": {
+                  "jogging": true,
+                  "rolling": false,
+                  "slicing": false,
+                  "hotcue_seconds": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                  ],
+                  "loop_region_seconds": null,
+                  "loop_length_beats": null
+                },
+                "requested_controls": {
+                  "gain_db": 0.0,
+                  "volume": 1.0,
+                  "pitch": 0.0,
+                  "eq_mode": "traditional",
+                  "knobs": {
+                    "gain": 0.5,
+                    "high": 0.5,
+                    "mid": 0.5,
+                    "low": 0.5,
+                    "aux": 0.5
+                  }
+                },
+                "load": {
+                  "generation": 1,
+                  "phase": "ready",
+                  "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-gestures-native-v2-files\\labeled-qa-pulse-120bpm.wav",
+                  "error": null
+                }
+              },
+              "B": {
+                "track_id": null,
+                "generation": null,
+                "filename": "",
+                "duration_seconds": 0.0,
+                "requested_playing": false,
+                "rendered_playing": null,
+                "position_seconds": null,
+                "rms": null,
+                "bpm": null,
+                "performance": {
+                  "bank": "hotcue",
+                  "vinyl": true,
+                  "slip": false,
+                  "pressed_slots": [],
+                  "sample_loading": [],
+                  "sample_errors": {},
+                  "sample_generations": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "sample_files": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                  ],
+                  "sample_active": []
+                },
+                "rendered_performance": null,
+                "requested_controls": {
+                  "gain_db": 0.0,
+                  "volume": 1.0,
+                  "pitch": 0.0,
+                  "eq_mode": "traditional",
+                  "knobs": {
+                    "gain": 0.5,
+                    "high": 0.5,
+                    "mid": 0.5,
+                    "low": 0.5,
+                    "aux": 0.5
+                  }
+                },
+                "load": {
+                  "generation": 0,
+                  "phase": "idle",
+                  "path": "",
+                  "error": null
+                }
+              }
+            }
+          }
+        },
+        "released": {
+          "version": 1,
+          "session_id": "native-ipc-qa",
+          "request_id": "d3dabda05fe441debbdb8f8e74053595",
+          "kind": "result",
+          "payload": {
+            "closed": false,
+            "fx": {
+              "assignments": [
+                "delay",
+                "reverb",
+                "lpf",
+                "hpf"
+              ],
+              "selected": [],
+              "mode": "toggle",
+              "amounts": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "bypass": {
+                "A": false,
+                "B": false
+              }
+            },
+            "audio": {
+              "running": true,
+              "sample_rate": 44100,
+              "block_size": 256,
+              "last_error": ""
+            },
+            "decks": {
+              "A": {
+                "track_id": "30dd6168f6614a6c9d89e624071749a0",
+                "generation": 1,
+                "filename": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-gestures-native-v2-files\\labeled-qa-pulse-120bpm.wav",
+                "duration_seconds": 20.0,
+                "requested_playing": true,
+                "rendered_playing": true,
+                "position_seconds": 0.22997732426303855,
+                "rms": 0.0007125341217033565,
+                "bpm": 120.18531976744185,
+                "performance": {
+                  "bank": "hotcue",
+                  "vinyl": true,
+                  "slip": false,
+                  "pressed_slots": [],
+                  "sample_loading": [],
+                  "sample_errors": {},
+                  "sample_generations": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "sample_files": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                  ],
+                  "sample_active": []
+                },
+                "rendered_performance": {
+                  "jogging": false,
+                  "rolling": false,
+                  "slicing": false,
+                  "hotcue_seconds": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                  ],
+                  "loop_region_seconds": null,
+                  "loop_length_beats": null
+                },
+                "requested_controls": {
+                  "gain_db": 0.0,
+                  "volume": 1.0,
+                  "pitch": 0.0,
+                  "eq_mode": "traditional",
+                  "knobs": {
+                    "gain": 0.5,
+                    "high": 0.5,
+                    "mid": 0.5,
+                    "low": 0.5,
+                    "aux": 0.5
+                  }
+                },
+                "load": {
+                  "generation": 1,
+                  "phase": "ready",
+                  "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-gestures-native-v2-files\\labeled-qa-pulse-120bpm.wav",
+                  "error": null
+                }
+              },
+              "B": {
+                "track_id": null,
+                "generation": null,
+                "filename": "",
+                "duration_seconds": 0.0,
+                "requested_playing": false,
+                "rendered_playing": null,
+                "position_seconds": null,
+                "rms": null,
+                "bpm": null,
+                "performance": {
+                  "bank": "hotcue",
+                  "vinyl": true,
+                  "slip": false,
+                  "pressed_slots": [],
+                  "sample_loading": [],
+                  "sample_errors": {},
+                  "sample_generations": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "sample_files": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                  ],
+                  "sample_active": []
+                },
+                "rendered_performance": null,
+                "requested_controls": {
+                  "gain_db": 0.0,
+                  "volume": 1.0,
+                  "pitch": 0.0,
+                  "eq_mode": "traditional",
+                  "knobs": {
+                    "gain": 0.5,
+                    "high": 0.5,
+                    "mid": 0.5,
+                    "low": 0.5,
+                    "aux": 0.5
+                  }
+                },
+                "load": {
+                  "generation": 0,
+                  "phase": "idle",
+                  "path": "",
+                  "error": null
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "hotcue": {
+      "jogging": false,
+      "rolling": false,
+      "slicing": false,
+      "hotcue_seconds": [
+        2.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loop_region_seconds": null,
+      "loop_length_beats": null
+    },
+    "loop_held": {
+      "jogging": false,
+      "rolling": true,
+      "slicing": false,
+      "hotcue_seconds": [
+        2.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loop_region_seconds": null,
+      "loop_length_beats": null
+    },
+    "slicer_held": {
+      "jogging": false,
+      "rolling": false,
+      "slicing": true,
+      "hotcue_seconds": [
+        2.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loop_region_seconds": null,
+      "loop_length_beats": null
+    },
+    "sampler_without_track": {
+      "track_id": null,
+      "generation": null,
+      "filename": "",
+      "duration_seconds": 0.0,
+      "requested_playing": false,
+      "rendered_playing": null,
+      "position_seconds": null,
+      "rms": null,
+      "bpm": null,
+      "performance": {
+        "bank": "sampler",
+        "vinyl": true,
+        "slip": false,
+        "pressed_slots": [],
+        "sample_loading": [],
+        "sample_errors": {},
+        "sample_generations": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_files": [
+          "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-gestures-native-v2-files\\labeled-qa-sampler.wav",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sample_active": [
+          0
+        ]
+      },
+      "rendered_performance": null,
+      "requested_controls": {
+        "gain_db": 0.0,
+        "volume": 1.0,
+        "pitch": 0.0,
+        "eq_mode": "traditional",
+        "knobs": {
+          "gain": 0.5,
+          "high": 0.5,
+          "mid": 0.5,
+          "low": 0.5,
+          "aux": 0.5
+        }
+      },
+      "load": {
+        "generation": 0,
+        "phase": "idle",
+        "path": "",
+        "error": null
+      }
+    },
+    "focus_preserves_rpc": true,
+    "abrupt_disconnect": {
+      "closed": false,
+      "fx": {
+        "assignments": [
+          "flanger",
+          "reverb",
+          "lpf",
+          "hpf"
+        ],
+        "selected": [],
+        "mode": "hold",
+        "amounts": {
+          "A": 0.85,
+          "B": 0.5
+        },
+        "bypass": {
+          "A": false,
+          "B": false
+        }
+      },
+      "audio": {
+        "running": true,
+        "sample_rate": 44100,
+        "block_size": 256,
+        "last_error": ""
+      },
+      "decks": {
+        "A": {
+          "track_id": "30dd6168f6614a6c9d89e624071749a0",
+          "generation": 1,
+          "filename": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-gestures-native-v2-files\\labeled-qa-pulse-120bpm.wav",
+          "duration_seconds": 20.0,
+          "requested_playing": true,
+          "rendered_playing": true,
+          "position_seconds": 2.26702947845805,
+          "rms": 8.500944341715117e-05,
+          "bpm": 120.18531976744185,
+          "performance": {
+            "bank": "slicer",
+            "vinyl": true,
+            "slip": false,
+            "pressed_slots": [],
+            "sample_loading": [],
+            "sample_errors": {},
+            "sample_generations": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sample_files": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "sample_active": []
+          },
+          "rendered_performance": {
+            "jogging": false,
+            "rolling": false,
+            "slicing": false,
+            "hotcue_seconds": [
+              2.0,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "loop_region_seconds": null,
+            "loop_length_beats": null
+          },
+          "requested_controls": {
+            "gain_db": 0.0,
+            "volume": 1.0,
+            "pitch": 0.0,
+            "eq_mode": "traditional",
+            "knobs": {
+              "gain": 0.5,
+              "high": 0.5,
+              "mid": 0.5,
+              "low": 0.5,
+              "aux": 0.5
+            }
+          },
+          "load": {
+            "generation": 1,
+            "phase": "ready",
+            "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-gestures-native-v2-files\\labeled-qa-pulse-120bpm.wav",
+            "error": null
+          }
+        },
+        "B": {
+          "track_id": null,
+          "generation": null,
+          "filename": "",
+          "duration_seconds": 0.0,
+          "requested_playing": false,
+          "rendered_playing": null,
+          "position_seconds": null,
+          "rms": null,
+          "bpm": null,
+          "performance": {
+            "bank": "sampler",
+            "vinyl": true,
+            "slip": false,
+            "pressed_slots": [],
+            "sample_loading": [],
+            "sample_errors": {},
+            "sample_generations": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sample_files": [
+              "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-gestures-native-v2-files\\labeled-qa-sampler.wav",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "sample_active": [
+              0
+            ]
+          },
+          "rendered_performance": null,
+          "requested_controls": {
+            "gain_db": 0.0,
+            "volume": 1.0,
+            "pitch": 0.0,
+            "eq_mode": "traditional",
+            "knobs": {
+              "gain": 0.5,
+              "high": 0.5,
+              "mid": 0.5,
+              "low": 0.5,
+              "aux": 0.5
+            }
+          },
+          "load": {
+            "generation": 0,
+            "phase": "idle",
+            "path": "",
+            "error": null
+          }
+        }
+      }
+    },
+    "toggle_survives_disconnect": true,
+    "physical_audio_running": true
+  },
+  "errors": [],
+  "client": {
+    "pid": 3264,
+    "server_pid": 14884
+  },
+  "hello": {
+    "name": "PILLDJ",
+    "app_version": "0.0.0.0",
+    "host_mode": "embedded",
+    "independent_midi_actions": [
+      "autoloop_step",
+      "autoloop_toggle",
+      "crossfade",
+      "cue",
+      "eq_high",
+      "eq_low",
+      "eq_mid",
+      "filter_fx",
+      "fx_button",
+      "gain",
+      "hotcue",
+      "jog_move",
+      "jog_touch",
+      "pitch",
+      "play_pause",
+      "slip",
+      "sync",
+      "vinyl",
+      "volume"
+    ],
+    "commands": [
+      "fx",
+      "get_state",
+      "get_waveform",
+      "hello",
+      "load_track",
+      "performance",
+      "set_control",
+      "transport"
+    ],
+    "applied_ack": false,
+    "protocol_limits": {
+      "max_message_bytes": 1048576,
+      "read_chunk_bytes": 65536,
+      "max_depth": 24,
+      "identifier_characters": 128
+    },
+    "request_history_size": 128,
+    "control_ranges": {
+      "gain": [
+        0,
+        1
+      ],
+      "low": [
+        0,
+        1
+      ],
+      "mid": [
+        0,
+        1
+      ],
+      "high": [
+        0,
+        1
+      ],
+      "volume": [
+        0,
+        2.0
+      ],
+      "pitch": [
+        -12.0,
+        12.0
+      ]
+    }
+  },
+  "analysis": {
+    "bpm": 120.18531976744185,
+    "detected_beats": [
+      0.5108390022675737,
+      1.0100680272108844,
+      1.509297052154195,
+      2.0085260770975055,
+      2.5193650793650795,
+      3.01859410430839,
+      3.517823129251701,
+      4.017052154195011,
+      4.516281179138322,
+      5.015510204081632,
+      5.5147392290249435,
+      6.013968253968254,
+      6.513197278911565,
+      7.012426303854875,
+      7.511655328798186,
+      8.010884353741497,
+      8.510113378684807,
+      9.009342403628118,
+      9.508571428571429,
+      10.019410430839002,
+      10.518639455782314,
+      11.017868480725623,
+      11.517097505668934,
+      12.016326530612245,
+      12.515555555555556,
+      13.014784580498866,
+      13.514013605442177,
+      14.013242630385488,
+      14.512471655328799,
+      15.011700680272108,
+      15.51092970521542,
+      16.01015873015873,
+      16.50938775510204,
+      17.00861678004535,
+      17.519455782312924,
+      18.018684807256236,
+      18.517913832199547,
+      19.017142857142858,
+      19.51637188208617
+    ]
+  },
+  "geometry": {
+    "before": [
+      [
+        10,
+        132,
+        758,
+        653
+      ],
+      [
+        1153,
+        132,
+        757,
+        653
+      ],
+      [
+        774,
+        132,
+        373,
+        653
+      ],
+      [
+        23,
+        214,
+        330,
+        330
+      ],
+      [
+        26,
+        42,
+        1884,
+        40
+      ],
+      [
+        825,
+        249,
+        56,
+        56
+      ],
+      [
+        825,
+        348,
+        56,
+        56
+      ],
+      [
+        825,
+        447,
+        56,
+        56
+      ],
+      [
+        825,
+        546,
+        56,
+        56
+      ],
+      [
+        23,
+        626,
+        180,
+        44
+      ],
+      [
+        207,
+        626,
+        180,
+        44
+      ],
+      [
+        391,
+        626,
+        180,
+        44
+      ],
+      [
+        575,
+        626,
+        180,
+        44
+      ],
+      [
+        23,
+        674,
+        180,
+        44
+      ],
+      [
+        207,
+        674,
+        180,
+        44
+      ],
+      [
+        391,
+        674,
+        180,
+        44
+      ],
+      [
+        575,
+        674,
+        180,
+        44
+      ],
+      [
+        1567,
+        214,
+        330,
+        330
+      ],
+      [
+        26,
+        87,
+        1884,
+        40
+      ],
+      [
+        1040,
+        249,
+        56,
+        56
+      ],
+      [
+        1040,
+        348,
+        56,
+        56
+      ],
+      [
+        1040,
+        447,
+        56,
+        56
+      ],
+      [
+        1040,
+        546,
+        56,
+        56
+      ],
+      [
+        1166,
+        626,
+        180,
+        44
+      ],
+      [
+        1350,
+        626,
+        180,
+        44
+      ],
+      [
+        1534,
+        626,
+        179,
+        44
+      ],
+      [
+        1717,
+        626,
+        180,
+        44
+      ],
+      [
+        1166,
+        674,
+        180,
+        44
+      ],
+      [
+        1350,
+        674,
+        180,
+        44
+      ],
+      [
+        1534,
+        674,
+        179,
+        44
+      ],
+      [
+        1717,
+        674,
+        180,
+        44
+      ]
+    ],
+    "after": [
+      [
+        10,
+        132,
+        758,
+        653
+      ],
+      [
+        1153,
+        132,
+        757,
+        653
+      ],
+      [
+        774,
+        132,
+        373,
+        653
+      ],
+      [
+        23,
+        214,
+        330,
+        330
+      ],
+      [
+        26,
+        42,
+        1884,
+        40
+      ],
+      [
+        825,
+        249,
+        56,
+        56
+      ],
+      [
+        825,
+        348,
+        56,
+        56
+      ],
+      [
+        825,
+        447,
+        56,
+        56
+      ],
+      [
+        825,
+        546,
+        56,
+        56
+      ],
+      [
+        23,
+        626,
+        180,
+        44
+      ],
+      [
+        207,
+        626,
+        180,
+        44
+      ],
+      [
+        391,
+        626,
+        180,
+        44
+      ],
+      [
+        575,
+        626,
+        180,
+        44
+      ],
+      [
+        23,
+        674,
+        180,
+        44
+      ],
+      [
+        207,
+        674,
+        180,
+        44
+      ],
+      [
+        391,
+        674,
+        180,
+        44
+      ],
+      [
+        575,
+        674,
+        180,
+        44
+      ],
+      [
+        1567,
+        214,
+        330,
+        330
+      ],
+      [
+        26,
+        87,
+        1884,
+        40
+      ],
+      [
+        1040,
+        249,
+        56,
+        56
+      ],
+      [
+        1040,
+        348,
+        56,
+        56
+      ],
+      [
+        1040,
+        447,
+        56,
+        56
+      ],
+      [
+        1040,
+        546,
+        56,
+        56
+      ],
+      [
+        1166,
+        626,
+        180,
+        44
+      ],
+      [
+        1350,
+        626,
+        180,
+        44
+      ],
+      [
+        1534,
+        626,
+        179,
+        44
+      ],
+      [
+        1717,
+        626,
+        180,
+        44
+      ],
+      [
+        1166,
+        674,
+        180,
+        44
+      ],
+      [
+        1350,
+        674,
+        180,
+        44
+      ],
+      [
+        1534,
+        674,
+        179,
+        44
+      ],
+      [
+        1717,
+        674,
+        180,
+        44
+      ]
+    ],
+    "identical": true
+  },
+  "audio": {
+    "block_ms": 5.804988662131519,
+    "requested_latency": "low",
+    "timer_resolution_request_ms": 1,
+    "reported_output_ms": 23.49206349206349,
+    "cpu_load": 0.08298391005192339,
+    "callback_p95_ms": 0.7509600000389581,
+    "callback_max_ms": 0.959200000124838,
+    "control_to_callback_p95_ms": 9.3437399999857,
+    "ipc_to_callback_p95_ms": 9.240360000103463,
+    "underflows": 0,
+    "execution_mode": "process",
+    "worker_pid": 15680,
+    "bridge_cycle_p95_ms": 7.1770000000128675
+  },
+  "callbacks": 159,
+  "underflows": 0,
+  "captured_audio": {
+    "seconds": 3.732607709750567,
+    "peak": 0.010977081954479218
+  },
+  "requests": 67,
+  "pipe_rtt_p95_ms": 1.1603699999795933,
+  "pipe_rtt_excludes_probe": true,
+  "audio_stop_seconds": 0.12179479999986143,
+  "audio_worker_exitcode": 0
+}

@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "errors": [],
+  "application": "PILLDJ",
+  "source": "Python/PyQt native Windows",
+  "fixture_directory": "D:\\PROJECTS\\PILLDJ\\verification\\banks-native-files",
+  "audio_device": "Altavoces (Realtek(R) Audio)",
+  "physical_channels": 2,
+  "sample_rate": 44100,
+  "playback_callbacks": 196,
+  "underflows": 0,
+  "snapshot_seconds": 1.7182766439909296,
+  "snapshot_peak": 0.025239114708245188,
+  "bpm": {
+    "A": 120.18531976744185,
+    "B": 120.18531976744185
+  },
+  "window": [
+    1920,
+    1009
+  ],
+  "window_maximized": true,
+  "available_screen": [
+    1920,
+    1032
+  ],
+  "banks": [
+    "hotcue",
+    "loop",
+    "slicer",
+    "sampler"
+  ],
+  "loop": {
+    "start": 22528.0,
+    "end": 44544.0,
+    "beats": 1
+  },
+  "observations": [
+    {
+      "bank": "hotcue",
+      "points": 16
+    },
+    {
+      "bank": "loop",
+      "region": {
+        "start": 22528.0,
+        "end": 44544.0,
+        "beats": 1
+      }
+    },
+    {
+      "bank": "slicer",
+      "slot": 2,
+      "timeline": 53248.0
+    },
+    {
+      "bank": "sampler",
+      "active_slots": [
+        0
+      ],
+      "master_peak": 0.009999997913837433
+    }
+  ],
+  "library_rows": 3,
+  "file_actions": [
+    "add_files",
+    "add_folder",
+    "load_A",
+    "load_B",
+    "exit"
+  ],
+  "screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\banks-native.png",
+  "elapsed_seconds": 12.625
+}

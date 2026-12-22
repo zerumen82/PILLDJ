@@ -1,0 +1,14 @@
+{
+  "analysis": {
+    "max_seconds": 20.0
+  },
+  "performance": {
+    "cue_directory": "inpulse-verification-cues"
+  },
+  "appearance": {
+    "metrics": {
+      "width": 1280,
+      "height": 720
+    }
+  }
+}

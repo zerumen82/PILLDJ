@@ -1,0 +1,131 @@
+{
+  "passed": true,
+  "errors": [],
+  "application": "PILLDJ",
+  "source": "Python/PyQt native Windows",
+  "fixture_directory": "D:\\PROJECTS\\PILLDJ\\verification\\polish-native-files",
+  "audio_device": "Altavoces (Realtek(R) Audio)",
+  "physical_channels": 2,
+  "sample_rate": 44100,
+  "playback_callbacks": 195,
+  "underflows": 0,
+  "snapshot_seconds": 1.7182766439909296,
+  "snapshot_peak": 0.023568636209880034,
+  "bpm": {
+    "A": 120.18531976744185,
+    "B": 120.18531976744185
+  },
+  "window": [
+    1920,
+    1009
+  ],
+  "window_maximized": true,
+  "available_screen": [
+    1920,
+    1032
+  ],
+  "control_geometry": {
+    "A": {
+      "play": [
+        51,
+        51
+      ],
+      "cue": [
+        51,
+        51
+      ],
+      "pad_height": 44,
+      "font_pt": 10
+    },
+    "B": {
+      "play": [
+        51,
+        51
+      ],
+      "cue": [
+        51,
+        51
+      ],
+      "pad_height": 44,
+      "font_pt": 10
+    }
+  },
+  "layout": {
+    "jog_a_x": 23,
+    "jog_b_x": 1567,
+    "pitch_a_x": 723,
+    "pitch_b_x": 1170,
+    "waveform_a_y": 29,
+    "waveform_b_y": 74
+  },
+  "icon_available": true,
+  "fx_assignments": [
+    "flanger",
+    "reverb",
+    "lpf",
+    "hpf"
+  ],
+  "cue_colors": [
+    "cue_red",
+    "cue_pink",
+    "cue_blue",
+    "cue_yellow",
+    "cue_green",
+    "cue_magenta",
+    "cue_cyan",
+    "cue_violet"
+  ],
+  "banks": [
+    "hotcue",
+    "loop",
+    "slicer",
+    "sampler"
+  ],
+  "loop": {
+    "start": 22528.0,
+    "end": 44544.0,
+    "beats": 1
+  },
+  "observations": [
+    {
+      "bank": "hotcue",
+      "points": 16
+    },
+    {
+      "bank": "loop",
+      "region": {
+        "start": 22528.0,
+        "end": 44544.0,
+        "beats": 1
+      }
+    },
+    {
+      "bank": "slicer",
+      "slot": 2,
+      "timeline": 53248.0
+    },
+    {
+      "bank": "sampler",
+      "active_slots": [
+        0
+      ],
+      "master_peak": 0.009999977424740791
+    },
+    {
+      "control": "direct_fx_selector",
+      "slot": 0,
+      "effect": "flanger",
+      "depth": 1.0
+    }
+  ],
+  "library_rows": 3,
+  "file_actions": [
+    "add_files",
+    "add_folder",
+    "load_A",
+    "load_B",
+    "exit"
+  ],
+  "screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\polish-native.png",
+  "elapsed_seconds": 11.76600000000326
+}

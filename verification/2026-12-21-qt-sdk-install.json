@@ -1,0 +1,51 @@
+{
+  "sdk": "6.12.1",
+  "root": "D:\\PROJECTS\\PILLDJ\\.tools\\qt\\6.12.1",
+  "packages": [
+    {
+      "module": "qtbase",
+      "url": "https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6121/qt6_6121_msvc2022_64/qt.qt6.6121.win64_msvc2022_64/6.12.1-0-202611180427qtbase-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z",
+      "bytes": 40457937,
+      "official_sha1": "45309adb3dc34a62dba891b620e4076233bb7f0c",
+      "sha256": "7e96dac9569f350c4e328be9f4a53ed18175ebfeec3e997cdd16832582ceb71e",
+      "integrity_verified": true,
+      "extracted": true
+    },
+    {
+      "module": "qtdeclarative",
+      "url": "https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6121/qt6_6121_msvc2022_64/qt.qt6.6121.win64_msvc2022_64/6.12.1-0-202611180427qtdeclarative-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z",
+      "bytes": 199640564,
+      "official_sha1": "2d45d2b048c5d4d9d5786c9099a19c2e061a1e77",
+      "sha256": "00e0c3b59893fdb19379a50d695a795ba0264c5038c99b6f291f5b42752ebbe1",
+      "integrity_verified": true,
+      "extracted": true
+    },
+    {
+      "module": "qtsvg",
+      "url": "https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6121/qt6_6121_msvc2022_64/qt.qt6.6121.win64_msvc2022_64/6.12.1-0-202611180427qtsvg-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z",
+      "bytes": 690396,
+      "official_sha1": "20e1dfde74c5b4dd0e72052ede6df94ae640621d",
+      "sha256": "a45551f4e5876ad1b2cd8d969967f78f5040f3c31cf9991892a3da130b8ee739",
+      "integrity_verified": true,
+      "extracted": true
+    },
+    {
+      "module": "qttools",
+      "url": "https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6121/qt6_6121_msvc2022_64/qt.qt6.6121.win64_msvc2022_64/6.12.1-0-202611180427qttools-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z",
+      "bytes": 27361239,
+      "official_sha1": "c33fda0a7005ffae3a6b725fac1cc19a13df2dd0",
+      "sha256": "38870d9905d612d6801d2b2e0d2a1e48dc84a641f0674ee7106df3a80f820215",
+      "integrity_verified": true,
+      "extracted": true
+    },
+    {
+      "module": "qtshadertools",
+      "url": "https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6121/qt6_6121_msvc2022_64/qt.qt6.6121.addons.qtshadertools.win64_msvc2022_64/6.12.1-0-202611180427qtshadertools-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z",
+      "bytes": 3361475,
+      "official_sha1": "d0836af8d223ab30d7476c14b4edda3bbb05c4e1",
+      "sha256": "3786e83a79860aa5974384466d6245e4a14651b0f2bf8ceeef95f48f92e8df27",
+      "integrity_verified": true,
+      "extracted": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "passed": false,
+  "errors": [
+    "El reinicio perdió cues/ganancia"
+  ],
+  "source": "Native Windows physical output, labeled synthetic fixture",
+  "evidence": [
+    {
+      "action": "initial",
+      "pid": 39620,
+      "cue": 21248,
+      "position": 22016.0,
+      "diagnostics": {
+        "block_ms": 5.804988662131519,
+        "requested_latency": "low",
+        "reported_output_ms": 23.49206349206349,
+        "cpu_load": 0.10008917659170664,
+        "callback_p95_ms": 0.9726500138640404,
+        "callback_max_ms": 2.031399984844029,
+        "underflows": 0,
+        "execution_mode": "process",
+        "worker_pid": 39620
+      }
+    },
+    {
+      "action": "stop",
+      "exitcode": 0,
+      "seconds": 0.17199999996228144
+    }
+  ],
+  "elapsed_seconds": 5.85899999999674
+}

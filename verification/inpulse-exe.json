@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "errors": [],
+  "underflows_total": 0,
+  "playback_callbacks": 106,
+  "sample_rate": 44100,
+  "bpm": {
+    "A": 120.18531976744185,
+    "B": 120.18531976744185
+  },
+  "beat_counts": {
+    "A": 15,
+    "B": 16
+  },
+  "sync_at_audio_block_start": {
+    "target": "B",
+    "target_position": 56258.0,
+    "master_position": 92610.0,
+    "target_phase": 0.18323037790697674,
+    "master_phase": 0.18323037790697674,
+    "target_pitch": 1.0,
+    "target_bpm": 120.18531976744185,
+    "master_pitch": 1.0,
+    "master_bpm": 120.18531976744185
+  },
+  "pad_states_exercised": [
+    {
+      "stage": 0,
+      "active": []
+    },
+    {
+      "stage": 1,
+      "active": [
+        "delay"
+      ]
+    },
+    {
+      "stage": 2,
+      "active": [
+        "reverb"
+      ]
+    },
+    {
+      "stage": 3,
+      "active": [
+        "lpf"
+      ]
+    },
+    {
+      "stage": 4,
+      "active": [
+        "hpf"
+      ]
+    },
+    {
+      "stage": 5,
+      "active": []
+    },
+    {
+      "stage": 6,
+      "active": [
+        "delay",
+        "reverb"
+      ]
+    }
+  ],
+  "hotcue_frames": {
+    "A": [
+      92610,
+      96706,
+      119234,
+      131522,
+      145858,
+      106946,
+      120258,
+      133570
+    ],
+    "B": [
+      56007,
+      60354,
+      82882,
+      95170,
+      109506,
+      123842,
+      137154,
+      150466
+    ]
+  },
+  "central_fx_count": 4,
+  "fx_depth_b": 0.0,
+  "snapshot_seconds": 0.7198185941043084,
+  "snapshot_peak": 0.01613950915634632,
+  "window": [
+    1280,
+    720
+  ],
+  "screenshot": "D:\\PROJECTS\\VIRTUALIADJ\\verification\\inpulse-exe.png",
+  "elapsed_seconds": 35.84399999998277
+}

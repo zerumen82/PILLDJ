@@ -1,0 +1,420 @@
+{
+  "passed": true,
+  "errors": [],
+  "application": "PILLDJ",
+  "version": "0.0.0.0",
+  "visible_version": "v0.0.0.0",
+  "source": "Python/PyQt native Windows",
+  "fixture_directory": "D:\\PROJECTS\\PILLDJ\\verification\\process-banks-debug-files",
+  "audio_device": "Altavoces (Realtek(R) Audio)",
+  "physical_channels": 2,
+  "sample_rate": 44100,
+  "playback_callbacks": 1004,
+  "underflows": 0,
+  "audio_diagnostics": {
+    "block_ms": 5.804988662131519,
+    "requested_latency": "low",
+    "reported_output_ms": 23.49206349206349,
+    "cpu_load": 0.1487614357376816,
+    "callback_p95_ms": 1.2729000154649839,
+    "callback_max_ms": 2.2536999895237386,
+    "underflows": 0,
+    "execution_mode": "process",
+    "worker_pid": 40828
+  },
+  "snapshot_seconds": 1.689251700680272,
+  "snapshot_peak": 0.020799607656894578,
+  "bpm": {
+    "A": 120.18531976744185,
+    "B": 120.18531976744185
+  },
+  "window": [
+    1920,
+    1009
+  ],
+  "window_maximized": true,
+  "available_screen": [
+    1920,
+    1032
+  ],
+  "control_geometry": {
+    "A": {
+      "play": [
+        51,
+        51
+      ],
+      "cue": [
+        51,
+        51
+      ],
+      "pad_height": 44,
+      "font_pt": 10
+    },
+    "B": {
+      "play": [
+        51,
+        51
+      ],
+      "cue": [
+        51,
+        51
+      ],
+      "pad_height": 44,
+      "font_pt": 10
+    }
+  },
+  "layout": {
+    "jog_a_x": 23,
+    "jog_b_x": 1567,
+    "pitch_a_x": 723,
+    "pitch_b_x": 1170,
+    "waveform_a_y": 29,
+    "waveform_b_y": 74
+  },
+  "icon_available": true,
+  "fx_assignments": [
+    "flanger",
+    "reverb",
+    "lpf",
+    "hpf"
+  ],
+  "cue_colors": [
+    "bank_loop",
+    "bank_loop",
+    "bank_loop",
+    "bank_loop",
+    "bank_loop",
+    "bank_loop",
+    "bank_loop",
+    "bank_loop"
+  ],
+  "banks": [
+    "hotcue",
+    "loop",
+    "slicer",
+    "sampler"
+  ],
+  "loop": {
+    "start": 22528.0,
+    "end": 44544.0,
+    "beats": 1
+  },
+  "observations": [
+    {
+      "bank": "hotcue",
+      "points": 16
+    },
+    {
+      "control": "autoloop_push",
+      "beats": 32,
+      "region": [
+        22528.0,
+        728064.0
+      ]
+    },
+    {
+      "control": "autoloop_resize",
+      "region": {
+        "start": 22528.0,
+        "end": 44544.0,
+        "beats": 1
+      }
+    },
+    {
+      "bank": "loop_roll",
+      "region": [
+        22528.0,
+        44544.0
+      ],
+      "timeline": 89344.0
+    },
+    {
+      "stage": "slicer_press",
+      "position": 23552.0,
+      "windows": 8,
+      "playing": true,
+      "enabled": true
+    },
+    {
+      "bank": "slicer",
+      "slot": 2,
+      "timeline": 50688.0
+    },
+    {
+      "bank": "sampler",
+      "active_slots": [
+        0
+      ],
+      "master_peak": 0.009999693371355534
+    },
+    {
+      "control": "direct_fx_selector",
+      "slot": 0,
+      "effect": "flanger",
+      "depth": 1.0
+    }
+  ],
+  "lighting": {
+    "audio_stream_running": false,
+    "autoloop_32": {
+      "beats": 32.0,
+      "region": [
+        22528.0,
+        728064.0
+      ]
+    },
+    "autoloop_screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\process-banks-debug-autoloop-32.png",
+    "loop": [
+      "active",
+      "ready",
+      "ready",
+      "ready",
+      "ready",
+      "ready",
+      "ready",
+      "ready"
+    ],
+    "slicer_active": [
+      "ready",
+      "ready",
+      "active",
+      "ready",
+      "ready",
+      "ready",
+      "ready",
+      "ready"
+    ],
+    "loop_slicer_screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\process-banks-debug-loop-slicer.png",
+    "slicer_ready": [
+      "ready",
+      "ready",
+      "ready",
+      "ready",
+      "ready",
+      "ready",
+      "ready",
+      "ready"
+    ],
+    "slicer_ready_screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\process-banks-debug-slicer-ready.png",
+    "slicer_paused": [
+      "backlit",
+      "backlit",
+      "backlit",
+      "backlit",
+      "backlit",
+      "backlit",
+      "backlit",
+      "backlit"
+    ],
+    "slicer_paused_screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\process-banks-debug-slicer-paused.png",
+    "sampler_ready": [
+      "ready",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off"
+    ],
+    "sampler_active": [
+      "active",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off"
+    ],
+    "sampler_buffer_peak": 0.009998413734138012,
+    "sampler_screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\process-banks-debug-sampler-active.png",
+    "sampler_stopped": [
+      "ready",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off"
+    ]
+  },
+  "eq_layout": {
+    "four_band": {
+      "physical_knobs": 8,
+      "positions": [
+        [
+          825,
+          236,
+          56,
+          56
+        ],
+        [
+          825,
+          334,
+          56,
+          56
+        ],
+        [
+          825,
+          433,
+          56,
+          56
+        ],
+        [
+          825,
+          531,
+          56,
+          56
+        ],
+        [
+          1040,
+          236,
+          56,
+          56
+        ],
+        [
+          1040,
+          334,
+          56,
+          56
+        ],
+        [
+          1040,
+          433,
+          56,
+          56
+        ],
+        [
+          1040,
+          531,
+          56,
+          56
+        ]
+      ],
+      "screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\process-banks-debug-eq-four_band.png"
+    },
+    "isolator": {
+      "physical_knobs": 8,
+      "positions": [
+        [
+          825,
+          236,
+          56,
+          56
+        ],
+        [
+          825,
+          334,
+          56,
+          56
+        ],
+        [
+          825,
+          433,
+          56,
+          56
+        ],
+        [
+          825,
+          531,
+          56,
+          56
+        ],
+        [
+          1040,
+          236,
+          56,
+          56
+        ],
+        [
+          1040,
+          334,
+          56,
+          56
+        ],
+        [
+          1040,
+          433,
+          56,
+          56
+        ],
+        [
+          1040,
+          531,
+          56,
+          56
+        ]
+      ],
+      "screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\process-banks-debug-eq-isolator.png"
+    },
+    "traditional": {
+      "physical_knobs": 8,
+      "positions": [
+        [
+          825,
+          236,
+          56,
+          56
+        ],
+        [
+          825,
+          334,
+          56,
+          56
+        ],
+        [
+          825,
+          433,
+          56,
+          56
+        ],
+        [
+          825,
+          531,
+          56,
+          56
+        ],
+        [
+          1040,
+          236,
+          56,
+          56
+        ],
+        [
+          1040,
+          334,
+          56,
+          56
+        ],
+        [
+          1040,
+          433,
+          56,
+          56
+        ],
+        [
+          1040,
+          531,
+          56,
+          56
+        ]
+      ],
+      "screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\process-banks-debug-eq-traditional.png"
+    }
+  },
+  "library_rows": 3,
+  "file_actions": [
+    "add_files",
+    "add_folder",
+    "browse",
+    "analyze",
+    "mix",
+    "load_A",
+    "load_B",
+    "exit"
+  ],
+  "screenshot": "D:\\PROJECTS\\PILLDJ\\verification\\process-banks-debug.png",
+  "elapsed_seconds": 35.76600000000326
+}

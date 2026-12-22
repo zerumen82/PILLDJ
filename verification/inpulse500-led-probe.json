@@ -1,0 +1,30 @@
+{
+  "port": "DJControl Inpulse 500 1",
+  "sent": [
+    [
+      144,
+      20,
+      127
+    ],
+    [
+      144,
+      21,
+      127
+    ],
+    [
+      144,
+      22,
+      127
+    ],
+    [
+      144,
+      23,
+      127
+    ]
+  ],
+  "physical_confirmation": {
+    "confirmed": true,
+    "source": "user",
+    "answer": "Sí, se encienden y he pulsado los cuatro."
+  }
+}

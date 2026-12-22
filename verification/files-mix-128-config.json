@@ -1,0 +1,11 @@
+{
+  "analysis": {
+    "max_seconds": 24.0
+  },
+  "performance": {
+    "cue_directory": "looproll-autoloop-verification-cues"
+  },
+  "audio": {
+    "block_size": 128
+  }
+}

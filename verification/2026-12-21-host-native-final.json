@@ -1,0 +1,208 @@
+{
+  "passed": true,
+  "source": "Windows standalone host, physical audio, labeled QA fixture",
+  "midi_ports_opened": false,
+  "errors": [],
+  "host_pid": 39516,
+  "hello": {
+    "version": 1,
+    "session_id": "b726ecf53797469a865e7e751e790489",
+    "request_id": "6f84d185cf63440bbf060bc674b49cc6",
+    "kind": "result",
+    "payload": {
+      "name": "PILLDJ",
+      "app_version": "0.0.0.0",
+      "host_mode": "standalone",
+      "independent_midi_actions": [
+        "autoloop_step",
+        "autoloop_toggle",
+        "crossfade",
+        "cue",
+        "eq_high",
+        "eq_low",
+        "eq_mid",
+        "gain",
+        "pitch",
+        "play_pause",
+        "sync",
+        "volume"
+      ],
+      "commands": [
+        "get_state",
+        "get_waveform",
+        "hello",
+        "load_track",
+        "set_control",
+        "transport"
+      ],
+      "applied_ack": false,
+      "protocol_limits": {
+        "max_message_bytes": 1048576,
+        "read_chunk_bytes": 65536,
+        "max_depth": 24,
+        "identifier_characters": 128
+      },
+      "request_history_size": 128,
+      "control_ranges": {
+        "gain": [
+          0,
+          1
+        ],
+        "low": [
+          0,
+          1
+        ],
+        "mid": [
+          0,
+          1
+        ],
+        "high": [
+          0,
+          1
+        ],
+        "volume": [
+          0,
+          2.0
+        ],
+        "pitch": [
+          -12.0,
+          12.0
+        ]
+      }
+    }
+  },
+  "before_disconnect": {
+    "closed": false,
+    "audio": {
+      "running": true,
+      "sample_rate": 44100,
+      "block_size": 256,
+      "last_error": ""
+    },
+    "decks": {
+      "A": {
+        "track_id": "e0ff23cb311245588380fb6d0563300f",
+        "generation": 1,
+        "filename": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-ipc-native-final-files\\deck-A.wav",
+        "duration_seconds": 20.0,
+        "requested_playing": true,
+        "rendered_playing": true,
+        "position_seconds": 0.313469387755102,
+        "rms": 0.0007070014253258705,
+        "bpm": null,
+        "requested_controls": {
+          "gain_db": 0.0,
+          "volume": 1.0,
+          "pitch": 0.0,
+          "eq_mode": "traditional",
+          "knobs": {}
+        },
+        "load": {
+          "generation": 1,
+          "phase": "analyzing",
+          "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-ipc-native-final-files\\deck-A.wav",
+          "error": null
+        }
+      },
+      "B": {
+        "track_id": null,
+        "generation": null,
+        "filename": "",
+        "duration_seconds": 0.0,
+        "requested_playing": false,
+        "rendered_playing": null,
+        "position_seconds": null,
+        "rms": null,
+        "bpm": null,
+        "requested_controls": {
+          "gain_db": 0.0,
+          "volume": 1.0,
+          "pitch": 0.0,
+          "eq_mode": "traditional",
+          "knobs": {}
+        },
+        "load": {
+          "generation": 0,
+          "phase": "idle",
+          "path": "",
+          "error": null
+        }
+      }
+    }
+  },
+  "child_processes": [
+    {
+      "ProcessId": 22964,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\INdaHouse\\AppData\\Local\\Programs\\Python\\Python311\\python.exe\" \"-c\" \"from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=39516, pipe_handle=1824)\" \"--multiprocessing-fork\""
+    },
+    {
+      "ProcessId": 34244,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\INdaHouse\\AppData\\Local\\Programs\\Python\\Python311\\python.exe\" \"-c\" \"from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=39516, pipe_handle=1344)\" \"--multiprocessing-fork\""
+    }
+  ],
+  "reattached_pid": 39516,
+  "after_client_exit": {
+    "closed": false,
+    "audio": {
+      "running": true,
+      "sample_rate": 44100,
+      "block_size": 256,
+      "last_error": ""
+    },
+    "decks": {
+      "A": {
+        "track_id": "e0ff23cb311245588380fb6d0563300f",
+        "generation": 1,
+        "filename": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-ipc-native-final-files\\deck-A.wav",
+        "duration_seconds": 20.0,
+        "requested_playing": true,
+        "rendered_playing": true,
+        "position_seconds": 1.364172335600907,
+        "rms": 0.0007138072396628559,
+        "bpm": null,
+        "requested_controls": {
+          "gain_db": 0.0,
+          "volume": 1.0,
+          "pitch": 0.0,
+          "eq_mode": "traditional",
+          "knobs": {}
+        },
+        "load": {
+          "generation": 1,
+          "phase": "analyzing",
+          "path": "D:\\PROJECTS\\PILLDJ\\verification\\2026-12-21-ipc-native-final-files\\deck-A.wav",
+          "error": null
+        }
+      },
+      "B": {
+        "track_id": null,
+        "generation": null,
+        "filename": "",
+        "duration_seconds": 0.0,
+        "requested_playing": false,
+        "rendered_playing": null,
+        "position_seconds": null,
+        "rms": null,
+        "bpm": null,
+        "requested_controls": {
+          "gain_db": 0.0,
+          "volume": 1.0,
+          "pitch": 0.0,
+          "eq_mode": "traditional",
+          "knobs": {}
+        },
+        "load": {
+          "generation": 0,
+          "phase": "idle",
+          "path": "",
+          "error": null
+        }
+      }
+    }
+  },
+  "host_exitcode": 0,
+  "children_exited": true,
+  "stop_seconds": 0.282091400003992
+}

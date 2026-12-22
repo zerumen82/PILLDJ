@@ -1,0 +1,27 @@
+{
+  "index": 16,
+  "device": {
+    "name": "Altavoces (DJControl Inpulse 500)",
+    "index": 16,
+    "hostapi": 2,
+    "max_input_channels": 0,
+    "max_output_channels": 4,
+    "default_low_input_latency": 0.0,
+    "default_low_output_latency": 0.003,
+    "default_high_input_latency": 0.0,
+    "default_high_output_latency": 0.01,
+    "default_samplerate": 44100.0
+  },
+  "hostapi": {
+    "name": "Windows WASAPI",
+    "devices": [
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "default_input_device": 18,
+    "default_output_device": 16
+  }
+}

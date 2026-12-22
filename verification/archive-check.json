@@ -1,0 +1,31 @@
+{
+  "code_matches": {
+    "main": true,
+    "audio.deck": true,
+    "audio.effects": true,
+    "audio.engine": true,
+    "audio.mixer": true,
+    "controllers.hid_handler": true,
+    "controllers.manager": true,
+    "controllers.midi_handler": true,
+    "ui.jog_wheel": true,
+    "ui.layout": true,
+    "ui.main_window": true,
+    "ui.power_meters": true,
+    "ui.skins": true,
+    "ui.waveform": true,
+    "utils.analysis": true,
+    "utils.config": true,
+    "utils.logging_setup": true,
+    "utils.verification": true
+  },
+  "unused_source_not_bundled": [
+    "utils.bpm"
+  ],
+  "all_bundled_app_code_matches": true,
+  "midi_backend_present": true,
+  "config_matches": true,
+  "mapping_matches": true,
+  "exe_bytes": 142068262,
+  "exe_sha256": "5211fe930e0cdd7918006d26f02a1d7225139c615de73d0b334de2375abfc01b"
+}

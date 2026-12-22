@@ -1,0 +1,2 @@
+{"seconds": 54.875, "source": "midi:DJControl Inpulse 500 0", "bytes": [144, 23, 127], "message": {"type": "note_on", "time": 0, "note": 23, "velocity": 127, "channel": 0}}
+{"seconds": 55.14100000000326, "source": "midi:DJControl Inpulse 500 0", "bytes": [144, 23, 0], "message": {"type": "note_on", "time": 0, "note": 23, "velocity": 0, "channel": 0}}

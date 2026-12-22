@@ -1,0 +1,31 @@
+{
+  "project": "PILLDJ",
+  "canonical_root": "D:\\PROJECTS\\PILLDJ",
+  "exe": "dist/PILLDJ.exe",
+  "exe_sha256": "318026b79ebc74824915f5786a8a9565bb48ebcdba55dd9fcc4c739add353b07",
+  "exe_bytes": 142156381,
+  "windows_identity": {
+    "ProductName": "PILLDJ",
+    "FileDescription": "PILLDJ",
+    "OriginalFilename": "PILLDJ.exe",
+    "FileVersion": "0.0.0.0"
+  },
+  "tests_passed": 86,
+  "runtime_report": "pilldj-console.json",
+  "runtime_passed": true,
+  "native_window": [
+    1280,
+    720
+  ],
+  "runtime_callbacks": 108,
+  "runtime_underflows": 0,
+  "stems_report": "pilldj-stems.json",
+  "stems_passed": true,
+  "stems_callbacks": 87,
+  "stems_underflows": 0,
+  "fresh_worker_device": "cuda",
+  "data_migration_files": 46,
+  "data_migration_bytes": 151898507,
+  "legacy_compatibility_root": "D:\\PROJECTS\\VIRTUALIADJ",
+  "independent_review": "pending"
+}

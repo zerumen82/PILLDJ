@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "errors": [],
+  "audio_device": "1",
+  "sample_rate": 44100,
+  "block_size": 1024,
+  "callbacks_during_playback": 86,
+  "underflows_during_playback": 0,
+  "underflows_during_analysis": 0,
+  "bpm_from_fixture": 120.18531976744185,
+  "dominant_note": "Nota: A",
+  "waveform_points": 1000,
+  "captured_peak": 0.013514547608792782,
+  "snapshots_wav": "D:\\PROJECTS\\VIRTUALIADJ\\verification\\neon-exe_snapshots.wav",
+  "snapshots_seconds": 0.7430385487528345,
+  "fixture_wav": "D:\\PROJECTS\\VIRTUALIADJ\\verification\\neon-exe_input.wav",
+  "screenshot": "D:\\PROJECTS\\VIRTUALIADJ\\verification\\neon-exe.png",
+  "mapping_json_in_runtime": true,
+  "midi_backend_importable": true,
+  "hardware_controllers_verified": false,
+  "eq_modes_available": [
+    "traditional",
+    "isolator",
+    "four_band"
+  ],
+  "mixer_curve": "equal_power",
+  "library_rows": 1,
+  "theme_bundled": true,
+  "elapsed_seconds": 34.5
+}

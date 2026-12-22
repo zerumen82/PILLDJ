@@ -1,0 +1,34 @@
+{
+  "pyqt": "6.11.0",
+  "qt_binding_build": "6.11.0",
+  "qt_runtime": "6.11.2",
+  "qt_paths": {
+    "PrefixPath": {
+      "path": "D:/PROJECTS/PILLDJ/venv/Lib/site-packages/PyQt6/Qt6",
+      "exists": true
+    },
+    "HeadersPath": {
+      "path": "D:/PROJECTS/PILLDJ/venv/Lib/site-packages/PyQt6/Qt6/include",
+      "exists": false
+    },
+    "LibrariesPath": {
+      "path": "D:/PROJECTS/PILLDJ/venv/Lib/site-packages/PyQt6/Qt6/lib",
+      "exists": false
+    },
+    "QmlImportsPath": {
+      "path": "D:/PROJECTS/PILLDJ/venv/Lib/site-packages/PyQt6/Qt6/qml",
+      "exists": true
+    }
+  },
+  "qt_cpp_import_libraries": [],
+  "path_tools": {
+    "cmake": "C:\\Program Files\\CMake\\bin\\cmake.EXE",
+    "cargo": "C:\\Users\\INdaHouse\\.cargo\\bin\\cargo.EXE",
+    "rustc": "C:\\Users\\INdaHouse\\.cargo\\bin\\rustc.EXE",
+    "qmake": null,
+    "qml": null,
+    "qtpaths": null,
+    "ninja": null,
+    "cl": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "htdemucs",
+  "model_checksums": {
+    "955717e8-8726e21a.th": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4"
+  },
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 3060 Ti",
+  "torch": "2.7.1+cu126",
+  "sources": [
+    "drums",
+    "bass",
+    "other",
+    "vocals"
+  ],
+  "elapsed_seconds": 0.9689999999827705
+}

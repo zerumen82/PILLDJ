@@ -1,0 +1,44 @@
+[
+  {
+    "case": "valid",
+    "returncode": 0,
+    "completed": true,
+    "error": null,
+    "stderr": ""
+  },
+  {
+    "case": "float_version",
+    "returncode": 0,
+    "completed": true,
+    "error": null,
+    "stderr": ""
+  },
+  {
+    "case": "exp_version",
+    "returncode": 0,
+    "completed": true,
+    "error": null,
+    "stderr": ""
+  },
+  {
+    "case": "lf_request_id",
+    "returncode": 1,
+    "completed": false,
+    "error": "Respuesta de otra petici\u00c3\u00b3n/sesi\u00c3\u00b3n/clase",
+    "stderr": ""
+  },
+  {
+    "case": "lone_surrogate_payload",
+    "returncode": 1,
+    "completed": false,
+    "error": "JSON/UTF-8 inv\u00c3\u00a1lido, duplicado o fuera de l\u00c3\u00admite",
+    "stderr": ""
+  },
+  {
+    "case": "duplicate_payload",
+    "returncode": 1,
+    "completed": false,
+    "error": "JSON/UTF-8 inv\u00c3\u00a1lido, duplicado o fuera de l\u00c3\u00admite",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "manifest": "C:\\Users\\INdaHouse\\AppData\\Local\\VIRTUALIADJ\\stems\\cache\\fdee9e480cd5b28859c3fefc122a8754e11a8c5182c7c4442660bef30fb558b0\\manifest.json",
+    "device": "cuda",
+    "elapsed_seconds": 3.672000000020489,
+    "peak_gpu_bytes": 577916416,
+    "file_sha256": {
+      "drums": "74bae85c80cfe513675e40cc2b41a3efd1ca2aabf03bfc9c089f3d63f7d5a736",
+      "bass": "2389b0b4f3788690655949df3952148702584b810fc23291169569fb51fb8c83",
+      "other": "ccb2411a1f5636d6c224423ac0d21b434dc97a6167e6f3ddd5b9b627864ef533",
+      "vocals": "ed26ab4bcd8693c6d02c31a6ae852811e8c031e8a2f8f6973796b2e6d234cb01"
+    },
+    "source": "D:\\PROJECTS\\VIRTUALIADJ\\verification\\stems-exe-fresh_input.wav"
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "passed": false,
+  "errors": [
+    "El coste p95 del callback no deja margen al bloque",
+    "Carga de audio sin margen suficiente"
+  ],
+  "source": "Native Windows Qt, physical output, labeled synthetic fixtures",
+  "audio": {
+    "block_ms": 5.804988662131519,
+    "requested_latency": "low",
+    "reported_output_ms": 23.49206349206349,
+    "cpu_load": 2.483421455218103,
+    "callback_p95_ms": 17.94242500909604,
+    "callback_max_ms": 26.61250001983717,
+    "underflows": 0
+  },
+  "callbacks": 636,
+  "underflows": 0,
+  "snapshot_seconds": 2.2407256235827666,
+  "snapshot_peak": 0.010261121393212202,
+  "mix_order": [
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-native-gil-files\\analysis-C.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-native-gil-files\\deck-A.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-native-gil-files\\deck-B.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-native-gil-files\\deck-A.wav"
+  ],
+  "persisted_order": [
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-native-gil-files\\analysis-C.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-native-gil-files\\deck-A.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-native-gil-files\\deck-B.wav",
+    "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-native-gil-files\\deck-A.wav"
+  ],
+  "analyzed_features": {
+    "bpm": 120.18531976744185,
+    "key": "C#",
+    "beat_times": [
+      0.5108390022675737,
+      1.0100680272108844,
+      1.509297052154195,
+      2.0085260770975055,
+      2.5193650793650795,
+      3.01859410430839,
+      3.517823129251701,
+      4.017052154195011,
+      4.516281179138322,
+      5.015510204081632,
+      5.5147392290249435,
+      6.013968253968254,
+      6.513197278911565,
+      7.012426303854875,
+      7.511655328798186,
+      8.010884353741497,
+      8.510113378684807,
+      9.009342403628118,
+      9.508571428571429,
+      10.019410430839002,
+      10.518639455782314,
+      11.017868480725623,
+      11.517097505668934,
+      12.016326530612245,
+      12.515555555555556,
+      13.014784580498866,
+      13.514013605442177,
+      14.013242630385488,
+      14.512471655328799,
+      15.011700680272108,
+      15.51092970521542,
+      16.01015873015873,
+      16.50938775510204,
+      17.00861678004535,
+      17.519455782312924,
+      18.018684807256236,
+      18.517913832199547,
+      19.017142857142858,
+      19.51637188208617
+    ],
+    "analyzed_seconds": 20.0
+  },
+  "loaded_deck_b": "D:\\PROJECTS\\PILLDJ\\verification\\files-mix-native-gil-files\\analysis-C.wav",
+  "cache_load_seconds": 1.8589999999967404,
+  "window": [
+    1920,
+    1129
+  ],
+  "window_maximized": true,
+  "ui_timer_p95_ms": 32.00000000651926,
+  "elapsed_seconds": 24.82800000003772
+}

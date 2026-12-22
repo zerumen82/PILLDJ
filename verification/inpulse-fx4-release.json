@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "observed_velocities": [
+    0,
+    127
+  ],
+  "events": 2,
+  "input": "DJControl Inpulse 500 0",
+  "capture": "verification\\inpulse-fx4-release.jsonl"
+}

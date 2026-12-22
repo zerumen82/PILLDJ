@@ -1,0 +1,55 @@
+QMainWindow, QWidget#Console { background: @background@; color: @text@; }
+QLabel { color:@text@; background:transparent; border:none; }
+QLabel#Muted {color:@muted@; font-size:@secondary_font_px@px;}
+QLabel#Brand {font-size:@brand_font_px@px; font-weight:700; font-style:normal; letter-spacing:@brand_tracking_px@px; color:@accent_a@; padding:3px;}
+QLabel#Version {font-family:@display_font_family@;font-size:@secondary_font_px@px;color:@muted@;letter-spacing:1px;}
+QLabel#EqLegend {font-size:@engraving_px@px;font-weight:700;letter-spacing:1px;}
+QLabel#EqLegend[deckName="A"] {color:@accent_a@;}
+QLabel#EqLegend[deckName="B"] {color:@accent_b@;}
+QLabel#TrackTitle, QLabel#Display {
+ background:qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 @shadow@,stop:0.15 @screen@,stop:1 @panel@);
+ border-top:1px solid @metal_dark@;border-left:1px solid @shadow@;border-right:1px solid @metal_mid@;border-bottom:1px solid @metal_mid@;
+ border-radius:5px;padding:5px;font-family:@display_font_family@;
+}
+QLabel#Bpm {font-family:@display_font_family@;font-size:26px;font-weight:bold;}
+QFrame#DeckA QLabel#Bpm {color:@accent_a@;}
+QFrame#DeckB QLabel#Bpm {color:@accent_b@;}
+QLabel#DeckMarkA {color:@accent_a@;font-size:17px;font-weight:bold;}
+QLabel#DeckMarkB {color:@accent_b@;font-size:17px;font-weight:bold;}
+QPushButton, QToolButton {background:transparent;border:none;padding:0px;min-height:28px;color:@text@;}
+QPushButton:disabled {color:@muted@;}
+QComboBox,QLineEdit {
+ color:@text@;font-family:@display_font_family@;background:qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 @shadow@,stop:1 @panel@);
+ border:1px solid @metal_mid@;border-top-color:@shadow@;border-radius:4px;padding:3px;min-height:19px;
+}
+QComboBox::drop-down {width:14px;border:none;border-left:1px solid @metal_dark@;}
+QComboBox QAbstractItemView {background:@screen@;color:@text@;selection-background-color:@line@;}
+QLineEdit:focus,QComboBox:focus {border-color:@accent_a@;}
+QSlider {background:transparent;min-width:28px;}
+QSlider::groove:horizontal {height:7px;background:@shadow@;border:1px solid @metal_mid@;border-radius:3px;}
+QSlider::handle:horizontal {width:24px;margin:-8px 0px;border-radius:2px;}
+QSlider::groove:vertical {width:6px;background:@shadow@;border:1px solid @metal_mid@;border-radius:3px;}
+QSlider::handle:vertical {height:18px;margin:0px -9px;border-radius:2px;}
+QTableView {background:@screen@;alternate-background-color:@panel@;color:@text@;border:1px solid @metal_dark@;selection-background-color:@line@;gridline-color:@panel@;font-family:@display_font_family@;}
+QTableView::item {border-bottom:1px solid @panel@;border-left:2px solid transparent;padding:3px;}
+QTableView::item:selected {color:@accent_a@;background:@raised@;border-left:2px solid @accent_a@;}
+QHeaderView::section {background:@screen@;color:@muted@;border:none;border-bottom:1px solid @metal_mid@;padding:4px;font-size:10px;letter-spacing:1px;}
+QSplitter::handle {background:@shadow@;height:4px;}
+QScrollArea {border:none;background:transparent;}
+QTabWidget::pane {border:1px solid @metal_mid@;background:@panel@;}
+QTabBar::tab {background:@screen@;color:@muted@;padding:7px 12px;border:1px solid @metal_mid@;}
+QTabBar::tab:selected {background:@raised@;color:@accent_a@;border-bottom:2px solid @accent_a@;}
+QMenuBar,QMenu,QStatusBar,QDialog {background:@background@;color:@muted@;}
+QMenu::item {padding:6px 15px;}
+QMenu::item:selected {background:@raised@;color:@accent_a@;}
+QCheckBox {background:transparent;color:@text@;spacing:7px;}
+QCheckBox::indicator {width:22px;height:12px;border:1px solid @metal_mid@;border-radius:4px;background:@screen@;}
+QCheckBox::indicator:checked {background:@accent_a@;border-color:@text@;}
+QScrollBar:vertical {background:@screen@;width:10px;}
+QScrollBar::handle:vertical {background:@metal_mid@;border:2px solid @screen@;border-radius:4px;min-height:24px;}
+QToolTip {background:@screen@;color:@text@;border:1px solid @metal_mid@;padding:5px;}
+
+QComboBox#FxAssignment {font-family:@font_family@;font-size:@fx_assignment_font_px@px;min-height:20px;padding:2px 3px;color:@text@;}
+
+QComboBox#FxAssignment::drop-down {width:15px;border-left:1px solid @metal_dark@;}
+QComboBox#FxAssignment::down-arrow {image:url("@fx_chevron@");width:10px;height:7px;}

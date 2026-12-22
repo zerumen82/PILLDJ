@@ -1,0 +1,29 @@
+{
+  "model": "htdemucs",
+  "model_checksums": {
+    "955717e8-8726e21a.th": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4"
+  },
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 3060 Ti",
+  "torch": "2.7.1+cu126",
+  "sources": [
+    "drums",
+    "bass",
+    "other",
+    "vocals"
+  ],
+  "source": "D:\\PROJECTS\\VIRTUALIADJ\\verification\\neon-dual-A.wav",
+  "source_sha256": "b167ae8c2ac97dc7efa71cc10e87289e626c57e5c58d0a74206e949a41aecd70",
+  "sample_rate": 44100,
+  "frames": 352800,
+  "files": {
+    "drums": "drums.wav",
+    "bass": "bass.wav",
+    "other": "other.wav",
+    "vocals": "vocals.wav"
+  },
+  "reconstruction_max_error": 2.7939677238464355e-09,
+  "mixture_consistency": "residual_to_other",
+  "peak_gpu_bytes": 577916416,
+  "elapsed_seconds": 5.35899999999674
+}

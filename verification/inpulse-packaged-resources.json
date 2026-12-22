@@ -1,0 +1,27 @@
+{
+  "catalog": [
+    "delay",
+    "reverb",
+    "lpf",
+    "hpf",
+    "flanger",
+    "tremolo",
+    "gate",
+    "crusher"
+  ],
+  "fx_assignments": [
+    "delay",
+    "reverb",
+    "lpf",
+    "hpf"
+  ],
+  "profile_verified": true,
+  "enabled_bindings": 43,
+  "pending_bindings": 27,
+  "preferred_outputs": [
+    {
+      "device_contains": "DJControl Inpulse 500",
+      "hostapi_contains": "Windows WASAPI"
+    }
+  ]
+}

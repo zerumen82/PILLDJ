@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "errors": [],
+  "source": "Native Windows physical output, labeled synthetic fixture",
+  "evidence": [
+    {
+      "action": "initial",
+      "pid": 26284,
+      "cue": 21248,
+      "position": 22016.0,
+      "diagnostics": {
+        "block_ms": 5.804988662131519,
+        "requested_latency": "low",
+        "reported_output_ms": 23.49206349206349,
+        "cpu_load": 0.0856875059876851,
+        "callback_p95_ms": 0.8000749949133024,
+        "callback_max_ms": 1.3211999903433025,
+        "ipc_to_callback_p95_ms": 7.984699972439557,
+        "underflows": 0,
+        "execution_mode": "process",
+        "worker_pid": 26284
+      }
+    },
+    {
+      "action": "stop",
+      "exitcode": 0,
+      "seconds": 0.14100000000325963
+    },
+    {
+      "action": "restarted",
+      "pid": 39756,
+      "position": 43776.0,
+      "cue": 21248
+    },
+    {
+      "action": "parent_interpreter_stall",
+      "seconds": 6.25,
+      "callbacks_before": 83
+    },
+    {
+      "action": "audio_survived_parent_stall",
+      "callbacks": 1160,
+      "diagnostics": {
+        "block_ms": 5.804988662131519,
+        "requested_latency": "low",
+        "reported_output_ms": 23.49206349206349,
+        "cpu_load": 0.07487497993926197,
+        "callback_p95_ms": 0.5247749795671552,
+        "callback_max_ms": 0.686999992467463,
+        "ipc_to_callback_p95_ms": null,
+        "underflows": 0,
+        "execution_mode": "process",
+        "worker_pid": 39756
+      }
+    },
+    {
+      "action": "crash_detected",
+      "error": "Comunicación con audio interrumpida: [WinError 232] Se está cerrando la canalización"
+    },
+    {
+      "action": "recovered",
+      "pid": 40224,
+      "diagnostics": {
+        "block_ms": 5.804988662131519,
+        "requested_latency": "low",
+        "reported_output_ms": 23.49206349206349,
+        "cpu_load": 0.018363402221571283,
+        "callback_p95_ms": 0.9262999519705772,
+        "callback_max_ms": 0.9262999519705772,
+        "ipc_to_callback_p95_ms": null,
+        "underflows": 0,
+        "execution_mode": "process",
+        "worker_pid": 40224
+      }
+    },
+    {
+      "action": "stop",
+      "exitcode": 0,
+      "seconds": 0.14000000001396984
+    },
+    {
+      "action": "invalid_device",
+      "error": "No output device matching 'PILLDJ nonexistent verification output'"
+    }
+  ],
+  "elapsed_seconds": 17.54699999996228
+}

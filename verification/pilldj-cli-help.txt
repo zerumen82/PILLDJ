@@ -1,0 +1,13 @@
+usage: main.py [-h]
+               [--verify REPORT.json | --verify-stems REPORT.json | --verify-fx REPORT.json]
+
+PILLDJ
+
+options:
+  -h, --help            show this help message and exit
+  --verify REPORT.json  Verificar UI/audio reales y guardar evidencia local
+  --verify-stems REPORT.json
+                        Verificar además separación local y EQ por fuentes
+                        reales
+  --verify-fx REPORT.json
+                        Verificar botonera FX y SYNC de dos decks

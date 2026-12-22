@@ -1,0 +1,11 @@
+{
+  "analysis": {
+    "max_seconds": 24.0
+  },
+  "performance": {
+    "cue_directory": "looproll-autoloop-verification-cues"
+  },
+  "audio": {
+    "python_switch_interval_seconds": 1E-05
+  }
+}

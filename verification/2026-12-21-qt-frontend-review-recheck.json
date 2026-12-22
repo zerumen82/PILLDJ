@@ -1,0 +1,31 @@
+{
+  "scope": "Frontend source recheck after first fixes",
+  "decision": "PENDING_RECHECK_AND_EVIDENCE",
+  "resolved_in_source": [
+    "state mailbox with one queued notification",
+    "library revision requery",
+    "single LibraryPanel reparented to overlay",
+    "invalid pads suppress default pressed highlight",
+    "overlay releases gestures",
+    "endpoint matches Python ASCII simple-name contract",
+    "oldRevision uses copied QJsonValue instead of dangling proxy"
+  ],
+  "remaining": [
+    {
+      "file": "frontend-qt/src/console_controller.cpp",
+      "finding": "A second press of same key after release-before-token is ignored because pending released gesture remains in hash. Need sequence/queue preserving both gesture pairs.",
+      "requires": "deterministic regression with delayed token"
+    },
+    {
+      "file": "frontend-qt/qml/DeckPanel.qml",
+      "finding": "Object.keys of QVariantMap produces sorted keys; inspected screenshot bank order HOT CUE/LOOP/SAMPLER/SLICER differs from approved HOT CUE/LOOP/SLICER/SAMPLER.",
+      "requires": "explicit configured order"
+    },
+    {
+      "file": "frontend-qt/src/wave_item.cpp",
+      "finding": "Current inspected capture shows blank waves. Fixture peak measured at 0.0107727 and direct scale leaves less than a pixel at overview height; confirm and improve display scaling using real data only.",
+      "requires": "wave evidence/render capture"
+    }
+  ],
+  "note": "New deterministic controller tests, successful UI/audio checks and clean lint/build still needed. This is not full frontend approval."
+}

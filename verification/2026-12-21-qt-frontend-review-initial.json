@@ -1,0 +1,57 @@
+{
+  "scope": "Independent frontend source review, before runtime integration",
+  "decision": "CHANGES_REQUESTED",
+  "codec_recheck": "CTest 1/1 green, 0.03 seconds; version lexical and identifier anchors fixed in reviewed source",
+  "issues": [
+    {
+      "priority": "P1",
+      "file": "frontend-qt/src/console_controller.cpp",
+      "finding": "ClientWorker emits an unbounded queued Qt state signal every refresh. Blocking UI accumulates old snapshots, which then replay; no latest-state mailbox/coalesced notification.",
+      "fix": "Bound/coalesce the state channel and test prolonged UI pause followed by current-state recovery."
+    },
+    {
+      "priority": "P1",
+      "file": "frontend-qt/src/console_controller.cpp",
+      "finding": "State revision changes during pending library query are lost: queryPending suppresses new request, later response accepted solely by equal query fields. Old revision has already been overwritten in m_state so no next requery is triggered.",
+      "fix": "Reconcile response revision against latest observed library revision and retry latest query; deterministic regression."
+    },
+    {
+      "priority": "P1",
+      "file": "frontend-qt/qml/Main.qml + LibraryPanel.qml",
+      "finding": "Two panels share backend.library model but maintain independent scope/search/selectedId. Opening overlay after selecting MIX below can show MIX rows under COLECCION label and wrong operations.",
+      "fix": "One library instance moved/enlarged, or one shared canonical presentation state."
+    },
+    {
+      "priority": "P2",
+      "file": "frontend-qt/qml/NeonButton.qml + DeckPanel.qml",
+      "finding": "Pad light ignores validity while physical button down: shared NeonButton lights accents unconditionally on down, including empty sampler/invalid loop/slicer press.",
+      "fix": "Gate pad pressed highlight on real valid gesture/rendered state, separate ordinary button feedback."
+    }
+  ],
+  "observations": [
+    "Opening library overlay within active window does not trigger onActiveChanged; ensure active gestures are released on modal navigation change.",
+    "Compile/runtime/UI/audio integration results still pending; no full frontend APPROVE.",
+    "Raw protocol QA report initially confirmed limited HANDLE adoption with real Python PipeListener; no backend/audio/MIDI was opened by reviewer.",
+    "Prior source malformed-test coverage/version fixes reviewed as resolved."
+  ],
+  "source_hashes": {
+    "frontend-qt/src/console_controller.cpp": "5debeeb29bd122e1a24abd322be9a32a185a5ebbcad5dbefbbbf923e375c79cd",
+    "frontend-qt/src/console_controller.h": "a9ca60e160e208841ba70220061629211eef3ef585f892bac1f291e3a8379d8e",
+    "frontend-qt/src/frame_codec.cpp": "675273a22876c8c3818b9895a3f756ee824618dbbcbf8d4cc60d97b77f1b187a",
+    "frontend-qt/src/frame_codec.h": "1e39ff4a77474ab08ba308172a4400600f28d7cf2c3a0cecf590bbb5dba819ce",
+    "frontend-qt/src/main.cpp": "4ddd0292d758715d5865ca2ead34652d5a45bb5e823f4b007e624de447bad356",
+    "frontend-qt/src/pipe_client.cpp": "916d794b148bb3575a8b76ec2e268bf35243e3132ea53c9a9dcd5c7d5f08479f",
+    "frontend-qt/src/pipe_client.h": "4e5ff81a420c27795334146f2692efbea32f0479a6e015e8db32c62615a5e1d8",
+    "frontend-qt/src/wave_item.cpp": "4bb6988e762a672209d8bcc17464bb0ed40872cdd191c3d2d26c40e4d3faf0ee",
+    "frontend-qt/src/wave_item.h": "71eba38b7bb7694989d3aac6710df25707b7892243ca2ed3a46dfc9bc150481d",
+    "frontend-qt/qml/DeckPanel.qml": "9f7c4af798deb5d400516e57cf2a29781de99d625bb34035f7f76445986fbb71",
+    "frontend-qt/qml/HardwareDial.qml": "c78e034bced9e7a20c5cff94fd80b1bb843fd18bd3a58546d5c4051d22fb7006",
+    "frontend-qt/qml/HardwarePanel.qml": "674d65d854f9739346abdc0112d2ca5bbf76a87ce0fc02fc39657d7b49fb5b0e",
+    "frontend-qt/qml/Jog.qml": "785bc5d485f1785d1beadcc4b701279673d0b0123b863c517a45891b3adeeec7",
+    "frontend-qt/qml/LibraryPanel.qml": "9215cae8502b9a9d2cf7f6761c4f3bfa402c160c91b54a3d722fc90ed9ae04fd",
+    "frontend-qt/qml/Main.qml": "47505442decdf189aaf24a2e5ee3566caf619fe3b040314b03087a1d86ba6451",
+    "frontend-qt/qml/MixerPanel.qml": "36434d8ddb6425a8b54ec8688a17652f699796f787fa073a3410311ad5b6d4d4",
+    "frontend-qt/qml/NeonButton.qml": "7fd62cdcc6661dd5d72ceba523ad4342798c1653bf615b49477b12695330344c",
+    "frontend-qt/qml/WaveView.qml": "377bdf38dd6d966c0bdfb3077d62b10faea1dee71e19b71d2b3752b4c979bfdf"
+  }
+}

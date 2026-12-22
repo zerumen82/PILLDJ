@@ -1,0 +1,8 @@
+{
+  "passed": false,
+  "source": "Windows standalone host, physical audio, labeled QA fixture",
+  "midi_ports_opened": false,
+  "errors": [
+    "El host terminó durante el arranque: 1; consultar el log local"
+  ]
+}
