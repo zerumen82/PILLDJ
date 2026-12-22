@@ -60,6 +60,35 @@ HardwarePanel {
                         displayText: (Backend.settings.effects.eq_modes[currentText] || currentText)
                         enabled: Backend.connected
                         onActivated: Backend.command({action: "mixer", control: "eq_mode", deck: channel.modelData, value: currentText})
+                        contentItem: Text {
+                            leftPadding: 8; rightPadding: 20
+                            text: eqModePicker.displayText
+                            font: eqModePicker.font
+                            color: mixer.theme.text
+                            verticalAlignment: Text.AlignVCenter
+                            elide: Text.ElideRight
+                        }
+                        background: Rectangle { color: mixer.theme.screen; border.color: mixer.theme.accent_a; radius: 4 }
+                        delegate: ItemDelegate {
+                            width: eqModePicker.width
+                            highlighted: eqModePicker.highlightedIndex === index
+                            contentItem: Text {
+                                text: (Backend.settings.effects.eq_modes[modelData] || modelData)
+                                color: highlighted ? mixer.theme.background : mixer.theme.text
+                                font.pixelSize: mixer.metrics.font_size
+                                verticalAlignment: Text.AlignVCenter
+                                elide: Text.ElideRight
+                            }
+                            background: Rectangle {
+                                color: highlighted ? mixer.theme.accent_a : mixer.theme.screen
+                                border.color: highlighted ? mixer.theme.accent_a : mixer.theme.panel
+                            }
+                        }
+                        popup: Popup {
+                            y: eqModePicker.height; width: eqModePicker.width; implicitHeight: contentItem.implicitHeight; padding: 1
+                            contentItem: ListView { clip: true; implicitHeight: contentHeight; model: eqModePicker.popup.visible ? eqModePicker.delegateModel : null; currentIndex: eqModePicker.highlightedIndex; ScrollIndicator.vertical: ScrollIndicator { } }
+                            background: Rectangle { color: mixer.theme.screen; border.color: mixer.theme.accent_a; radius: 4 }
+                        }
                     }
                     Repeater {
                         model: ["gain", "high", "mid", "low"]
@@ -126,6 +155,27 @@ HardwarePanel {
                             text: "⌄"
                             color: mixer.theme.text
                             font.pixelSize: mixer.metrics.fx_selector_font_px
+                        }
+                        background: Rectangle { color: mixer.theme.screen; border.color: mixer.theme.accent_a; radius: 4 }
+                        delegate: ItemDelegate {
+                            width: effectPicker.width
+                            highlighted: effectPicker.highlightedIndex === index
+                            contentItem: Text {
+                                text: (Backend.settings.effects.launcher.catalog[modelData] ? Backend.settings.effects.launcher.catalog[modelData].label : modelData)
+                                color: highlighted ? mixer.theme.background : mixer.theme.text
+                                font.pixelSize: mixer.metrics.font_size
+                                verticalAlignment: Text.AlignVCenter
+                                elide: Text.ElideRight
+                            }
+                            background: Rectangle {
+                                color: highlighted ? mixer.theme.accent_a : mixer.theme.screen
+                                border.color: highlighted ? mixer.theme.accent_a : mixer.theme.panel
+                            }
+                        }
+                        popup: Popup {
+                            y: effectPicker.height; width: effectPicker.width; implicitHeight: contentItem.implicitHeight; padding: 1
+                            contentItem: ListView { clip: true; implicitHeight: contentHeight; model: effectPicker.popup.visible ? effectPicker.delegateModel : null; currentIndex: effectPicker.highlightedIndex; ScrollIndicator.vertical: ScrollIndicator { } }
+                            background: Rectangle { color: mixer.theme.screen; border.color: mixer.theme.accent_a; radius: 4 }
                         }
                         enabled: Backend.connected
                         onActivated: Backend.command({
