@@ -8,13 +8,21 @@ Rectangle {
     required property var hardware
     color: theme.panel
     radius: hardware.panel_radius
-    border.color: theme.line
+    border.color: Qt.rgba(theme.accent_a.r, theme.accent_a.g, theme.accent_a.b, 0.35)
+    border.width: 1
+    Rectangle {
+        anchors.fill: parent
+        anchors.margins: 1
+        radius: panel.radius - 1
+        color: "transparent"
+        border.color: Qt.rgba(theme.accent_b.r, theme.accent_b.g, theme.accent_b.b, 0.12)
+    }
     Image {
         anchors.fill: parent
         anchors.margins: 1
         source: Backend.asset("themes/assets/" + panel.hardware.metal_texture)
         fillMode: Image.Tile
-        opacity: 1 - panel.hardware.chassis_shade_alpha / 255
+        opacity: Math.min(0.65, 1 - panel.hardware.chassis_shade_alpha / 255 + 0.08)
     }
     Repeater {
         model: 4
