@@ -64,13 +64,13 @@ HardwarePanel {
                             width: eqModePicker.width
                             contentItem: Text {
                                 text: (Backend.settings.effects.eq_modes[modelData] || modelData)
-                                color: highlighted ? mixer.theme.background : mixer.theme.text
+                                color: highlighted ? mixer.theme.accent_a : mixer.theme.text
                                 font.pixelSize: mixer.metrics.font_size
                                 elide: Text.ElideRight
                                 verticalAlignment: Text.AlignVCenter
                             }
                             background: Rectangle {
-                                color: highlighted ? mixer.theme.accent_a : mixer.theme.screen
+                                color: highlighted ? mixer.theme.background : mixer.theme.screen
                                 border.color: highlighted ? mixer.theme.accent_a : mixer.theme.panel
                             }
                             highlighted: eqModePicker.highlightedIndex === index
@@ -171,13 +171,13 @@ HardwarePanel {
                             width: effectPicker.width
                             contentItem: Text {
                                 text: (Backend.settings.effects.launcher.catalog[modelData] ? Backend.settings.effects.launcher.catalog[modelData].label : modelData)
-                                color: highlighted ? mixer.theme.background : mixer.theme.text
+                                color: highlighted ? mixer.theme.accent_a : mixer.theme.text
                                 font.pixelSize: mixer.metrics.font_size
                                 elide: Text.ElideRight
                                 verticalAlignment: Text.AlignVCenter
                             }
                             background: Rectangle {
-                                color: highlighted ? mixer.theme.accent_a : mixer.theme.screen
+                                color: highlighted ? mixer.theme.background : mixer.theme.screen
                                 border.color: highlighted ? mixer.theme.accent_a : mixer.theme.panel
                             }
                             highlighted: effectPicker.highlightedIndex === index
